@@ -1,0 +1,29 @@
+{
+  "id": "fa-4967",
+  "title": "The Executioner's Eye",
+  "artist": "Release Hallucination",
+  "style": "Metal",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/194",
+    "archive": "https://assets.ppy.sh/artists/194/Imperfection%20of%20Imaginary%20Number/Release%20Hallucination%20-%20The%20Executioner%27s%20Eye.osz",
+    "chart": "Release Hallucination - The Executioner's Eye.osu",
+    "chart_sha256": "b0ae05d17646eebb9f8759dba9f399ac64af64fcb0541088bd84d32d1bd03698",
+    "audio_sha256": "15a73a65c97558d4e759732ae83bf3d1719141007a50340638c0245b280aeecb",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 44.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 412.4,
+  "tempo": [
+    {
+      "time": 9.195,
+      "bpm": 161.4
+    },
+    {
+      "time": 230.57,
+      "bpm": 161.4
+    }
+  ]
+}

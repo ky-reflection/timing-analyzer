@@ -1,0 +1,25 @@
+{
+  "id": "fa-2912",
+  "title": "Tsukuyomi",
+  "artist": "Lime",
+  "style": "Hardcore",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/116",
+    "archive": "https://assets.ppy.sh/artists/116/osz/Lime%20-%20Tsukuyomi.osz",
+    "chart": "Lime - Tsukuyomi.osu",
+    "chart_sha256": "e05047e5f4664da0b90a88b8b1204112f232f6cbeda1a8a0c2eb29ee191dc954",
+    "audio_sha256": "db3ac0a2672b800c10f40242318f1693f3ef32d8b0431dda07a2b29f8ba190b3",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 42.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 123.7,
+  "tempo": [
+    {
+      "time": 1.389,
+      "bpm": 176.0
+    }
+  ]
+}

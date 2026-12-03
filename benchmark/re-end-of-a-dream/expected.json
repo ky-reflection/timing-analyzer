@@ -1,0 +1,36 @@
+{
+  "id": "re-end-of-a-dream",
+  "title": "Re：End of a Dream",
+  "artist": "uma vs. モリモリあつし",
+  "style": "Hardcore",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/108",
+    "archive": "https://assets.ppy.sh/artists/108/Songs/uma_vs._Morimori_Atsushi_-_Re_End_of_a_Dream.osz",
+    "chart": "uma vs. Morimori Atsushi - Re End of a Dream.osu",
+    "chart_sha256": "f082626487e3c7bf9a0a8bcd30561d070441ade535ca5d538aba5018a309784b",
+    "audio_sha256": "56c55093a4199e761911c02386760f05671eb55cd60dccff58a0208bc43d53cf",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 41.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        -100,
+        40,
+        41,
+        41,
+        -97,
+        41
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 140.2,
+  "tempo": [
+    {
+      "time": 0.591,
+      "bpm": 212.0
+    }
+  ]
+}

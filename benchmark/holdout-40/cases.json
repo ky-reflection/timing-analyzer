@@ -1,0 +1,202 @@
+[
+  {
+    "id": "fa-7349",
+    "group": "constant",
+    "reference": "benchmark/holdout-40/fa-7349/expected.json"
+  },
+  {
+    "id": "fa-473",
+    "group": "constant",
+    "reference": "benchmark/holdout-40/fa-473/expected.json"
+  },
+  {
+    "id": "fa-6526",
+    "group": "constant",
+    "reference": "benchmark/holdout-40/fa-6526/expected.json"
+  },
+  {
+    "id": "fa-1889",
+    "group": "constant",
+    "reference": "benchmark/holdout-40/fa-1889/expected.json"
+  },
+  {
+    "id": "fa-9338",
+    "group": "constant",
+    "reference": "benchmark/holdout-40/fa-9338/expected.json"
+  },
+  {
+    "id": "fa-2912",
+    "group": "constant",
+    "reference": "benchmark/holdout-40/fa-2912/expected.json"
+  },
+  {
+    "id": "fa-9901",
+    "group": "constant",
+    "reference": "benchmark/holdout-40/fa-9901/expected.json"
+  },
+  {
+    "id": "fa-5867",
+    "group": "constant",
+    "reference": "benchmark/holdout-40/fa-5867/expected.json"
+  },
+  {
+    "id": "fa-2847",
+    "group": "constant",
+    "reference": "benchmark/holdout-40/fa-2847/expected.json"
+  },
+  {
+    "id": "fa-8590",
+    "group": "constant",
+    "reference": "benchmark/holdout-40/fa-8590/expected.json"
+  },
+  {
+    "id": "fa-7351",
+    "group": "constant",
+    "reference": "benchmark/holdout-40/fa-7351/expected.json"
+  },
+  {
+    "id": "fa-1887",
+    "group": "constant",
+    "reference": "benchmark/holdout-40/fa-1887/expected.json"
+  },
+  {
+    "id": "fa-5649",
+    "group": "constant",
+    "reference": "benchmark/holdout-40/fa-5649/expected.json"
+  },
+  {
+    "id": "fa-2735",
+    "group": "constant",
+    "reference": "benchmark/holdout-40/fa-2735/expected.json"
+  },
+  {
+    "id": "fa-11681",
+    "group": "constant",
+    "reference": "benchmark/holdout-40/fa-11681/expected.json"
+  },
+  {
+    "id": "fa-2005",
+    "group": "constant",
+    "reference": "benchmark/holdout-40/fa-2005/expected.json"
+  },
+  {
+    "id": "fa-1257",
+    "group": "constant",
+    "reference": "benchmark/holdout-40/fa-1257/expected.json"
+  },
+  {
+    "id": "fa-9344",
+    "group": "constant",
+    "reference": "benchmark/holdout-40/fa-9344/expected.json"
+  },
+  {
+    "id": "fa-6722",
+    "group": "constant",
+    "reference": "benchmark/holdout-40/fa-6722/expected.json"
+  },
+  {
+    "id": "fa-2846",
+    "group": "constant",
+    "reference": "benchmark/holdout-40/fa-2846/expected.json"
+  },
+  {
+    "id": "fa-11676",
+    "group": "variable",
+    "reference": "benchmark/holdout-40/fa-11676/expected.json"
+  },
+  {
+    "id": "fa-4954",
+    "group": "variable",
+    "reference": "benchmark/holdout-40/fa-4954/expected.json"
+  },
+  {
+    "id": "fa-1497",
+    "group": "variable",
+    "reference": "benchmark/holdout-40/fa-1497/expected.json"
+  },
+  {
+    "id": "fa-5860",
+    "group": "variable",
+    "reference": "benchmark/holdout-40/fa-5860/expected.json"
+  },
+  {
+    "id": "fa-7053",
+    "group": "variable",
+    "reference": "benchmark/holdout-40/fa-7053/expected.json"
+  },
+  {
+    "id": "fa-8191",
+    "group": "variable",
+    "reference": "benchmark/holdout-40/fa-8191/expected.json"
+  },
+  {
+    "id": "fa-8169",
+    "group": "variable",
+    "reference": "benchmark/holdout-40/fa-8169/expected.json"
+  },
+  {
+    "id": "fa-10121",
+    "group": "variable",
+    "reference": "benchmark/holdout-40/fa-10121/expected.json"
+  },
+  {
+    "id": "fa-9382",
+    "group": "variable",
+    "reference": "benchmark/holdout-40/fa-9382/expected.json"
+  },
+  {
+    "id": "fa-5875",
+    "group": "variable",
+    "reference": "benchmark/holdout-40/fa-5875/expected.json"
+  },
+  {
+    "id": "fa-5657",
+    "group": "variable",
+    "reference": "benchmark/holdout-40/fa-5657/expected.json"
+  },
+  {
+    "id": "fa-5888",
+    "group": "variable",
+    "reference": "benchmark/holdout-40/fa-5888/expected.json"
+  },
+  {
+    "id": "fa-8782",
+    "group": "variable",
+    "reference": "benchmark/holdout-40/fa-8782/expected.json"
+  },
+  {
+    "id": "fa-4667",
+    "group": "variable",
+    "reference": "benchmark/holdout-40/fa-4667/expected.json"
+  },
+  {
+    "id": "fa-488",
+    "group": "variable",
+    "reference": "benchmark/holdout-40/fa-488/expected.json"
+  },
+  {
+    "id": "fa-1499",
+    "group": "variable",
+    "reference": "benchmark/holdout-40/fa-1499/expected.json"
+  },
+  {
+    "id": "fa-8601",
+    "group": "variable",
+    "reference": "benchmark/holdout-40/fa-8601/expected.json"
+  },
+  {
+    "id": "fa-11695",
+    "group": "variable",
+    "reference": "benchmark/holdout-40/fa-11695/expected.json"
+  },
+  {
+    "id": "fa-1991",
+    "group": "variable",
+    "reference": "benchmark/holdout-40/fa-1991/expected.json"
+  },
+  {
+    "id": "fa-8486",
+    "group": "variable",
+    "reference": "benchmark/holdout-40/fa-8486/expected.json"
+  }
+]

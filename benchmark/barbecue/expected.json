@@ -1,0 +1,52 @@
+{
+  "id": "barbecue",
+  "title": "Barbecue",
+  "artist": "Igorrr & Ruby My Dear",
+  "style": "Breakcore",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/370",
+    "archive": "https://assets.ppy.sh/artists/370/Maigre/Igorrr%20%26%20Ruby%20My%20Dear%20-%20Barbecue.osz",
+    "chart": "Igorrr & Ruby My Dear - Barbecue.osu",
+    "chart_sha256": "7447b2bd4ef519d971521c55051899e2ea5ebadc9c60d6f66b31d6823f9e4158",
+    "audio_sha256": "6c6d7f3b90312facbf5a3d0a809e6524ee86f7e477f2931038aec4fa40f5cf74",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 41.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        40,
+        42,
+        39,
+        42,
+        41,
+        40
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 220.9,
+  "tempo": [
+    {
+      "time": 0.623,
+      "bpm": 150.0
+    },
+    {
+      "time": 51.023,
+      "bpm": 200.0
+    },
+    {
+      "time": 83.123,
+      "bpm": 200.0
+    },
+    {
+      "time": 99.623,
+      "bpm": 150.0
+    },
+    {
+      "time": 117.623,
+      "bpm": 200.0
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "jidai",
+  "title": "ジダイ",
+  "artist": "ANKAKE",
+  "style": "Japanese doomer music / vocal post-rock",
+  "source": {
+    "release": "https://manbow.nothing.sh/event/event.cgi?action=More_def&event=152&num=153",
+    "archive": "https://main-kobako-lab.ssl-lolipop.jp/BMS/ankake_bof2026_jidai_ogg.rar",
+    "chart": "_jidai_7n.bme",
+    "chart_sha256": "944097bb4e8fae80951737f4fb0de3b54580a42a85b433302915a014a160dfcc",
+    "method": "BMS keysound and BGM render, with #02/#03/#08/#09 timing"
+  },
+  "files": {
+    "audio": "audio.wav"
+  },
+  "comparison_end": 154.666666667,
+  "tempo": [
+    {
+      "time": 2.666666667,
+      "bpm": 90.0
+    }
+  ]
+}

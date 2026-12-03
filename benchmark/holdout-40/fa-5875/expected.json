@@ -1,0 +1,129 @@
+{
+  "id": "fa-5875",
+  "title": "To Live",
+  "artist": "xi",
+  "style": "Electronic",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/727",
+    "archive": "https://assets.ppy.sh/artists/727/Quietus%20Ray/xi%20-%20To%20Live.osz",
+    "chart": "xi - To Live.osu",
+    "chart_sha256": "adb5185e2840de84acfe91f80200665904cdf93ebff811f14fa7c9888ae2bc7c",
+    "audio_sha256": "7c1a9cccd38c84b5e7f256b24c58499485a1353252c7ffcadaf46f307ea9f216",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 52.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 226.9,
+  "tempo": [
+    {
+      "time": 1.101,
+      "bpm": 138.75
+    },
+    {
+      "time": 7.943,
+      "bpm": 138.5
+    },
+    {
+      "time": 9.675,
+      "bpm": 141.5
+    },
+    {
+      "time": 11.159,
+      "bpm": 135.0
+    },
+    {
+      "time": 11.381,
+      "bpm": 141.5
+    },
+    {
+      "time": 12.653,
+      "bpm": 140.0
+    },
+    {
+      "time": 13.081,
+      "bpm": 140.0
+    },
+    {
+      "time": 14.795,
+      "bpm": 141.0
+    },
+    {
+      "time": 25.007,
+      "bpm": 142.0
+    },
+    {
+      "time": 28.387,
+      "bpm": 145.0
+    },
+    {
+      "time": 30.042,
+      "bpm": 144.5
+    },
+    {
+      "time": 31.703,
+      "bpm": 144.0
+    },
+    {
+      "time": 81.703,
+      "bpm": 140.0
+    },
+    {
+      "time": 91.988,
+      "bpm": 142.5
+    },
+    {
+      "time": 95.356,
+      "bpm": 144.0
+    },
+    {
+      "time": 108.689,
+      "bpm": 145.0
+    },
+    {
+      "time": 121.93,
+      "bpm": 144.0
+    },
+    {
+      "time": 150.263,
+      "bpm": 140.0
+    },
+    {
+      "time": 151.977,
+      "bpm": 142.5
+    },
+    {
+      "time": 153.661,
+      "bpm": 144.0
+    },
+    {
+      "time": 166.994,
+      "bpm": 140.0
+    },
+    {
+      "time": 168.708,
+      "bpm": 144.0
+    },
+    {
+      "time": 169.542,
+      "bpm": 144.0
+    },
+    {
+      "time": 196.208,
+      "bpm": 143.0
+    },
+    {
+      "time": 202.921,
+      "bpm": 142.0
+    },
+    {
+      "time": 209.681,
+      "bpm": 141.0
+    },
+    {
+      "time": 216.489,
+      "bpm": 140.0
+    }
+  ]
+}

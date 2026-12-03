@@ -1,0 +1,23 @@
+{
+  "id": "blanclands",
+  "title": "Blanclands",
+  "artist": "Hyparpax",
+  "style": "Ambient minimal",
+  "source": {
+    "release": "https://hpx.getonpictochat.com/bms/",
+    "archive": "https://hpx.getonpictochat.com/bms/2021/hpx-blanclands.zip",
+    "chart": "_blanclands_n.bms",
+    "chart_sha256": "f54b909bf19d66e0db8fdc2b29519f3c6d76937186d628fe20a18b52e184c4c8",
+    "method": "BMS keysound and BGM render, with #02/#03/#08/#09 timing"
+  },
+  "files": {
+    "audio": "audio.wav"
+  },
+  "comparison_end": 122.307692308,
+  "tempo": [
+    {
+      "time": 2.307692308,
+      "bpm": 104.0
+    }
+  ]
+}

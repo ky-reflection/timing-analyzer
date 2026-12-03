@@ -1,0 +1,128 @@
+{
+  "id": "world-fragments-i",
+  "title": "World Fragments I",
+  "artist": "xi",
+  "style": "Electronic",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/727",
+    "archive": "https://assets.ppy.sh/artists/727/World%20Fragments/xi%20-%20World%20Fragments%20I.osz",
+    "chart": "xi - World Fragments I.osu",
+    "chart_sha256": "5a465000a3a8a652ff1b30af61bd7d07824c60e6c41b5080f305163d70968a7e",
+    "audio_sha256": "54bf5007ec027b330d3bdc12a190689ab9ec0941492cb2e14c9b30dabfad78ca",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 48.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 238.6,
+  "tempo": [
+    {
+      "time": 0.485,
+      "bpm": 68.596829
+    },
+    {
+      "time": 0.904,
+      "bpm": 70.97517525
+    },
+    {
+      "time": 1.345,
+      "bpm": 62.69048766
+    },
+    {
+      "time": 1.843,
+      "bpm": 60.97598156
+    },
+    {
+      "time": 2.315,
+      "bpm": 63.25597479
+    },
+    {
+      "time": 3.263,
+      "bpm": 61.26837796
+    },
+    {
+      "time": 4.242,
+      "bpm": 63.60729703
+    },
+    {
+      "time": 5.185,
+      "bpm": 63.19860795
+    },
+    {
+      "time": 6.135,
+      "bpm": 62.16231617
+    },
+    {
+      "time": 7.1,
+      "bpm": 61.64911379
+    },
+    {
+      "time": 7.567,
+      "bpm": 61.2254894
+    },
+    {
+      "time": 8.077,
+      "bpm": 55.87112394
+    },
+    {
+      "time": 9.15,
+      "bpm": 50.70436818
+    },
+    {
+      "time": 10.334,
+      "bpm": 109.10199782
+    },
+    {
+      "time": 11.434,
+      "bpm": 67.74891799
+    },
+    {
+      "time": 11.877,
+      "bpm": 66.98058233
+    },
+    {
+      "time": 12.325,
+      "bpm": 69.29062567
+    },
+    {
+      "time": 13.19,
+      "bpm": 71.12518863
+    },
+    {
+      "time": 14.034,
+      "bpm": 54.93499359
+    },
+    {
+      "time": 15.126,
+      "bpm": 58.32207393
+    },
+    {
+      "time": 16.154,
+      "bpm": 31.764
+    },
+    {
+      "time": 19.931,
+      "bpm": 31.764
+    },
+    {
+      "time": 19.935,
+      "bpm": 180.00018
+    },
+    {
+      "time": 21.101,
+      "bpm": 180.00018
+    }
+  ]
+}

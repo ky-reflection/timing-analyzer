@@ -1,0 +1,172 @@
+{
+  "id": "if-chon",
+  "title": "If",
+  "artist": "CHON",
+  "style": "Math Rock",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/354",
+    "archive": "https://assets.ppy.sh/artists/354/CHON/CHON%20-%20If.osz",
+    "chart": "CHON - If.osu",
+    "chart_sha256": "d26c39f8953a81c3bbd8ece0208c0ac4a275ad7136b810def7dd71576232a58c",
+    "audio_sha256": "df57bb34e96c7eb121a57ba3b339cc7d4af3874acf61d6a0c7556d0543229863",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 46.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        43,
+        44,
+        46,
+        43,
+        45,
+        36
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 166.9,
+  "tempo": [
+    {
+      "time": 0.145,
+      "bpm": 125.0
+    },
+    {
+      "time": 56.785,
+      "bpm": 125.0
+    },
+    {
+      "time": 72.145,
+      "bpm": 125.0
+    },
+    {
+      "time": 99.025,
+      "bpm": 125.0
+    },
+    {
+      "time": 140.503,
+      "bpm": 90.0
+    },
+    {
+      "time": 140.836,
+      "bpm": 106.0
+    },
+    {
+      "time": 141.169,
+      "bpm": 90.0
+    },
+    {
+      "time": 141.502,
+      "bpm": 88.0
+    },
+    {
+      "time": 141.898,
+      "bpm": 86.0
+    },
+    {
+      "time": 142.595,
+      "bpm": 80.0
+    },
+    {
+      "time": 142.944,
+      "bpm": 82.0
+    },
+    {
+      "time": 143.292,
+      "bpm": 84.0
+    },
+    {
+      "time": 143.64,
+      "bpm": 86.0
+    },
+    {
+      "time": 144.163,
+      "bpm": 84.0
+    },
+    {
+      "time": 144.688,
+      "bpm": 94.0
+    },
+    {
+      "time": 145.166,
+      "bpm": 78.0
+    },
+    {
+      "time": 145.358,
+      "bpm": 86.0
+    },
+    {
+      "time": 147.102,
+      "bpm": 88.0
+    },
+    {
+      "time": 147.477,
+      "bpm": 86.0
+    },
+    {
+      "time": 148.873,
+      "bpm": 92.0
+    },
+    {
+      "time": 149.339,
+      "bpm": 86.0
+    },
+    {
+      "time": 149.921,
+      "bpm": 86.0
+    },
+    {
+      "time": 150.269,
+      "bpm": 86.0
+    },
+    {
+      "time": 151.664,
+      "bpm": 82.0
+    },
+    {
+      "time": 152.536,
+      "bpm": 86.0
+    },
+    {
+      "time": 153.758,
+      "bpm": 80.0
+    },
+    {
+      "time": 154.455,
+      "bpm": 86.0
+    },
+    {
+      "time": 157.594,
+      "bpm": 106.0
+    },
+    {
+      "time": 157.943,
+      "bpm": 86.0
+    },
+    {
+      "time": 161.431,
+      "bpm": 94.0
+    },
+    {
+      "time": 162.129,
+      "bpm": 86.0
+    },
+    {
+      "time": 162.826,
+      "bpm": 92.0
+    },
+    {
+      "time": 163.175,
+      "bpm": 86.0
+    },
+    {
+      "time": 165.965,
+      "bpm": 92.0
+    },
+    {
+      "time": 166.663,
+      "bpm": 86.0
+    }
+  ]
+}

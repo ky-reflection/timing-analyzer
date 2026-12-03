@@ -1,0 +1,118 @@
+--- a/Cargo.toml
++++ b/Cargo.toml
+@@ -6,6 +6,9 @@
+ license = "MIT"
+ publish = false
+ 
++[features]
++experimental-adaptive-monitor = []
++
+ [dependencies]
+ clap = { version = "4.5", features = ["derive"] }
+ rustfft = "6.4"
+--- a/src/analyze.rs
++++ b/src/analyze.rs
+@@ -81,7 +81,11 @@
+         ));
+     }
+ 
+-    let windows = sliding_windows(
++    #[cfg(not(feature = "experimental-adaptive-monitor"))]
++    let monitor = sliding_windows;
++    #[cfg(feature = "experimental-adaptive-monitor")]
++    let monitor = crate::tracker::sliding_windows_adaptive;
++    let windows = monitor(
+         onsets,
+         duration,
+         config.local_window_bars * bar_sec,
+--- a/src/tracker.rs
++++ b/src/tracker.rs
+@@ -28,6 +28,34 @@
+     hop_sec: f64,
+     config: &AnalyzerConfig,
+     fallback: Option<&crate::types::TempoCandidate>,
++) -> Vec<TempoWindow> {
++    sliding_windows_impl(
++        onsets, duration, window_sec, hop_sec, config, fallback, false,
++    )
++}
++
++#[cfg(feature = "experimental-adaptive-monitor")]
++pub(crate) fn sliding_windows_adaptive(
++    onsets: &[Onset],
++    duration: f64,
++    window_sec: f64,
++    hop_sec: f64,
++    config: &AnalyzerConfig,
++    fallback: Option<&TempoCandidate>,
++) -> Vec<TempoWindow> {
++    sliding_windows_impl(
++        onsets, duration, window_sec, hop_sec, config, fallback, true,
++    )
++}
++
++fn sliding_windows_impl(
++    onsets: &[Onset],
++    duration: f64,
++    window_sec: f64,
++    hop_sec: f64,
++    config: &AnalyzerConfig,
++    fallback: Option<&TempoCandidate>,
++    adaptive: bool,
+ ) -> Vec<TempoWindow> {
+     let window_sec = window_sec.max(0.4);
+     let hop_sec = hop_sec.max(0.2);
+@@ -38,7 +66,27 @@
+         if end - start < window_sec * 0.45 && start > 0.0 {
+             break;
+         }
++        let center = 0.5 * (start + end);
+         let local = onsets_in_range(onsets, start, end);
++        let span = local
++            .first()
++            .zip(local.last())
++            .map_or(0.0, |(first, last)| last.time - first.time);
++        let (left, right, local) = if adaptive
++            && (local.len() < config.beats_per_bar.ceil() as usize || span < 0.5 * (end - start))
++        {
++            let left = (center - window_sec).max(0.0);
++            let right = (center + window_sec).min(duration);
++            let broader = onsets_in_range(onsets, left, right);
++            let half = broader.partition_point(|onset| onset.time < center);
++            if half >= 2 && broader.len() - half >= 2 {
++                (left, right, broader)
++            } else {
++                (start, end, local)
++            }
++        } else {
++            (start, end, local)
++        };
+         let mut candidates = score_window_tempo(local, config, config.local_candidates);
+         if let Some(fb) = fallback {
+             ensure_bpm_candidate(&mut candidates, local, fb.bpm, config);
+@@ -53,9 +101,9 @@
+             }
+         }
+         windows.push(TempoWindow {
+-            start,
+-            end,
+-            center: 0.5 * (start + end),
++            start: left,
++            end: right,
++            center,
+             candidates,
+         });
+         start += hop_sec;
+@@ -160,7 +208,11 @@
+ ) -> Vec<(f64, f64)> {
+     let delta = config.monitor_bpm_delta;
+     let hop = if windows.len() >= 2 {
+-        (windows[1].start - windows[0].start).max(1e-3)
++        if cfg!(feature = "experimental-adaptive-monitor") {
++            (windows[1].center - windows[0].center).max(1e-3)
++        } else {
++            (windows[1].start - windows[0].start).max(1e-3)
++        }
+     } else {
+         config.bar_seconds(ref_bpm.max(1.0))
+     };

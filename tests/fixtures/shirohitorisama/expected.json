@@ -1,0 +1,22 @@
+{
+  "id": "shirohitorisama",
+  "title": "シロヒトリサマ",
+  "kind": "constant",
+  "notes": "Cytoid cht.shirohitorisama. tempo_list repeats the same BPM; not a tempo change. Expect constant ~220.",
+  "source": {
+    "cytoidlevel": "Downloads/cht.shirohitorisama.cytoidlevel"
+  },
+  "files": {
+    "audio": "audio.ogg",
+    "chart": "chart.json",
+    "level": "level.json"
+  },
+  "offset": 0.0,
+  "time_base": 480,
+  "tempo": [
+    {
+      "time": 0.0,
+      "bpm": 220.00022
+    }
+  ]
+}

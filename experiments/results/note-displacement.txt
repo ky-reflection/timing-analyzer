@@ -1,0 +1,108 @@
+Change windows: +/-4 reference beats, overlapping windows merged
+dew                       regions=  1  song_end=-8093.0ms  grid n=31  median=800.0ms  P95=1137.5ms  <=10ms=0.0%  <=25ms=0.0%  <=50ms=3.2%
+skia                      regions= 10  song_end=-10468.5ms  grid n=400  median=1.0ms  P95=1000.8ms  <=10ms=91.2%  <=25ms=91.5%  <=50ms=92.0%
+aleph0                    regions=  5  song_end=-1034.7ms  grid n=755  median=2.4ms  P95=441.0ms  <=10ms=89.9%  <=25ms=89.9%  <=50ms=90.1%
+  playable strictly inside bpm-plus-one [6.000,137.034]: n=1374  median=0.9ms  P95=1.3ms  <=10ms=100.0%  <=25ms=100.0%  <=50ms=100.0%
+  bpm-plus-one [3.600,137.834] end=+4.0ms  grid n=1623  median=1.0ms  P95=1.3ms  <=10ms=100.0%  <=25ms=100.0%  <=50ms=100.0%
+bpm-plus-one              regions=  1  song_end=+4.0ms  grid n=1623  median=1.0ms  P95=1.3ms  <=10ms=100.0%  <=25ms=100.0%  <=50ms=100.0%
+  playable bpm-plus-one, all chart heads=1383: n=1383  median=0.9ms  P95=1.3ms  <=10ms=100.0%  <=25ms=100.0%  <=50ms=100.0%
+  playable bpm-plus-one, both ends supplied: n=1383  median=1.8ms  P95=2.5ms  <=10ms=100.0%  <=25ms=100.0%  <=50ms=100.0%
+m1lli0n-pp                regions= 13  song_end=-10269.5ms  grid n=624  median=51.0ms  P95=2661.8ms  <=10ms=39.7%  <=25ms=46.3%  <=50ms=49.8%
+hall                      regions=  7  song_end=-49454.0ms  grid n=481  median=664.9ms  P95=11491.4ms  <=10ms=27.2%  <=25ms=29.9%  <=50ms=35.3%
+qyoh                      regions=  1  song_end=-532.6ms  grid n=70  median=216.1ms  P95=532.6ms  <=10ms=25.7%  <=25ms=27.1%  <=50ms=31.4%
+  playable strictly inside alive [75.231,76.154]: n=0
+  alive [73.385,78.000] end=+0.0ms  grid n=39  median=0.0ms  P95=200.3ms  <=10ms=82.1%  <=25ms=82.1%  <=50ms=82.1%
+alive                     regions=  1  song_end=+0.1ms  grid n=39  median=0.0ms  P95=200.3ms  <=10ms=82.1%  <=25ms=82.1%  <=50ms=82.1%
+  playable alive, all chart heads=764: n=23  median=0.0ms  P95=0.0ms  <=10ms=100.0%  <=25ms=100.0%  <=50ms=100.0%
+  playable alive, both ends supplied: n=23  median=0.0ms  P95=0.0ms  <=10ms=100.0%  <=25ms=100.0%  <=50ms=100.0%
+24eeev0                   regions= 24  song_end=-62479.3ms  grid n=767  median=238.9ms  P95=1619.1ms  <=10ms=42.2%  <=25ms=42.2%  <=50ms=43.0%
+aragami                   regions=  2  song_end=-9043.5ms  grid n=111  median=216.4ms  P95=5136.5ms  <=10ms=19.8%  <=25ms=25.2%  <=50ms=30.6%
+bubble-dream              regions=  2  song_end=+77209.1ms  grid n=112  median=2445.2ms  P95=6691.4ms  <=10ms=1.8%  <=25ms=1.8%  <=50ms=1.8%
+fluffy                    regions=  1  song_end=-90860.9ms  grid n=76  median=2166.0ms  P95=5913.6ms  <=10ms=1.3%  <=25ms=1.3%  <=50ms=1.3%
+jam-with-pancake          regions=  3  song_end=+13155.4ms  grid n=385  median=14.8ms  P95=4914.7ms  <=10ms=40.0%  <=25ms=60.5%  <=50ms=62.6%
+mere-fancy                regions=  7  song_end=-903.4ms  grid n=250  median=2.4ms  P95=227.8ms  <=10ms=87.6%  <=25ms=89.2%  <=50ms=90.4%
+sedap-malam               regions= 10  song_end=-122986.1ms  grid n=462  median=2349.4ms  P95=5826.4ms  <=10ms=0.6%  <=25ms=1.9%  <=50ms=1.9%
+xnor                      regions=  6  song_end=-171510.7ms  grid n=191  median=710.9ms  P95=2802.6ms  <=10ms=8.9%  <=25ms=10.5%  <=50ms=12.0%
+hello-bpm-2021            regions=  1  song_end=+912805.0ms  grid n=767  median=16135.6ms  P95=33509.1ms  <=10ms=0.1%  <=25ms=0.1%  <=50ms=0.3%
+resonant-musical-automaton regions= 12  song_end=+37561.2ms  grid n=627  median=170.9ms  P95=2467.1ms  <=10ms=20.9%  <=25ms=24.7%  <=50ms=31.4%
+bermuda-triangle          regions=  1  song_end=+462.8ms  grid n=136  median=430.3ms  P95=458.7ms  <=10ms=15.4%  <=25ms=19.9%  <=50ms=24.3%
+cant-wait                 regions=  2  song_end=-35.3ms  grid n=96  median=21.4ms  P95=48.6ms  <=10ms=28.1%  <=25ms=68.8%  <=50ms=95.8%
+waterslide                regions=  1  song_end=-3454.0ms  grid n=64  median=546.6ms  P95=2053.2ms  <=10ms=25.0%  <=25ms=25.0%  <=50ms=26.6%
+if-chon                   regions=  1  song_end=-8068.7ms  grid n=169  median=3626.4ms  P95=7628.6ms  <=10ms=9.5%  <=25ms=10.1%  <=50ms=10.1%
+101-kittens               regions=  1  song_end=-3907.3ms  grid n=55  median=2959.8ms  P95=3907.3ms  <=10ms=0.0%  <=25ms=0.0%  <=50ms=0.0%
+power-of-love             regions=  1  song_end=-92887.2ms  grid n=85  median=4238.7ms  P95=8070.9ms  <=10ms=0.0%  <=25ms=0.0%  <=50ms=0.0%
+moonlight-sonata          regions=  2  song_end=+186.1ms  grid n=120  median=35.6ms  P95=103.7ms  <=10ms=21.7%  <=25ms=33.3%  <=50ms=69.2%
+nisemono                  regions=  5  song_end=-155882.2ms  grid n=275  median=1800.0ms  P95=3650.4ms  <=10ms=12.4%  <=25ms=13.1%  <=50ms=14.5%
+theyaremanycolors         regions=  3  song_end=+5318.2ms  grid n=199  median=166.8ms  P95=333.3ms  <=10ms=19.6%  <=25ms=26.1%  <=50ms=31.2%
+swan-song                 regions= 20  song_end=-234328.0ms  grid n=1029  median=831.3ms  P95=6514.5ms  <=10ms=13.2%  <=25ms=14.6%  <=50ms=16.7%
+hole-dwelling             regions=  1  song_end=-172714.3ms  grid n=32  median=615.2ms  P95=1681.5ms  <=10ms=3.1%  <=25ms=3.1%  <=50ms=6.2%
+sound-chimera             regions=  2  song_end=-53619.7ms  grid n=160  median=1122.6ms  P95=2113.6ms  <=10ms=11.2%  <=25ms=11.2%  <=50ms=11.9%
+afflict                   regions=  2  song_end=-16551.4ms  grid n=64  median=281.1ms  P95=768.6ms  <=10ms=28.1%  <=25ms=28.1%  <=50ms=31.2%
+chromatic-aberration      regions=  5  song_end=-330715.9ms  grid n=184  median=645.2ms  P95=3647.5ms  <=10ms=9.8%  <=25ms=11.4%  <=50ms=13.0%
+gaviscon                  regions=  1  song_end=+207672.4ms  grid n=84  median=1975.9ms  P95=4235.1ms  <=10ms=0.0%  <=25ms=0.0%  <=50ms=1.2%
+barbecue                  regions=  3  song_end=-17100.0ms  grid n=93  median=275.0ms  P95=400.0ms  <=10ms=17.2%  <=25ms=18.3%  <=50ms=21.5%
+l-uxor                    regions=  5  song_end=+199.2ms  grid n=160  median=1.9ms  P95=9.9ms  <=10ms=95.0%  <=25ms=100.0%  <=50ms=100.0%
+do-i-smile                regions=  6  song_end=+188024.9ms  grid n=572  median=2585.4ms  P95=10792.3ms  <=10ms=6.3%  <=25ms=6.6%  <=50ms=6.6%
+death-piano               regions=  6  song_end=-19617.8ms  grid n=414  median=1712.8ms  P95=4583.8ms  <=10ms=5.1%  <=25ms=5.1%  <=50ms=6.0%
+world-fragments-i         regions=  1  song_end=-13116.2ms  grid n=92  median=6867.7ms  P95=13116.4ms  <=10ms=0.0%  <=25ms=0.0%  <=50ms=0.0%
+world-fragments-iii       regions=  3  song_end=-171637.8ms  grid n=257  median=6620.4ms  P95=34170.9ms  <=10ms=6.6%  <=25ms=6.6%  <=50ms=7.4%
+sick-rock-crazy           regions=  4  song_end=-66923.5ms  grid n=351  median=1310.5ms  P95=1510.0ms  <=10ms=16.5%  <=25ms=19.1%  <=50ms=19.4%
+fa-11676                  regions=  1  song_end=+0.6ms  grid n=32  median=0.1ms  P95=0.6ms  <=10ms=100.0%  <=25ms=100.0%  <=50ms=100.0%
+fa-4954                   regions=  1  song_end=-4.7ms  grid n=63  median=4.7ms  P95=27.2ms  <=10ms=55.6%  <=25ms=65.1%  <=50ms=100.0%
+fa-1497                   regions=  3  song_end=-224635.4ms  grid n=96  median=1134.9ms  P95=2045.2ms  <=10ms=0.0%  <=25ms=0.0%  <=50ms=3.1%
+fa-5860                   regions=  1  song_end=-289.6ms  grid n=31  median=0.0ms  P95=1.3ms  <=10ms=100.0%  <=25ms=100.0%  <=50ms=100.0%
+fa-7053                   regions=  1  song_end=-19270.6ms  grid n=32  median=998.5ms  P95=1536.9ms  <=10ms=3.1%  <=25ms=3.1%  <=50ms=3.1%
+fa-8191                   regions=  3  song_end=+154622.2ms  grid n=165  median=1413.0ms  P95=2538.0ms  <=10ms=1.2%  <=25ms=1.2%  <=50ms=1.8%
+fa-8169                   regions=  6  song_end=-14845.4ms  grid n=256  median=670.0ms  P95=2079.5ms  <=10ms=26.2%  <=25ms=27.0%  <=50ms=27.3%
+fa-10121                  regions=  1  song_end=+1.9ms  grid n=128  median=0.0ms  P95=0.1ms  <=10ms=100.0%  <=25ms=100.0%  <=50ms=100.0%
+fa-9382                   regions=  3  song_end=-86822.5ms  grid n=93  median=586.7ms  P95=1333.3ms  <=10ms=0.0%  <=25ms=1.1%  <=50ms=3.2%
+fa-5875                   regions= 12  song_end=-112855.9ms  grid n=592  median=1315.5ms  P95=4306.5ms  <=10ms=0.0%  <=25ms=0.0%  <=50ms=2.0%
+fa-5657                   regions=  2  song_end=-107143.5ms  grid n=64  median=325.0ms  P95=1456.7ms  <=10ms=26.6%  <=25ms=26.6%  <=50ms=29.7%
+fa-5888                   regions=  1  song_end=-159152.4ms  grid n=176  median=4506.7ms  P95=7357.9ms  <=10ms=0.6%  <=25ms=0.6%  <=50ms=1.1%
+fa-8782                   regions=  1  song_end=-17.1ms  grid n=52  median=8.2ms  P95=17.1ms  <=10ms=53.8%  <=25ms=100.0%  <=50ms=100.0%
+fa-4667                   regions=  3  song_end=+637.1ms  grid n=136  median=324.6ms  P95=1983.2ms  <=10ms=21.3%  <=25ms=22.8%  <=50ms=23.5%
+fa-488                    regions=  2  song_end=-80112.0ms  grid n=151  median=1154.3ms  P95=2865.8ms  <=10ms=0.0%  <=25ms=0.7%  <=50ms=2.0%
+fa-1499                   regions=  4  song_end=-192664.2ms  grid n=159  median=687.5ms  P95=3671.7ms  <=10ms=23.9%  <=25ms=24.5%  <=50ms=25.8%
+fa-8601                   regions=  4  song_end=+47310.4ms  grid n=182  median=1329.2ms  P95=2740.7ms  <=10ms=12.1%  <=25ms=12.1%  <=50ms=12.1%
+fa-11695                  regions=  4  song_end=-39415.6ms  grid n=368  median=526.6ms  P95=4927.4ms  <=10ms=25.0%  <=25ms=27.7%  <=50ms=29.1%
+fa-1991                   regions= 12  song_end=-689.1ms  grid n=830  median=28.9ms  P95=256.1ms  <=10ms=39.8%  <=25ms=49.2%  <=50ms=53.4%
+fa-8486                   regions=  7  song_end=-366.9ms  grid n=2239  median=25.5ms  P95=218.9ms  <=10ms=25.4%  <=25ms=49.7%  <=50ms=60.1%
+fa-2184                   regions= 12  song_end=-101876.5ms  grid n=708  median=696.1ms  P95=5254.4ms  <=10ms=21.2%  <=25ms=31.5%  <=50ms=36.9%
+fa-2191                   regions=  3  song_end=-79079.5ms  grid n=767  median=14619.9ms  P95=36962.2ms  <=10ms=0.1%  <=25ms=0.3%  <=50ms=0.3%
+fa-916                    regions=  1  song_end=+23519.7ms  grid n=32  median=0.1ms  P95=0.4ms  <=10ms=100.0%  <=25ms=100.0%  <=50ms=100.0%
+fa-11516                  regions=  2  song_end=-49511.2ms  grid n=64  median=76.3ms  P95=1767.4ms  <=10ms=6.2%  <=25ms=10.9%  <=50ms=18.8%
+fa-2194                   regions= 21  song_end=+30639.4ms  grid n=1410  median=15.5ms  P95=2486.8ms  <=10ms=39.9%  <=25ms=61.3%  <=50ms=72.6%
+fa-2224                   regions= 10  song_end=-98202.6ms  grid n=482  median=16.8ms  P95=4420.5ms  <=10ms=40.2%  <=25ms=51.2%  <=50ms=54.6%
+fa-2233                   regions=  5  song_end=-35938.4ms  grid n=160  median=347.7ms  P95=563.8ms  <=10ms=20.0%  <=25ms=20.0%  <=50ms=23.1%
+fa-8054                   regions=  2  song_end=-98333.5ms  grid n=108  median=1994.0ms  P95=7234.6ms  <=10ms=1.9%  <=25ms=1.9%  <=50ms=1.9%
+  fa-1978 [59.594,62.289] end=-6.7ms  grid n=48  median=5.0ms  P95=17.5ms  <=10ms=85.4%  <=25ms=100.0%  <=50ms=100.0%
+  fa-1978 [67.622,69.368] end=+852.6ms  grid n=32  median=0.7ms  P95=719.1ms  <=10ms=53.1%  <=25ms=53.1%  <=50ms=53.1%
+  fa-1978 [71.939,76.448] end=+536.4ms  grid n=80  median=562.1ms  P95=597.5ms  <=10ms=1.2%  <=25ms=1.2%  <=50ms=1.2%
+  fa-1978 [145.020,158.830] end=+0.2ms  grid n=224  median=0.1ms  P95=0.2ms  <=10ms=100.0%  <=25ms=100.0%  <=50ms=100.0%
+fa-1978                   regions=  4  song_end=+2981.4ms  grid n=384  median=0.2ms  P95=588.3ms  <=10ms=73.7%  <=25ms=75.5%  <=50ms=75.5%
+fa-1997                   regions=  1  song_end=+19161.9ms  grid n=39  median=33.3ms  P95=222.6ms  <=10ms=43.6%  <=25ms=46.2%  <=50ms=61.5%
+fa-2458                   regions=  1  song_end=-119662.7ms  grid n=247  median=7611.8ms  P95=11393.2ms  <=10ms=0.0%  <=25ms=0.0%  <=50ms=0.0%
+grid             n=22708  median=192.9ms  P95=11346.9ms  <=10ms=32.3%  <=25ms=38.5%  <=50ms=42.0%
+octave_grid      n=22708  median=21.2ms  P95=3784.9ms  <=10ms=42.8%  <=25ms=51.9%  <=50ms=58.8%
+snap_grid        n=22708  median=9.8ms  P95=51.3ms  <=10ms=50.4%  <=25ms=75.5%  <=50ms=94.7%
+fixed_grid       n=22708  median=35.6ms  P95=1286.9ms  <=10ms=36.4%  <=25ms=45.5%  <=50ms=54.7%
+closed_grid      n=5818  median=1.2ms  P95=18.6ms  <=10ms=88.8%  <=25ms=97.7%  <=50ms=99.8%
+ends             n=317  median=786.9ms  P95=7895.4ms  <=10ms=20.8%  <=25ms=24.9%  <=50ms=28.7%
+octave_ends      n=317  median=178.3ms  P95=4486.1ms  <=10ms=25.9%  <=25ms=33.8%  <=50ms=40.4%
+song_ends        n=71  median=30639.4ms  P95=216153.9ms  <=10ms=7.0%  <=25ms=8.5%  <=50ms=9.9%
+core_grid        n=12675  median=206.8ms  P95=18437.5ms  <=10ms=28.8%  <=25ms=37.2%  <=50ms=41.0%
+core_notes       n=1374  median=0.9ms  P95=1.3ms  <=10ms=100.0%  <=25ms=100.0%  <=50ms=100.0%
+notes            n=1406  median=0.9ms  P95=1.3ms  <=10ms=100.0%  <=25ms=100.0%  <=50ms=100.0%
+fixed_notes      n=1406  median=1.8ms  P95=2.5ms  <=10ms=100.0%  <=25ms=100.0%  <=50ms=100.0%
+closed_notes     n=1406  median=0.9ms  P95=1.3ms  <=10ms=100.0%  <=25ms=100.0%  <=50ms=100.0%
+Song-macro grid within 25 ms: 31.8% (71 songs)
+
+Additional Cytoid level; excluded from the 71-song benchmark totals.
+RIGHT NOWWW (TEAR ME APART) | CTD.json | 1 estimated tempo events
+chart heads=3476, zero-duration tempo spans=3, heads with zero tick duration=6
+notes            n=406  median=1000.0ms  P95=2217.7ms  <=10ms=31.3%  <=25ms=31.8%  <=50ms=35.5%
+core_notes       n=217  median=1658.2ms  P95=2235.8ms  <=10ms=3.7%  <=25ms=3.7%  <=50ms=10.1%
+octave_notes     n=406  median=998.1ms  P95=34287.0ms  <=10ms=32.3%  <=25ms=32.8%  <=50ms=36.5%
+fixed_notes      n=406  median=84.4ms  P95=1617.9ms  <=10ms=29.1%  <=25ms=31.3%  <=50ms=37.2%
+ends             n=10  median=833.3ms  P95=3847.0ms  <=10ms=30.0%  <=25ms=40.0%  <=50ms=40.0%
+closed_notes     n=122  median=0.0ms  P95=33.3ms  <=10ms=89.3%  <=25ms=90.2%  <=50ms=100.0%

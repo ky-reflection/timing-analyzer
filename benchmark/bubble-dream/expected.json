@@ -1,0 +1,61 @@
+{
+  "id": "bubble-dream",
+  "title": "Bubble Dream",
+  "artist": "CHON",
+  "style": "Math rock",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/354",
+    "archive": "https://assets.ppy.sh/artists/354/Newborn%20Sun/CHON%20-%20Bubble%20Dream.osz",
+    "chart": "CHON - Bubble Dream.osu",
+    "chart_sha256": "d4eea8c86c45695f7f312b83be4d35fc3fd4f57a0ef064299b93a95cda3d9235",
+    "audio_sha256": "f185203b87d59b5bd29bdbab106b240deb9f4164df3b4cd2eb26ab1de8ea4b28",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 50.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 171.8,
+  "tempo": [
+    {
+      "time": 0.293,
+      "bpm": 196.0
+    },
+    {
+      "time": 132.537,
+      "bpm": 179.0
+    },
+    {
+      "time": 133.207,
+      "bpm": 179.0
+    },
+    {
+      "time": 133.877,
+      "bpm": 157.0
+    },
+    {
+      "time": 134.641,
+      "bpm": 157.0
+    },
+    {
+      "time": 135.405,
+      "bpm": 153.0
+    },
+    {
+      "time": 135.797,
+      "bpm": 143.0
+    },
+    {
+      "time": 136.636,
+      "bpm": 133.0
+    },
+    {
+      "time": 137.087,
+      "bpm": 129.0
+    },
+    {
+      "time": 141.509,
+      "bpm": 155.0
+    }
+  ]
+}

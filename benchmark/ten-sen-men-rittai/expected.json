@@ -1,0 +1,36 @@
+{
+  "id": "ten-sen-men-rittai",
+  "title": "点、線、面、立体",
+  "artist": "Sound piercer",
+  "style": "EDM",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/334",
+    "archive": "https://assets.ppy.sh/artists/334/Songs/Sound%20piercer%20-%20Ten%2C%20Sen%2C%20Men%2C%20Rittai.osz",
+    "chart": "Sound piercer - Ten, Sen, Men, Rittai.osu",
+    "chart_sha256": "3c05b05d15a5d6f362916e63d84808b0dc5d1b01ede76298bc7adee9168e0444",
+    "audio_sha256": "bf341757639c400a473822bb9c5ebbcadfd4c5ff1e262d53c53fb68d57a79ea9",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 18.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        18,
+        18,
+        18,
+        18,
+        18,
+        17
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 128.0,
+  "tempo": [
+    {
+      "time": 0.124,
+      "bpm": 124.0
+    }
+  ]
+}

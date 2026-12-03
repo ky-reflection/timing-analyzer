@@ -1,0 +1,29 @@
+{
+  "id": "fa-8179",
+  "title": "RTRT",
+  "artist": "Mili",
+  "style": "Progressive Pop",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/331",
+    "archive": "https://assets.ppy.sh/artists/331/Miracle%20Milk/Mili%20-%20RTRT.osz",
+    "chart": "Mili - RTRT.osu",
+    "chart_sha256": "33a7c0937146b6f3ab5405aa56a970f6ad535597e20d6dd497b183505aef3a55",
+    "audio_sha256": "82900a57c268bd8dd9b3732deb9bfbaa764e937c8b6ab0fc6529108890e99561",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 38.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 210.4,
+  "tempo": [
+    {
+      "time": 0.295,
+      "bpm": 132.0
+    },
+    {
+      "time": 133.931,
+      "bpm": 132.0
+    }
+  ]
+}

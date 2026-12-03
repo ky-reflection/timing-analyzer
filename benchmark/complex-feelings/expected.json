@@ -1,0 +1,36 @@
+{
+  "id": "complex-feelings",
+  "title": "complex feelings about my own existence feat. jungkook",
+  "artist": "in love with a ghost",
+  "style": "Downtempo",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/257",
+    "archive": "https://assets.ppy.sh/artists/257/Songs/in%20love%20with%20a%20ghost%20-%20complex%20feelings%20about%20my%20own%20existence%20feat.%20jungkook.osz",
+    "chart": "in love with a ghost - complex feelings about my own existence feat. jungkook.osu",
+    "chart_sha256": "eb252cd2c75f43f636b63ba190a35300c8306d5848f6cb046f9f7b2b79badc18",
+    "audio_sha256": "2207bfedf7db6c6a6fb5a5d5894d6f7e0ced80b98bed94bbb86ac40beaa99f09",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 43.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        42,
+        43,
+        43,
+        44,
+        44,
+        44
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 99.4,
+  "tempo": [
+    {
+      "time": 19.255,
+      "bpm": 100.0
+    }
+  ]
+}

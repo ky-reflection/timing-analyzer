@@ -1,0 +1,25 @@
+{
+  "id": "fa-473",
+  "title": "MILLION DOLLAR",
+  "artist": "Cranky",
+  "style": "Trance",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/23",
+    "archive": "https://assets.ppy.sh/artists/23/osz/Cranky%20-%20MILLION%20DOLLAR.osz",
+    "chart": "Cranky - MILLION DOLLAR.osu",
+    "chart_sha256": "f0c194ed16dc981748f44df4925feb13f950afaeaa1ba5f89ea13b1880249d3e",
+    "audio_sha256": "cc28364e5cf47b5cdc2dc6c945bc77d2692a1e8209eb55e942883dfad76551f6",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 49.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 213.8,
+  "tempo": [
+    {
+      "time": 0.881,
+      "bpm": 143.0
+    }
+  ]
+}

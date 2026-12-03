@@ -1,0 +1,23 @@
+{
+  "id": "nhelv",
+  "title": "Nhelv",
+  "artist": "Silentroom × 駿",
+  "style": "Experimental electronic",
+  "source": {
+    "release": "https://manbow.nothing.sh/event/event.cgi?action=More_def&event=116&num=386",
+    "archive": "https://drive.usercontent.google.com/download?id=1LcwWS1su8wlAiD78Fdw1xQAdxR5Gpxtt&export=download&confirm=t",
+    "chart": "01.bme",
+    "chart_sha256": "a613edfb7f49479dd60d5eac854d4bd1beb629b92e1322f53572ca940b6223f0",
+    "method": "BMS keysound and BGM render, with #02/#03/#08/#09 timing"
+  },
+  "files": {
+    "audio": "audio.wav"
+  },
+  "comparison_end": 155.551765308,
+  "tempo": [
+    {
+      "time": 1.364489169,
+      "bpm": 175.89
+    }
+  ]
+}

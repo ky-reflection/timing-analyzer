@@ -1,0 +1,52 @@
+{
+  "id": "101-kittens",
+  "title": "101 kittens",
+  "artist": "Cranky",
+  "style": "Trance",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/23",
+    "archive": "https://assets.ppy.sh/artists/23/osz/Cranky%20-%20101%20kittens.osz?2019",
+    "chart": "Cranky - 101 kittens.osu",
+    "chart_sha256": "35a8ff9228e439aa25a37a051d2d34df49ac3c3b7a5a6718f9f61deefbcc7ef7",
+    "audio_sha256": "0c3ae33ba2f82f7f502d1cd6e24b16e5cc12bcf52567fbcac03867c11b45394f",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 21.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        21,
+        21,
+        20,
+        21,
+        21,
+        21
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 234.4,
+  "tempo": [
+    {
+      "time": 0.949,
+      "bpm": 63.0
+    },
+    {
+      "time": 1.906,
+      "bpm": 79.0
+    },
+    {
+      "time": 3.424,
+      "bpm": 73.0
+    },
+    {
+      "time": 8.188,
+      "bpm": 102.0
+    },
+    {
+      "time": 8.776,
+      "bpm": 150.0
+    }
+  ]
+}

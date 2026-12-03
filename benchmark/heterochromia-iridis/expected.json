@@ -1,0 +1,23 @@
+{
+  "id": "heterochromia-iridis",
+  "title": "Heterochromia Iridis[BEGINNER]",
+  "artist": "FOLiACETATE",
+  "style": "Breakcore",
+  "source": {
+    "release": "https://manbow.nothing.sh/event/event.cgi?action=More_def&event=85&num=43",
+    "archive": "https://drive.usercontent.google.com/download?id=1uT2sd2nS9Ur7G4evsVL95ioDZ2C7kdpA&export=download&confirm=t",
+    "chart": "_B7.bms",
+    "chart_sha256": "2e07726e67c6abb4171ea30e7aa4be3f22159d23176bb054af50e947a839d2d8",
+    "method": "BMS keysound and BGM render, with #02/#03/#08/#09 timing"
+  },
+  "files": {
+    "audio": "audio.wav"
+  },
+  "comparison_end": 125.919282511,
+  "tempo": [
+    {
+      "time": 2.152466368,
+      "bpm": 223.0
+    }
+  ]
+}

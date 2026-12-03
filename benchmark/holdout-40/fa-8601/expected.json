@@ -1,0 +1,77 @@
+{
+  "id": "fa-8601",
+  "title": "Sleepy Tea",
+  "artist": "CHON",
+  "style": "Math Rock",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/354",
+    "archive": "https://assets.ppy.sh/artists/354/Homey/CHON%20-%20Sleepy%20Tea.osz",
+    "chart": "CHON - Sleepy Tea.osu",
+    "chart_sha256": "604adf3c5438acf32d672cf709bee8897a14338bc9893f93eccefc87f1f8a383",
+    "audio_sha256": "c116270fcce4427c6643137cc30f669443c4c1ec6a6fe668ee795a583a5ed38f",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 40.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 177.1,
+  "tempo": [
+    {
+      "time": 11.18,
+      "bpm": 175.0
+    },
+    {
+      "time": 41.371,
+      "bpm": 177.0
+    },
+    {
+      "time": 42.036,
+      "bpm": 175.0
+    },
+    {
+      "time": 72.894,
+      "bpm": 175.0
+    },
+    {
+      "time": 89.694,
+      "bpm": 175.0
+    },
+    {
+      "time": 103.408,
+      "bpm": 87.5
+    },
+    {
+      "time": 107.235,
+      "bpm": 114.0
+    },
+    {
+      "time": 107.761,
+      "bpm": 109.0
+    },
+    {
+      "time": 108.311,
+      "bpm": 111.2
+    },
+    {
+      "time": 109.39,
+      "bpm": 113.0
+    },
+    {
+      "time": 109.92,
+      "bpm": 109.0
+    },
+    {
+      "time": 110.47,
+      "bpm": 87.7
+    },
+    {
+      "time": 124.153,
+      "bpm": 200.0
+    },
+    {
+      "time": 161.503,
+      "bpm": 196.0
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "moonlight-sonata",
+  "title": "Moonlight Sonata (Cranky Remix)",
+  "artist": "L. V. Beethoven",
+  "style": "Trance",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/23",
+    "archive": "https://assets.ppy.sh/artists/23/osz/L.%20V.%20Beethoven%20-%20Moonlight%20Sonata%20%28Cranky%20Remix%29.osz?20190510",
+    "chart": "L. V. Beethoven - Moonlight Sonata (Cranky Remix).osu",
+    "chart_sha256": "3079b25c7a4756dcb8202810e71e7f0c0bec016d23292e1c1d58986d931b29bc",
+    "audio_sha256": "3d344ec8baf7593c2d57ebfac50f93053634f3116c66060fa71262b762d97c10",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 46.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        46,
+        47,
+        46,
+        45,
+        47,
+        47
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 103.5,
+  "tempo": [
+    {
+      "time": 0.112,
+      "bpm": 168.0
+    },
+    {
+      "time": 10.826,
+      "bpm": 160.0
+    },
+    {
+      "time": 11.201,
+      "bpm": 149.0
+    },
+    {
+      "time": 11.603,
+      "bpm": 195.0
+    },
+    {
+      "time": 12.218,
+      "bpm": 168.0
+    },
+    {
+      "time": 12.932,
+      "bpm": 170.0
+    },
+    {
+      "time": 14.343,
+      "bpm": 175.0
+    },
+    {
+      "time": 15.028,
+      "bpm": 172.0
+    },
+    {
+      "time": 15.376,
+      "bpm": 168.0
+    },
+    {
+      "time": 15.733,
+      "bpm": 171.0
+    },
+    {
+      "time": 20.919,
+      "bpm": 168.0
+    },
+    {
+      "time": 21.454,
+      "bpm": 168.0
+    },
+    {
+      "time": 100.756,
+      "bpm": 168.0
+    }
+  ]
+}

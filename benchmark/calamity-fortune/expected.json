@@ -1,0 +1,23 @@
+{
+  "id": "calamity-fortune",
+  "title": "Calamity Fortune[SERPENT]",
+  "artist": "ZUN remixed by LeaF",
+  "style": "Artcore",
+  "source": {
+    "release": "https://leafbms.web.fc2.com/song.html",
+    "archive": "https://drive.usercontent.google.com/download?id=1S_oCp-Jo_JHLmU-k7nZ26oHvjt6LZtKS&export=download&confirm=t",
+    "chart": "_S.bms",
+    "chart_sha256": "f4c1113a2f8a6842c516767733bef6844f8142c5c8e96bfc885b325a0fe114c2",
+    "method": "BMS keysound and BGM render, with #02/#03/#08/#09 timing"
+  },
+  "files": {
+    "audio": "audio.wav"
+  },
+  "comparison_end": 133.2,
+  "tempo": [
+    {
+      "time": 2.4,
+      "bpm": 200.0
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "fa-2460",
+  "title": "Villain Virus [feat. かめりあ]",
+  "artist": "Kobaryo",
+  "style": "Speedcore",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/96",
+    "archive": "https://assets.ppy.sh/artists/96/osz/Kobaryo%20-%20Villain%20Virus%20%5Bfeat.%20Camellia%5D.osz?2020",
+    "chart": "Kobaryo - Villain Virus [feat. Camellia].osu",
+    "chart_sha256": "12141c59909c8d5fb981b8fe6e41fff633571293a7b3cc6d2e0ea3558fce40af",
+    "audio_sha256": "87071b97d8dba822dae2c1dfa5d01bfae10eeae7c8b9c2f60e8e102bafc54c99",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 40.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 267.7,
+  "tempo": [
+    {
+      "time": 2.002,
+      "bpm": 260.0
+    }
+  ]
+}

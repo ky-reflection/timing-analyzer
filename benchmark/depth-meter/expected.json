@@ -1,0 +1,24 @@
+{
+  "id": "depth-meter",
+  "title": "depth meter",
+  "artist": "Hyparpax",
+  "style": "Dub techno / ambient",
+  "source": {
+    "release": "https://hpx.getonpictochat.com/bms/",
+    "archive": "https://hpx.getonpictochat.com/bms/2022/hpx-depthmeter.zip",
+    "chart": "_depthmeter_7k_n.bms",
+    "chart_sha256": "c0313265739cb8466a1b3f6faed1f257bd083957da86485689fe679922168e56",
+    "method": "BMS keysound and BGM render, with #02/#03/#08/#09 timing",
+    "audio_sha256": "ec3a25ffdd026a423517dc34ddd8c51e9f24b1ea0ecccc8a480cdecd540f8f29"
+  },
+  "files": {
+    "audio": "audio.wav"
+  },
+  "comparison_end": 118.604651163,
+  "tempo": [
+    {
+      "time": 2.441860465,
+      "bpm": 172.0
+    }
+  ]
+}

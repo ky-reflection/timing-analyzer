@@ -1,0 +1,25 @@
+{
+  "id": "fa-7351",
+  "title": "Actual Reverse",
+  "artist": "siromaru",
+  "style": "Drumstep",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/226",
+    "archive": "https://assets.ppy.sh/artists/226/Reverse%20Clock/siromaru%20-%20Actual%20Reverse.osz",
+    "chart": "siromaru - Actual Reverse.osu",
+    "chart_sha256": "6d6fad20f9d5d4cd170e226e4911c0a9d1dd7b74539c2d6ea2b655f677d38a4a",
+    "audio_sha256": "19f346241cd851821664d88d11ad11b9bff09151fe60743c338c3eb4eba04153",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 50.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 184.3,
+  "tempo": [
+    {
+      "time": 0.947,
+      "bpm": 170.0
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "id": "fa-1499",
+  "title": "The Spark of the Archon",
+  "artist": "Native Construct",
+  "style": "Progressive Metal",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/50",
+    "archive": "https://assets.ppy.sh/artists/50/osz/Native%20Construct%20-%20The%20Spark%20of%20the%20Archon.osz",
+    "chart": "Native Construct - The Spark of the Archon.osu",
+    "chart_sha256": "4c57ac1e06aed3eb271c8dcfb67622dc312f49b67fc9432a8e0a49a08a852587",
+    "audio_sha256": "70c03011eb84ef75c95e7ea0662b26f3c52e4d028f3d8ca15736f546299da622",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 49.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 529.2,
+  "tempo": [
+    {
+      "time": 0.087,
+      "bpm": 120.0
+    },
+    {
+      "time": 126.087,
+      "bpm": 160.0
+    },
+    {
+      "time": 133.212,
+      "bpm": 160.0
+    },
+    {
+      "time": 138.837,
+      "bpm": 160.0
+    },
+    {
+      "time": 142.587,
+      "bpm": 160.0
+    },
+    {
+      "time": 145.025,
+      "bpm": 160.0
+    },
+    {
+      "time": 150.088,
+      "bpm": 160.0
+    },
+    {
+      "time": 155.15,
+      "bpm": 160.0
+    },
+    {
+      "time": 160.213,
+      "bpm": 160.0
+    },
+    {
+      "time": 165.275,
+      "bpm": 160.0
+    },
+    {
+      "time": 170.338,
+      "bpm": 160.0
+    },
+    {
+      "time": 175.4,
+      "bpm": 160.0
+    },
+    {
+      "time": 180.463,
+      "bpm": 160.0
+    },
+    {
+      "time": 185.526,
+      "bpm": 160.0
+    },
+    {
+      "time": 195.646,
+      "bpm": 160.0
+    },
+    {
+      "time": 200.709,
+      "bpm": 160.0
+    },
+    {
+      "time": 203.335,
+      "bpm": 160.0
+    },
+    {
+      "time": 257.34,
+      "bpm": 107.0
+    },
+    {
+      "time": 410.984,
+      "bpm": 107.0
+    },
+    {
+      "time": 420.237,
+      "bpm": 107.0
+    },
+    {
+      "time": 477.433,
+      "bpm": 98.333
+    },
+    {
+      "time": 478.653,
+      "bpm": 91.0
+    },
+    {
+      "time": 479.312,
+      "bpm": 90.0
+    },
+    {
+      "time": 479.978,
+      "bpm": 90.0
+    },
+    {
+      "time": 496.627,
+      "bpm": 90.0
+    },
+    {
+      "time": 498.627,
+      "bpm": 90.0
+    },
+    {
+      "time": 506.314,
+      "bpm": 90.0
+    },
+    {
+      "time": 506.647,
+      "bpm": 90.0
+    },
+    {
+      "time": 516.076,
+      "bpm": 89.0
+    },
+    {
+      "time": 517.12,
+      "bpm": 77.0
+    },
+    {
+      "time": 518.284,
+      "bpm": 74.0
+    },
+    {
+      "time": 518.689,
+      "bpm": 62.5
+    },
+    {
+      "time": 519.169,
+      "bpm": 58.5
+    },
+    {
+      "time": 519.681,
+      "bpm": 52.0
+    },
+    {
+      "time": 520.257,
+      "bpm": 45.5
+    }
+  ]
+}

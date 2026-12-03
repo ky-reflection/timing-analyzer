@@ -1,0 +1,43 @@
+Automatic BPM range per song | integer multiples equivalent
+Passing a song requires BPM within ±1 for at least 99% of scored time, all cuts hit with 0 extras, and at least 95% of both beat grids matched.
+Cuts and beats must be within ±25 ms. Both BPMs of a cut must also be within ±1.
+Score /100 is the mean of BPM time coverage, cut F1 and beat F1, as percentages.
+
+Group       Mean /100 Songs passed   BPM passed  Cuts passed Beats passed
+All              96.1        27/30        28/30        28/30        28/30
+Constant         96.1        27/30        28/30        28/30        28/30
+
+Tempo cuts across scored songs   0/0 hit, 0 missed, 25 extra
+
+Result lists the checks that failed. A dash under Cuts hit means the chart has no scored tempo changes.
+Song                Score /100 Result           BPM correct  Cuts hit Extra cuts          Beats hit Unmatched output beats   BPM search
+fa-8487                   52.7 BPM, CUTS, BEATS       82.7%         -         22    415/485 (85.6%)                    200   60–400
+fa-1893                  100.0 PASS                  100.0%         -          0   486/486 (100.0%)                      0   60–300
+fa-7967                  100.0 PASS                  100.0%         -          0   458/458 (100.0%)                      0   60–300
+fa-8600                  100.0 PASS                  100.0%         -          0   533/533 (100.0%)                      0   60–300
+fa-5667                   63.3 BPM, CUTS              93.9%         -          3    222/230 (96.5%)                     11   60–300
+fa-9325                  100.0 PASS                  100.0%         -          0   387/387 (100.0%)                      0   60–300
+fa-6094                  100.0 PASS                  100.0%         -          0  1241/1242 (99.9%)                      0   60–300
+fa-9899                  100.0 PASS                  100.0%         -          0   712/712 (100.0%)                      0   60–300
+fa-8190                  100.0 PASS                  100.0%         -          0    538/539 (99.8%)                      0   60–300
+fa-1665                  100.0 PASS                  100.0%         -          0   687/687 (100.0%)                      0   60–300
+fa-7345                  100.0 PASS                  100.0%         -          0   670/670 (100.0%)                      0   60–300
+fa-6530                  100.0 PASS                  100.0%         -          0   351/351 (100.0%)                      0   60–300
+fa-8597                  100.0 PASS                  100.0%         -          0    349/350 (99.7%)                      0   60–300
+fa-11652                 100.0 PASS                  100.0%         -          0   643/643 (100.0%)                      0   60–300
+fa-512                    99.9 PASS                  100.0%         -          0    305/306 (99.7%)                      0   60–300
+fa-8178                  100.0 PASS                  100.0%         -          0   601/601 (100.0%)                      0   60–300
+fa-684                   100.0 PASS                  100.0%         -          0 1217/1217 (100.0%)                      0   60–300
+fa-6555                  100.0 PASS                  100.0%         -          0   382/382 (100.0%)                      0   60–300
+fa-10367                 100.0 PASS                  100.0%         -          0   700/700 (100.0%)                      0   60–300
+fa-8780                  100.0 PASS                  100.0%         -          0   705/705 (100.0%)                      0   60–300
+fa-9906                  100.0 PASS                  100.0%         -          0 1070/1070 (100.0%)                      0   60–300
+fa-2719                  100.0 PASS                  100.0%         -          0   414/414 (100.0%)                      0   60–300
+fa-8394                  100.0 PASS                  100.0%         -          0   302/302 (100.0%)                      0   60–300
+fa-9552                  100.0 PASS                  100.0%         -          0   506/506 (100.0%)                      0   60–300
+fa-5861                  100.0 PASS                  100.0%         -          0   224/224 (100.0%)                      0   60–300
+fa-11668                 100.0 PASS                  100.0%         -          0   366/366 (100.0%)                      0   60–300
+fa-1666                  100.0 PASS                  100.0%         -          0   967/967 (100.0%)                      0   60–300
+fa-7970                  100.0 PASS                  100.0%         -          0   956/956 (100.0%)                      0   60–400
+fa-8396                  100.0 PASS                  100.0%         -          0   388/388 (100.0%)                      0   60–300
+fa-1895                   66.7 BEATS                 100.0%         -          0       0/317 (0.0%)                    316   60–300

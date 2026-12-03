@@ -1,0 +1,57 @@
+{
+  "id": "fa-8054",
+  "title": "GAMEBOY",
+  "artist": "Silentroom",
+  "style": "Hardcore",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/92",
+    "archive": "https://assets.ppy.sh/artists/92/Rainbow%20Frontier/Silentroom%20-%20GAMEBOY.osz",
+    "chart": "Silentroom - GAMEBOY.osu",
+    "chart_sha256": "86ee0423d77ee165b6b2b908ac0dce2985e69e21c9e25b8d71928cca76a59185",
+    "audio_sha256": "59ac8b887ef4cbcc0c9e25d96b12e8d80ab31d5fc0317d7f2fd9b62f4b63bef3",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 50.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 192.3,
+  "tempo": [
+    {
+      "time": 0.971,
+      "bpm": 105.0
+    },
+    {
+      "time": 165.541,
+      "bpm": 103.0
+    },
+    {
+      "time": 174.861,
+      "bpm": 99.0
+    },
+    {
+      "time": 175.77,
+      "bpm": 93.0
+    },
+    {
+      "time": 176.737,
+      "bpm": 99.0
+    },
+    {
+      "time": 177.343,
+      "bpm": 93.0
+    },
+    {
+      "time": 177.988,
+      "bpm": 86.25
+    },
+    {
+      "time": 180.074,
+      "bpm": 75.0
+    },
+    {
+      "time": 182.474,
+      "bpm": 64.0
+    }
+  ]
+}

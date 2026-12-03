@@ -1,0 +1,36 @@
+{
+  "id": "credits",
+  "title": "Credits",
+  "artist": "Frums",
+  "style": "IDM",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/68",
+    "archive": "https://assets.ppy.sh/artists/68/osz/Frums%20-%20Credits.osz",
+    "chart": "Frums - Credits.osu",
+    "chart_sha256": "2bc76ef94439b52435206a27fcd8bb723105c6fa2999ca31903df09529da2b91",
+    "audio_sha256": "a662342fef8cba83a4fd953ce517343fc504451853d03fbee3ef95ca6076f119",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 50.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        49,
+        51,
+        50,
+        49,
+        49,
+        51
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 96.5,
+  "tempo": [
+    {
+      "time": 0.206,
+      "bpm": 179.0
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "id": "fa-2184",
+  "title": "Mr. Invisible",
+  "artist": "Thank You Scientist",
+  "style": "Progressive Rock",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/83",
+    "archive": "https://assets.ppy.sh/artists/83/osz/Thank%20You%20Scientist%20-%20Mr.%20Invisible.osz?2020",
+    "chart": "Thank You Scientist - Mr. Invisible.osu",
+    "chart_sha256": "f61477e7213024aac68bb2407204e6d21298e716a0f88a2ff056259e6ac21b65",
+    "audio_sha256": "0a2cdf0dcd15cada4c1287cdefc24a968c9e09b770daad7e9509249176738ca1",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 19.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 451.0,
+  "tempo": [
+    {
+      "time": -0.212,
+      "bpm": 123.0
+    },
+    {
+      "time": 138.338,
+      "bpm": 118.0
+    },
+    {
+      "time": 139.354,
+      "bpm": 118.5
+    },
+    {
+      "time": 140.366,
+      "bpm": 117.5
+    },
+    {
+      "time": 141.259,
+      "bpm": 124.0
+    },
+    {
+      "time": 142.226,
+      "bpm": 123.0
+    },
+    {
+      "time": 151.25,
+      "bpm": 128.0
+    },
+    {
+      "time": 152.057,
+      "bpm": 128.0
+    },
+    {
+      "time": 152.408,
+      "bpm": 130.0
+    },
+    {
+      "time": 153.215,
+      "bpm": 125.5
+    },
+    {
+      "time": 154.171,
+      "bpm": 118.0
+    },
+    {
+      "time": 154.552,
+      "bpm": 123.5
+    },
+    {
+      "time": 155.649,
+      "bpm": 123.0
+    },
+    {
+      "time": 194.185,
+      "bpm": 130.0
+    },
+    {
+      "time": 194.646,
+      "bpm": 123.0
+    },
+    {
+      "time": 195.039,
+      "bpm": 123.0
+    },
+    {
+      "time": 195.648,
+      "bpm": 123.0
+    },
+    {
+      "time": 196.624,
+      "bpm": 123.0
+    },
+    {
+      "time": 237.599,
+      "bpm": 128.0
+    },
+    {
+      "time": 280.724,
+      "bpm": 84.5
+    },
+    {
+      "time": 282.854,
+      "bpm": 129.2
+    },
+    {
+      "time": 284.479,
+      "bpm": 128.5
+    },
+    {
+      "time": 288.214,
+      "bpm": 128.0
+    },
+    {
+      "time": 310.714,
+      "bpm": 127.5
+    },
+    {
+      "time": 314.478,
+      "bpm": 128.5
+    },
+    {
+      "time": 320.081,
+      "bpm": 115.5
+    },
+    {
+      "time": 320.6,
+      "bpm": 124.25
+    },
+    {
+      "time": 321.082,
+      "bpm": 128.0
+    },
+    {
+      "time": 321.55,
+      "bpm": 135.5
+    },
+    {
+      "time": 321.992,
+      "bpm": 127.75
+    },
+    {
+      "time": 329.506,
+      "bpm": 130.0
+    },
+    {
+      "time": 331.813,
+      "bpm": 129.0
+    },
+    {
+      "time": 333.208,
+      "bpm": 129.0
+    },
+    {
+      "time": 333.673,
+      "bpm": 122.0
+    },
+    {
+      "time": 334.41,
+      "bpm": 128.5
+    },
+    {
+      "time": 336.942,
+      "bpm": 119.0
+    },
+    {
+      "time": 337.448,
+      "bpm": 128.0
+    },
+    {
+      "time": 338.854,
+      "bpm": 128.0
+    },
+    {
+      "time": 354.776,
+      "bpm": 128.0
+    },
+    {
+      "time": 355.713,
+      "bpm": 128.0
+    },
+    {
+      "time": 356.666,
+      "bpm": 123.0
+    },
+    {
+      "time": 361.3,
+      "bpm": 133.0
+    },
+    {
+      "time": 361.525,
+      "bpm": 117.5
+    },
+    {
+      "time": 362.519,
+      "bpm": 123.0
+    },
+    {
+      "time": 396.665,
+      "bpm": 121.0
+    },
+    {
+      "time": 397.657,
+      "bpm": 132.0
+    },
+    {
+      "time": 398.338,
+      "bpm": 118.0
+    },
+    {
+      "time": 398.846,
+      "bpm": 123.0
+    },
+    {
+      "time": 399.577,
+      "bpm": 123.0
+    },
+    {
+      "time": 411.284,
+      "bpm": 123.0
+    },
+    {
+      "time": 411.527,
+      "bpm": 123.0
+    },
+    {
+      "time": 427.38,
+      "bpm": 123.0
+    },
+    {
+      "time": 428.355,
+      "bpm": 100.0
+    },
+    {
+      "time": 433.154,
+      "bpm": 70.5
+    },
+    {
+      "time": 436.558,
+      "bpm": 65.0
+    },
+    {
+      "time": 437.481,
+      "bpm": 55.555
+    }
+  ]
+}

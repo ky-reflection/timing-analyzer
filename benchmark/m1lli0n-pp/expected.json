@@ -1,0 +1,129 @@
+{
+  "id": "m1lli0n-pp",
+  "title": "M1LLI0N PP",
+  "artist": "かめりあ",
+  "style": "Full Flavor / multi-genre electronic",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/31",
+    "archive": "https://assets.ppy.sh/artists/31/Tera%20I_O/Camellia%20-%20M1LLI0N%20PP.osz",
+    "chart": "Camellia - M1LLI0N PP.osu",
+    "chart_sha256": "086816de045e17ebc5e4ac68d1073cab0597a89dc80aced8fedd80b95f8014da",
+    "audio_sha256": "4773423c9e570ead970e1ce1571fd4ac0c3e593e3407670cecb997f1c1c07adb",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 40.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 428.4,
+  "tempo": [
+    {
+      "time": 0.816,
+      "bpm": 234.0
+    },
+    {
+      "time": 174.148,
+      "bpm": 215.0
+    },
+    {
+      "time": 175.264,
+      "bpm": 198.0
+    },
+    {
+      "time": 176.476,
+      "bpm": 182.0
+    },
+    {
+      "time": 177.794,
+      "bpm": 167.0
+    },
+    {
+      "time": 179.231,
+      "bpm": 154.0
+    },
+    {
+      "time": 180.789,
+      "bpm": 141.0
+    },
+    {
+      "time": 182.491,
+      "bpm": 130.0
+    },
+    {
+      "time": 184.337,
+      "bpm": 125.0
+    },
+    {
+      "time": 207.377,
+      "bpm": 130.0
+    },
+    {
+      "time": 214.76,
+      "bpm": 135.0
+    },
+    {
+      "time": 221.864,
+      "bpm": 138.0
+    },
+    {
+      "time": 228.827,
+      "bpm": 142.0
+    },
+    {
+      "time": 235.587,
+      "bpm": 148.0
+    },
+    {
+      "time": 242.073,
+      "bpm": 152.0
+    },
+    {
+      "time": 248.388,
+      "bpm": 156.0
+    },
+    {
+      "time": 254.541,
+      "bpm": 160.0
+    },
+    {
+      "time": 260.541,
+      "bpm": 166.0
+    },
+    {
+      "time": 266.324,
+      "bpm": 172.0
+    },
+    {
+      "time": 271.905,
+      "bpm": 175.0
+    },
+    {
+      "time": 277.397,
+      "bpm": 180.0
+    },
+    {
+      "time": 278.73,
+      "bpm": 185.0
+    },
+    {
+      "time": 280.027,
+      "bpm": 192.0
+    },
+    {
+      "time": 281.277,
+      "bpm": 200.0
+    },
+    {
+      "time": 282.477,
+      "bpm": 212.0
+    },
+    {
+      "time": 283.609,
+      "bpm": 220.0
+    },
+    {
+      "time": 284.699,
+      "bpm": 234.0
+    }
+  ]
+}

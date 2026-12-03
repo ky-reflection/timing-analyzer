@@ -1,0 +1,45 @@
+{
+  "id": "fa-10121",
+  "title": "ultimer",
+  "artist": "ikaruga_nex",
+  "style": "Electronic",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/446",
+    "archive": "https://assets.ppy.sh/artists/446/ultimer/ikaruga%27nex%20-%20ultimer.osz",
+    "chart": "ikaruga_nex - ultimer.osu",
+    "chart_sha256": "9d04bd00fac9ae43797f94ff956c8c7e6110fbf96feacde5b831f35dcf2a12bb",
+    "audio_sha256": "94590d09cbcfe71d091b3a882a18da0e9acd45c20f1318369c86a4db5118ffc6",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 51.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 109.4,
+  "tempo": [
+    {
+      "time": 1.076,
+      "bpm": 230.0
+    },
+    {
+      "time": 34.467,
+      "bpm": 235.0
+    },
+    {
+      "time": 36.509,
+      "bpm": 240.0
+    },
+    {
+      "time": 38.509,
+      "bpm": 245.0
+    },
+    {
+      "time": 39.488,
+      "bpm": 250.0
+    },
+    {
+      "time": 40.448,
+      "bpm": 260.0
+    }
+  ]
+}

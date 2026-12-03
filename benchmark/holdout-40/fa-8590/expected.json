@@ -1,0 +1,25 @@
+{
+  "id": "fa-8590",
+  "title": "Dead End",
+  "artist": "CHON",
+  "style": "Math Rock",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/354",
+    "archive": "https://assets.ppy.sh/artists/354/CHON/CHON%20-%20Dead%20End.osz",
+    "chart": "CHON - Dead End.osu",
+    "chart_sha256": "074252c01a968ced6f24fa5f9848bcba8632ef3578495368fcc4d53b0d91beb7",
+    "audio_sha256": "656302498f4b057081dfdad20a313b5f2365c6da1d577efce1115760dd39fb1e",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 51.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 149.6,
+  "tempo": [
+    {
+      "time": 0.196,
+      "bpm": 161.0
+    }
+  ]
+}

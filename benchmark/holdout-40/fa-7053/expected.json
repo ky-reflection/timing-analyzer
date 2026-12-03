@@ -1,0 +1,29 @@
+{
+  "id": "fa-7053",
+  "title": "Unniv.",
+  "artist": "NILFRUITS",
+  "style": "J-Pop",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/278",
+    "archive": "https://assets.ppy.sh/artists/278/SHIMNEY/NILFRUITS%20-%20Unniv..osz",
+    "chart": "NILFRUITS - Unniv..osu",
+    "chart_sha256": "a5ff6c219462607737b783aaf2d0f400114410119a0a5266f7702e2338b03aad",
+    "audio_sha256": "fa475022bcdbc971dcd8dadcc3975f706619672a2632dc650c1f8d83f295360a",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 46.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 103.3,
+  "tempo": [
+    {
+      "time": 36.213,
+      "bpm": 100.0
+    },
+    {
+      "time": 91.704,
+      "bpm": 150.0
+    }
+  ]
+}

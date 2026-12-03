@@ -1,0 +1,25 @@
+{
+  "id": "fa-10043",
+  "title": "Lapis (影虎。remix)",
+  "artist": "SHIKI",
+  "style": "Electronic",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/438",
+    "archive": "https://assets.ppy.sh/artists/438/Songs/SHIKI%20-%20Lapis%20%28Kagetora.%20remix%29.osz",
+    "chart": "SHIKI - Lapis (Kagetora. remix).osu",
+    "chart_sha256": "032ebbd33ed29f118d4cd5cf2aa71a47b86303a6645906c58753f4dd8a3b0cd6",
+    "audio_sha256": "2fb0f578703241552cb4d6bc92604c209eb926f0dbbe8bf7f4d5b5a056c76ed9",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 28.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 400.3,
+  "tempo": [
+    {
+      "time": 2.793,
+      "bpm": 146.0
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "fa-1978",
+  "title": "ATHAZA",
+  "artist": "LeaF",
+  "style": "Artcore",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/73",
+    "archive": "https://assets.ppy.sh/artists/73/osz/LeaF%20-%20ATHAZA.osz",
+    "chart": "LeaF - ATHAZA.osu",
+    "chart_sha256": "3e0a0160d9485d49ed70316230c41c65daf6b24278def60e4a5fcff26119ae3b",
+    "audio_sha256": "d11b24b6d17c1390bacb836180284fc93875b5212b10d2697e8a205491bcc1be",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 49.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 159.2,
+  "tempo": [
+    {
+      "time": 0.452,
+      "bpm": 280.0
+    },
+    {
+      "time": 60.451,
+      "bpm": 270.0
+    },
+    {
+      "time": 60.673,
+      "bpm": 260.0
+    },
+    {
+      "time": 60.903,
+      "bpm": 247.5
+    },
+    {
+      "time": 61.145,
+      "bpm": 235.0
+    },
+    {
+      "time": 61.4,
+      "bpm": 270.0
+    },
+    {
+      "time": 68.511,
+      "bpm": 280.0
+    },
+    {
+      "time": 72.796,
+      "bpm": 270.0
+    },
+    {
+      "time": 73.684,
+      "bpm": 260.0
+    },
+    {
+      "time": 74.607,
+      "bpm": 247.5
+    },
+    {
+      "time": 75.091,
+      "bpm": 240.0
+    },
+    {
+      "time": 75.591,
+      "bpm": 280.0
+    },
+    {
+      "time": 145.877,
+      "bpm": 270.0
+    },
+    {
+      "time": 147.654,
+      "bpm": 260.0
+    },
+    {
+      "time": 149.5,
+      "bpm": 250.0
+    },
+    {
+      "time": 151.42,
+      "bpm": 240.0
+    },
+    {
+      "time": 153.42,
+      "bpm": 230.0
+    },
+    {
+      "time": 155.506,
+      "bpm": 220.0
+    },
+    {
+      "time": 157.687,
+      "bpm": 210.0
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "fa-7349",
+  "title": "Reverse Clock",
+  "artist": "INNOCENT NOIZE",
+  "style": "Speedcore",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/226",
+    "archive": "https://assets.ppy.sh/artists/226/Reverse%20Clock/INNOCENT%20NOIZE%20-%20Reverse%20Clock.osz",
+    "chart": "INNOCENT NOIZE - Reverse Clock.osu",
+    "chart_sha256": "145700d2499965a3d8f0c88478010cd0e8ea8e19ac7c982d21432b891c666e35",
+    "audio_sha256": "ede519401e4aeac1249345727a80b414a27695fed93de22486b1e82d6f5924a3",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 45.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 221.3,
+  "tempo": [
+    {
+      "time": 0.284,
+      "bpm": 135.0
+    }
+  ]
+}

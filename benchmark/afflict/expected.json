@@ -1,0 +1,44 @@
+{
+  "id": "afflict",
+  "title": "Afflict",
+  "artist": "Laur feat. Risa Yuzuki",
+  "style": "Electronic",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/527",
+    "archive": "https://assets.ppy.sh/artists/527/Songs/Laur%20feat.%20Risa%20Yuzuki%20-%20Afflict.osz",
+    "chart": "Laur feat. Risa Yuzuki - Afflict.osu",
+    "chart_sha256": "403fd1ad0b9a9735eb033055a2c8c2ae2ab4467d34de6ddbc4494529b09b11bc",
+    "audio_sha256": "8aebcbf029ef4a8bf566d1c70b75ffaf9550d5278dcbeff1f4fc8c84dffb6c68",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 54.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        55,
+        54,
+        54,
+        55,
+        55,
+        55
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 246.1,
+  "tempo": [
+    {
+      "time": 8.297,
+      "bpm": 290.0
+    },
+    {
+      "time": 107.607,
+      "bpm": 200.0
+    },
+    {
+      "time": 131.607,
+      "bpm": 290.0
+    }
+  ]
+}

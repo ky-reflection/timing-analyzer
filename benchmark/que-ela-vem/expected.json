@@ -1,0 +1,36 @@
+{
+  "id": "que-ela-vem",
+  "title": "Que ela vem",
+  "artist": "Shibayan feat. nachi",
+  "style": "Electronic",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/432",
+    "archive": "https://assets.ppy.sh/artists/432/TOHO%20BOSSA%20NOVA%203/Shibayan_feat._nachi_-_Que_ela_vem.osz",
+    "chart": "Shibayan feat. nachi - Que ela vem.osu",
+    "chart_sha256": "3fff574b2d7c5f9b13d7050144e73179d1119bcc11d5c19eec6d68c7fbd1db68",
+    "audio_sha256": "858b96a71e5751f72f3f4a902b0c273fb89c7436241d765223a6732d0f6190a8",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 47.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        47,
+        47,
+        47,
+        47,
+        47,
+        47
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 122.0,
+  "tempo": [
+    {
+      "time": 0.927,
+      "bpm": 90.0
+    }
+  ]
+}

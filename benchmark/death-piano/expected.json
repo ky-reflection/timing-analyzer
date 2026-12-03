@@ -1,0 +1,144 @@
+{
+  "id": "death-piano",
+  "title": "d e a t h  p i a n o ~for four pianos~",
+  "artist": "xi",
+  "style": "Electronic",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/727",
+    "archive": "https://assets.ppy.sh/artists/727/Songs/xi%20-%20d%20e%20a%20t%20h%20%20p%20i%20a%20n%20o%20%7Efor%20four%20pianos%7E.osz",
+    "chart": "xi - d e a t h  p i a n o ~for four pianos~.osu",
+    "chart_sha256": "4255abf82d7b3db90ebcbf99379de8f423d069f35cf0db454d44af5229bbc80e",
+    "audio_sha256": "29133d91627ff58b24bae426ad3c4c914858408bf8dc8ba4a6f0b234482b3f3c",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 46.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        49,
+        44,
+        43,
+        47,
+        49,
+        51
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 172.3,
+  "tempo": [
+    {
+      "time": 0.357,
+      "bpm": 170.0
+    },
+    {
+      "time": 37.062,
+      "bpm": 128.0
+    },
+    {
+      "time": 44.562,
+      "bpm": 170.0
+    },
+    {
+      "time": 92.561,
+      "bpm": 170.0
+    },
+    {
+      "time": 94.325,
+      "bpm": 170.0
+    },
+    {
+      "time": 100.677,
+      "bpm": 170.0
+    },
+    {
+      "time": 102.441,
+      "bpm": 170.0
+    },
+    {
+      "time": 108.793,
+      "bpm": 170.0
+    },
+    {
+      "time": 110.557,
+      "bpm": 170.0
+    },
+    {
+      "time": 116.909,
+      "bpm": 170.0
+    },
+    {
+      "time": 118.673,
+      "bpm": 170.0
+    },
+    {
+      "time": 120.79,
+      "bpm": 173.0
+    },
+    {
+      "time": 126.339,
+      "bpm": 140.0
+    },
+    {
+      "time": 129.767,
+      "bpm": 145.0
+    },
+    {
+      "time": 133.077,
+      "bpm": 150.0
+    },
+    {
+      "time": 134.677,
+      "bpm": 155.0
+    },
+    {
+      "time": 136.225,
+      "bpm": 160.0
+    },
+    {
+      "time": 136.975,
+      "bpm": 165.0
+    },
+    {
+      "time": 137.702,
+      "bpm": 170.0
+    },
+    {
+      "time": 154.643,
+      "bpm": 175.0
+    },
+    {
+      "time": 156.014,
+      "bpm": 180.0
+    },
+    {
+      "time": 157.014,
+      "bpm": 185.0
+    },
+    {
+      "time": 158.311,
+      "bpm": 180.0
+    },
+    {
+      "time": 158.644,
+      "bpm": 190.0
+    },
+    {
+      "time": 161.17,
+      "bpm": 195.0
+    },
+    {
+      "time": 163.016,
+      "bpm": 154.0
+    },
+    {
+      "time": 163.601,
+      "bpm": 167.0
+    },
+    {
+      "time": 166.5,
+      "bpm": 160.0
+    }
+  ]
+}

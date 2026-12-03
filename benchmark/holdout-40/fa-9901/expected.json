@@ -1,0 +1,25 @@
+{
+  "id": "fa-9901",
+  "title": "彼と彼女とわたしの話",
+  "artist": "Shibayan feat. yana",
+  "style": "Electronic",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/432",
+    "archive": "https://assets.ppy.sh/artists/432/Otome%20cute/Shibayan%20feat.%20yana%20-%20Kare%20to%20Kanojo%20to%20Watashi%20no%20Hanashi.osz",
+    "chart": "Shibayan feat. yana - Kare to Kanojo to Watashi no Hanashi.osu",
+    "chart_sha256": "6610af4b703b7d3976f016c48783e2ab9a3b5d771595b06d251dc31e36eee843",
+    "audio_sha256": "2545c2aa84cca5e92c39d9631502f02b0a37f3165fddb40e64002b87771cbedd",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 47.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 287.1,
+  "tempo": [
+    {
+      "time": 0.711,
+      "bpm": 117.0
+    }
+  ]
+}

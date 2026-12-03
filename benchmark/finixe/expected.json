@@ -1,0 +1,23 @@
+{
+  "id": "finixe",
+  "title": "Finixe",
+  "artist": "Silentroom × iimo",
+  "style": "Hardcore",
+  "source": {
+    "release": "https://manbow.nothing.sh/event/event.cgi?action=More_def&event=116&num=349",
+    "archive": "https://drive.usercontent.google.com/download?id=1JwsCyCtHDs9EjVRvGvkSiflr0O3DCEpA&export=download&confirm=t",
+    "chart": "04.bme",
+    "chart_sha256": "fa4cc9cf2c889dd395aaa5df2bf82bfbfec5ae943fdd6aaeae54bb22d259e0d6",
+    "method": "BMS keysound and BGM render, with #02/#03/#08/#09 timing"
+  },
+  "files": {
+    "audio": "audio.wav"
+  },
+  "comparison_end": 160.540540541,
+  "tempo": [
+    {
+      "time": 1.081081081,
+      "bpm": 222.0
+    }
+  ]
+}

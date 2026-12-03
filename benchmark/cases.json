@@ -1,0 +1,662 @@
+[
+  {
+    "id": "jidai",
+    "group": "constant",
+    "band": "60–<100",
+    "reference": "benchmark/jidai/expected.json"
+  },
+  {
+    "id": "apartment-noise",
+    "group": "constant",
+    "band": "60–<100",
+    "reference": "benchmark/apartment-noise/expected.json"
+  },
+  {
+    "id": "limen",
+    "group": "constant",
+    "band": "60–<100",
+    "reference": "benchmark/limen/expected.json"
+  },
+  {
+    "id": "wavetapper",
+    "group": "constant",
+    "band": "100–<140",
+    "reference": "benchmark/wavetapper/expected.json"
+  },
+  {
+    "id": "venue",
+    "group": "constant",
+    "band": "100–<140",
+    "reference": "benchmark/venue/expected.json"
+  },
+  {
+    "id": "marenol",
+    "group": "constant",
+    "band": "140–<180",
+    "reference": "benchmark/marenol/expected.json"
+  },
+  {
+    "id": "ribido",
+    "group": "constant",
+    "band": "140–<180",
+    "reference": "benchmark/ribido/expected.json"
+  },
+  {
+    "id": "r176",
+    "group": "constant",
+    "band": "180–<220",
+    "reference": "benchmark/r176/expected.json"
+  },
+  {
+    "id": "homura",
+    "group": "constant",
+    "band": "180–<220",
+    "reference": "benchmark/homura/expected.json"
+  },
+  {
+    "id": "shirohitorisama",
+    "group": "constant",
+    "band": "220–300",
+    "reference": "tests/fixtures/shirohitorisama/expected.json",
+    "comparison_end": 178.4
+  },
+  {
+    "id": "doppelganger",
+    "group": "constant",
+    "band": "220–300",
+    "reference": "benchmark/doppelganger/expected.json"
+  },
+  {
+    "id": "dew",
+    "group": "variable",
+    "type": "step",
+    "reference": "benchmark/dew/expected.json"
+  },
+  {
+    "id": "skia",
+    "group": "variable",
+    "type": "short-plateaus-and-ritardando",
+    "reference": "tests/fixtures/skia/expected.json",
+    "comparison_end": 170.8
+  },
+  {
+    "id": "aleph0",
+    "group": "variable",
+    "type": "octaves-and-one-bpm-per-beat",
+    "reference": "tests/fixtures/aleph0/expected.json"
+  },
+  {
+    "id": "bpm-plus-one",
+    "group": "variable",
+    "type": "one-bpm-per-two-beats",
+    "reference": "benchmark/bpm-plus-one/expected.json"
+  },
+  {
+    "id": "m1lli0n-pp",
+    "group": "variable",
+    "type": "stepwise-deceleration-and-acceleration",
+    "reference": "benchmark/m1lli0n-pp/expected.json"
+  },
+  {
+    "id": "hall",
+    "group": "variable",
+    "type": "multi-stage-acceleration-and-deceleration",
+    "reference": "benchmark/hall/expected.json"
+  },
+  {
+    "id": "qyoh",
+    "group": "variable",
+    "type": "very-short-fractional-changes",
+    "reference": "benchmark/qyoh/expected.json"
+  },
+  {
+    "id": "alive",
+    "group": "variable",
+    "type": "sub-beat-ritardando",
+    "reference": "tests/fixtures/alive/expected.json",
+    "comparison_end": 132.1
+  },
+  {
+    "id": "l2m",
+    "group": "constant",
+    "band": "60–<100",
+    "reference": "benchmark/l2m/expected.json"
+  },
+  {
+    "id": "crystal-glass",
+    "group": "constant",
+    "band": "60–<100",
+    "reference": "benchmark/crystal-glass/expected.json"
+  },
+  {
+    "id": "nineteen-zz",
+    "group": "constant",
+    "band": "60–<100",
+    "reference": "benchmark/nineteen-zz/expected.json"
+  },
+  {
+    "id": "blanclands",
+    "group": "constant",
+    "band": "100–<140",
+    "reference": "benchmark/blanclands/expected.json"
+  },
+  {
+    "id": "sandgrains",
+    "group": "constant",
+    "band": "100–<140",
+    "reference": "benchmark/sandgrains/expected.json"
+  },
+  {
+    "id": "step-to-sky",
+    "group": "constant",
+    "band": "100–<140",
+    "reference": "benchmark/step-to-sky/expected.json"
+  },
+  {
+    "id": "poison-affection",
+    "group": "constant",
+    "band": "100–<140",
+    "reference": "benchmark/poison-affection/expected.json"
+  },
+  {
+    "id": "wildred",
+    "group": "constant",
+    "band": "140–<180",
+    "reference": "benchmark/wildred/expected.json"
+  },
+  {
+    "id": "shannon",
+    "group": "constant",
+    "band": "140–<180",
+    "reference": "benchmark/shannon/expected.json"
+  },
+  {
+    "id": "nhelv",
+    "group": "constant",
+    "band": "140–<180",
+    "reference": "benchmark/nhelv/expected.json"
+  },
+  {
+    "id": "hello-my-future",
+    "group": "constant",
+    "band": "180–<220",
+    "reference": "benchmark/hello-my-future/expected.json"
+  },
+  {
+    "id": "evanescent",
+    "group": "constant",
+    "band": "180–<220",
+    "reference": "benchmark/evanescent/expected.json"
+  },
+  {
+    "id": "calamity-fortune",
+    "group": "constant",
+    "band": "180–<220",
+    "reference": "benchmark/calamity-fortune/expected.json"
+  },
+  {
+    "id": "finixe",
+    "group": "constant",
+    "band": "220–300",
+    "reference": "benchmark/finixe/expected.json"
+  },
+  {
+    "id": "freedom-dive",
+    "group": "constant",
+    "band": "220–300",
+    "reference": "benchmark/freedom-dive/expected.json"
+  },
+  {
+    "id": "heterochromia-iridis",
+    "group": "constant",
+    "band": "220–300",
+    "reference": "benchmark/heterochromia-iridis/expected.json"
+  },
+  {
+    "id": "24eeev0",
+    "group": "variable",
+    "type": "stepwise-acceleration",
+    "reference": "benchmark/24eeev0/expected.json"
+  },
+  {
+    "id": "aragami",
+    "group": "variable",
+    "type": "slow-intro-uptempo-and-final-ritardando",
+    "reference": "benchmark/aragami/expected.json"
+  },
+  {
+    "id": "bubble-dream",
+    "group": "variable",
+    "type": "live-band-deceleration-and-return",
+    "reference": "benchmark/bubble-dream/expected.json"
+  },
+  {
+    "id": "fluffy",
+    "group": "variable",
+    "type": "live-band-outro-ritardando",
+    "reference": "benchmark/fluffy/expected.json"
+  },
+  {
+    "id": "jam-with-pancake",
+    "group": "variable",
+    "type": "outro-deceleration-and-acceleration",
+    "reference": "benchmark/jam-with-pancake/expected.json"
+  },
+  {
+    "id": "mere-fancy",
+    "group": "variable",
+    "type": "fractional-tempo-and-final-ritardando",
+    "reference": "benchmark/mere-fancy/expected.json"
+  },
+  {
+    "id": "sedap-malam",
+    "group": "variable",
+    "type": "low-tempo-expressive-drift-and-ritardando",
+    "reference": "benchmark/sedap-malam/expected.json"
+  },
+  {
+    "id": "xnor",
+    "group": "variable",
+    "type": "multi-stage-tempo-plateaus",
+    "reference": "benchmark/xnor/expected.json"
+  },
+  {
+    "id": "lemonade",
+    "group": "constant",
+    "reference": "benchmark/lemonade/expected.json",
+    "cohort": "expansion",
+    "band": "<60"
+  },
+  {
+    "id": "all-time",
+    "group": "constant",
+    "reference": "benchmark/all-time/expected.json",
+    "cohort": "expansion",
+    "band": "60–<100"
+  },
+  {
+    "id": "bathtub-mermaid",
+    "group": "constant",
+    "reference": "benchmark/bathtub-mermaid/expected.json",
+    "cohort": "expansion",
+    "band": "60–<100"
+  },
+  {
+    "id": "gakkou-yasunda",
+    "group": "constant",
+    "reference": "benchmark/gakkou-yasunda/expected.json",
+    "cohort": "expansion",
+    "band": "60–<100"
+  },
+  {
+    "id": "endless-artificial",
+    "group": "constant",
+    "reference": "benchmark/endless-artificial/expected.json",
+    "cohort": "expansion",
+    "band": "60–<100"
+  },
+  {
+    "id": "que-ela-vem",
+    "group": "constant",
+    "reference": "benchmark/que-ela-vem/expected.json",
+    "cohort": "expansion",
+    "band": "60–<100"
+  },
+  {
+    "id": "pleasure-ritual",
+    "group": "constant",
+    "reference": "benchmark/pleasure-ritual/expected.json",
+    "cohort": "expansion",
+    "band": "60–<100"
+  },
+  {
+    "id": "complex-feelings",
+    "group": "constant",
+    "reference": "benchmark/complex-feelings/expected.json",
+    "cohort": "expansion",
+    "band": "100–<140"
+  },
+  {
+    "id": "we-were-lovers",
+    "group": "constant",
+    "reference": "benchmark/we-were-lovers/expected.json",
+    "cohort": "expansion",
+    "band": "100–<140"
+  },
+  {
+    "id": "le-cirque-de-minuit",
+    "group": "constant",
+    "reference": "benchmark/le-cirque-de-minuit/expected.json",
+    "cohort": "expansion",
+    "band": "100–<140"
+  },
+  {
+    "id": "ji-euns-sunset",
+    "group": "constant",
+    "reference": "benchmark/ji-euns-sunset/expected.json",
+    "cohort": "expansion",
+    "band": "100–<140"
+  },
+  {
+    "id": "ten-sen-men-rittai",
+    "group": "constant",
+    "reference": "benchmark/ten-sen-men-rittai/expected.json",
+    "cohort": "expansion",
+    "band": "100–<140"
+  },
+  {
+    "id": "elegante",
+    "group": "constant",
+    "reference": "benchmark/elegante/expected.json",
+    "cohort": "expansion",
+    "band": "100–<140"
+  },
+  {
+    "id": "magik-motion",
+    "group": "constant",
+    "reference": "benchmark/magik-motion/expected.json",
+    "cohort": "expansion",
+    "band": "140–<180"
+  },
+  {
+    "id": "milk",
+    "group": "constant",
+    "reference": "benchmark/milk/expected.json",
+    "cohort": "expansion",
+    "band": "140–<180"
+  },
+  {
+    "id": "blaze-your-soul",
+    "group": "constant",
+    "reference": "benchmark/blaze-your-soul/expected.json",
+    "cohort": "expansion",
+    "band": "140–<180"
+  },
+  {
+    "id": "mephisto",
+    "group": "constant",
+    "reference": "benchmark/mephisto/expected.json",
+    "cohort": "expansion",
+    "band": "140–<180"
+  },
+  {
+    "id": "lyrith",
+    "group": "constant",
+    "reference": "benchmark/lyrith/expected.json",
+    "cohort": "expansion",
+    "band": "140–<180"
+  },
+  {
+    "id": "credits",
+    "group": "constant",
+    "reference": "benchmark/credits/expected.json",
+    "cohort": "expansion",
+    "band": "140–<180"
+  },
+  {
+    "id": "mopemope",
+    "group": "constant",
+    "reference": "benchmark/mopemope/expected.json",
+    "cohort": "expansion",
+    "band": "180–<220"
+  },
+  {
+    "id": "re-end-of-a-dream",
+    "group": "constant",
+    "reference": "benchmark/re-end-of-a-dream/expected.json",
+    "cohort": "expansion",
+    "band": "180–<220"
+  },
+  {
+    "id": "new-han-river-anthem",
+    "group": "constant",
+    "reference": "benchmark/new-han-river-anthem/expected.json",
+    "cohort": "expansion",
+    "band": "140–<180"
+  },
+  {
+    "id": "pixel-planet",
+    "group": "constant",
+    "reference": "benchmark/pixel-planet/expected.json",
+    "cohort": "expansion",
+    "band": "220–<300"
+  },
+  {
+    "id": "chronomia",
+    "group": "constant",
+    "reference": "benchmark/chronomia/expected.json",
+    "cohort": "expansion",
+    "band": "220–<300"
+  },
+  {
+    "id": "abhory",
+    "group": "constant",
+    "reference": "benchmark/abhory/expected.json",
+    "cohort": "expansion",
+    "band": "220–<300"
+  },
+  {
+    "id": "last-noble-flame",
+    "group": "constant",
+    "reference": "benchmark/last-noble-flame/expected.json",
+    "cohort": "expansion",
+    "band": "220–<300"
+  },
+  {
+    "id": "gokusai-sekai",
+    "group": "constant",
+    "reference": "benchmark/gokusai-sekai/expected.json",
+    "cohort": "expansion",
+    "band": "220–<300"
+  },
+  {
+    "id": "count-down-321",
+    "group": "constant",
+    "reference": "benchmark/count-down-321/expected.json",
+    "cohort": "expansion",
+    "band": "300+"
+  },
+  {
+    "id": "kokushi-musou",
+    "group": "constant",
+    "reference": "benchmark/kokushi-musou/expected.json",
+    "cohort": "expansion",
+    "band": "300+"
+  },
+  {
+    "id": "hello-bpm-2021",
+    "group": "variable",
+    "reference": "benchmark/hello-bpm-2021/expected.json",
+    "cohort": "expansion",
+    "type": "very-fast-stepped-acceleration-and-resets"
+  },
+  {
+    "id": "resonant-musical-automaton",
+    "group": "variable",
+    "reference": "benchmark/resonant-musical-automaton/expected.json",
+    "cohort": "expansion",
+    "type": "short-plateaus-and-wide-tempo-jumps"
+  },
+  {
+    "id": "bermuda-triangle",
+    "group": "variable",
+    "reference": "benchmark/bermuda-triangle/expected.json",
+    "cohort": "expansion",
+    "type": "late-ritardando-and-resumption"
+  },
+  {
+    "id": "cant-wait",
+    "group": "variable",
+    "reference": "benchmark/cant-wait/expected.json",
+    "cohort": "expansion",
+    "type": "small-opening-steps-and-return"
+  },
+  {
+    "id": "waterslide",
+    "group": "variable",
+    "reference": "benchmark/waterslide/expected.json",
+    "cohort": "expansion",
+    "type": "late-stepwise-deceleration"
+  },
+  {
+    "id": "if-chon",
+    "group": "variable",
+    "reference": "benchmark/if-chon/expected.json",
+    "cohort": "expansion",
+    "type": "live-drum-outro-with-rapid-tempo-changes"
+  },
+  {
+    "id": "101-kittens",
+    "group": "variable",
+    "reference": "benchmark/101-kittens/expected.json",
+    "cohort": "expansion",
+    "type": "short-variations-before-long-plateau"
+  },
+  {
+    "id": "power-of-love",
+    "group": "variable",
+    "reference": "benchmark/power-of-love/expected.json",
+    "cohort": "expansion",
+    "type": "multi-stage-low-tempo-excursion"
+  },
+  {
+    "id": "moonlight-sonata",
+    "group": "variable",
+    "reference": "benchmark/moonlight-sonata/expected.json",
+    "cohort": "expansion",
+    "type": "short-tempo-plateaus"
+  },
+  {
+    "id": "nisemono",
+    "group": "variable",
+    "reference": "benchmark/nisemono/expected.json",
+    "cohort": "expansion",
+    "type": "wide-multi-stage-tempo-changes"
+  },
+  {
+    "id": "theyaremanycolors",
+    "group": "variable",
+    "reference": "benchmark/theyaremanycolors/expected.json",
+    "cohort": "expansion",
+    "type": "multiple-step-changes"
+  },
+  {
+    "id": "swan-song",
+    "group": "variable",
+    "reference": "benchmark/swan-song/expected.json",
+    "cohort": "expansion",
+    "type": "expressive-drift-and-tempo-plateaus"
+  },
+  {
+    "id": "hole-dwelling",
+    "group": "variable",
+    "reference": "benchmark/hole-dwelling/expected.json",
+    "cohort": "expansion",
+    "type": "slow-step"
+  },
+  {
+    "id": "sound-chimera",
+    "group": "variable",
+    "reference": "benchmark/sound-chimera/expected.json",
+    "cohort": "expansion",
+    "type": "step-changes-and-short-transitions"
+  },
+  {
+    "id": "afflict",
+    "group": "variable",
+    "reference": "benchmark/afflict/expected.json",
+    "cohort": "expansion",
+    "type": "two-large-step-changes"
+  },
+  {
+    "id": "chromatic-aberration",
+    "group": "variable",
+    "reference": "benchmark/chromatic-aberration/expected.json",
+    "cohort": "expansion",
+    "type": "progressive-rock-tempo-changes"
+  },
+  {
+    "id": "gaviscon",
+    "group": "variable",
+    "reference": "benchmark/gaviscon/expected.json",
+    "cohort": "expansion",
+    "type": "breakcore-jumps-and-short-steps"
+  },
+  {
+    "id": "barbecue",
+    "group": "variable",
+    "reference": "benchmark/barbecue/expected.json",
+    "cohort": "expansion",
+    "type": "alternating-tempo-plateaus"
+  },
+  {
+    "id": "l-uxor",
+    "group": "variable",
+    "reference": "benchmark/l-uxor/expected.json",
+    "cohort": "expansion",
+    "type": "small-fractional-bpm-steps"
+  },
+  {
+    "id": "do-i-smile",
+    "group": "variable",
+    "reference": "benchmark/do-i-smile/expected.json",
+    "cohort": "expansion",
+    "type": "dense-tempo-events-and-high-bpm-excursions"
+  },
+  {
+    "id": "death-piano",
+    "group": "variable",
+    "reference": "benchmark/death-piano/expected.json",
+    "cohort": "expansion",
+    "type": "short-tempo-steps-and-returns"
+  },
+  {
+    "id": "world-fragments-i",
+    "group": "variable",
+    "reference": "benchmark/world-fragments-i/expected.json",
+    "cohort": "expansion",
+    "type": "low-tempo-rise-and-steps"
+  },
+  {
+    "id": "world-fragments-iii",
+    "group": "variable",
+    "reference": "benchmark/world-fragments-iii/expected.json",
+    "cohort": "expansion",
+    "type": "expressive-multi-stage-tempo-changes"
+  },
+  {
+    "id": "sick-rock-crazy",
+    "group": "variable",
+    "reference": "benchmark/sick-rock-crazy/expected.json",
+    "cohort": "expansion",
+    "type": "short-returning-tempo-steps"
+  },
+  {
+    "id": "gelv1",
+    "group": "constant",
+    "reference": "benchmark/gelv1/expected.json",
+    "cohort": "expansion",
+    "band": "100–<140"
+  },
+  {
+    "id": "depth-meter",
+    "group": "constant",
+    "reference": "benchmark/depth-meter/expected.json",
+    "cohort": "expansion",
+    "band": "140–<180"
+  },
+  {
+    "id": "gelv2",
+    "group": "constant",
+    "reference": "benchmark/gelv2/expected.json",
+    "cohort": "expansion",
+    "band": "100–<140"
+  },
+  {
+    "id": "elation",
+    "group": "constant",
+    "reference": "benchmark/elation/expected.json",
+    "cohort": "expansion",
+    "band": "140–<180"
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "id": "fa-1257",
+  "title": "Real Thing",
+  "artist": "KNOWER",
+  "style": "EDM",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/48",
+    "archive": "https://assets.ppy.sh/artists/48/osz/KNOWER%20-%20Real%20Thing.osz",
+    "chart": "KNOWER - Real Thing.osu",
+    "chart_sha256": "b57424af7f9e294f3006a6eb0b1d7ace52c10d9ba86747aff28c2447390baeb8",
+    "audio_sha256": "3129dff6dc08b7caa5c521d1aa95c95dc4a8d8f5efd4a83d622eb51118b1ebe0",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 49.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 257.7,
+  "tempo": [
+    {
+      "time": 0.52,
+      "bpm": 122.0
+    }
+  ]
+}

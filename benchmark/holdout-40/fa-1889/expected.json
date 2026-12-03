@@ -1,0 +1,25 @@
+{
+  "id": "fa-1889",
+  "title": "Pictured as Perfect",
+  "artist": "Frums",
+  "style": "IDM",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/68",
+    "archive": "https://assets.ppy.sh/artists/68/osz/Frums%20-%20Pictured%20as%20Perfect.osz",
+    "chart": "Frums - Pictured as Perfect.osu",
+    "chart_sha256": "6837cd285532a88045793b28e6876fd241f9f1cac5a561ebb7598e417826f6b6",
+    "audio_sha256": "87b5aff82eee6bf624defcc2e6fd2639ace692cb3635acf38f9d26d503ea0b5c",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 45.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 152.2,
+  "tempo": [
+    {
+      "time": 0.205,
+      "bpm": 190.0
+    }
+  ]
+}

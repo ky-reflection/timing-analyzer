@@ -1,0 +1,23 @@
+{
+  "id": "apartment-noise",
+  "title": "apartment noise",
+  "artist": "noprize",
+  "style": "Noise hip-hop",
+  "source": {
+    "release": "https://manbow.nothing.sh/event/event.cgi?action=More_def&event=142&num=248",
+    "archive": "https://drive.google.com/file/d/1r6lRh3HzrZDpJPX2sWXLX_a7jrlsOxxL/view",
+    "chart": "ApartmentnoiseSPN.bms",
+    "chart_sha256": "aa33c5bc1cbb901cacba7091f784197d945fd7f2b044a77fc99ead3fd091d132",
+    "method": "BMS keysound and BGM render, with #02/#03/#08/#09 timing"
+  },
+  "files": {
+    "audio": "audio.wav"
+  },
+  "comparison_end": 130.666666667,
+  "tempo": [
+    {
+      "time": 2.666666667,
+      "bpm": 90.0
+    }
+  ]
+}

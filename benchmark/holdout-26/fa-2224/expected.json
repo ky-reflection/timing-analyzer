@@ -1,0 +1,125 @@
+{
+  "id": "fa-2224",
+  "title": "Eyrie",
+  "artist": "Ne Obliviscaris",
+  "style": "Progressive Metal",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/86",
+    "archive": "https://assets.ppy.sh/artists/86/osz/Ne%20Obliviscaris%20-%20Eyrie.osz",
+    "chart": "Ne Obliviscaris - Eyrie.osu",
+    "chart_sha256": "ffb3033ed34fc9b5d271bdf6984fa831d80b3c6f6876cfceefd5095227d541f9",
+    "audio_sha256": "81fbce9201031635658c47542fb53ec2c6da80845730ffa448c00d6e990b3efa",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 60.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 711.2,
+  "tempo": [
+    {
+      "time": 55.994,
+      "bpm": 180.0
+    },
+    {
+      "time": 99.993,
+      "bpm": 187.0
+    },
+    {
+      "time": 115.394,
+      "bpm": 190.0
+    },
+    {
+      "time": 122.972,
+      "bpm": 191.0
+    },
+    {
+      "time": 130.511,
+      "bpm": 192.0
+    },
+    {
+      "time": 138.011,
+      "bpm": 194.0
+    },
+    {
+      "time": 139.866,
+      "bpm": 195.0
+    },
+    {
+      "time": 141.712,
+      "bpm": 194.0
+    },
+    {
+      "time": 143.567,
+      "bpm": 192.0
+    },
+    {
+      "time": 144.504,
+      "bpm": 194.0
+    },
+    {
+      "time": 145.431,
+      "bpm": 192.5
+    },
+    {
+      "time": 146.365,
+      "bpm": 195.0
+    },
+    {
+      "time": 217.441,
+      "bpm": 195.0
+    },
+    {
+      "time": 266.986,
+      "bpm": 195.0
+    },
+    {
+      "time": 269.447,
+      "bpm": 195.0
+    },
+    {
+      "time": 303.908,
+      "bpm": 195.0
+    },
+    {
+      "time": 323.6,
+      "bpm": 195.0
+    },
+    {
+      "time": 340.83,
+      "bpm": 195.0
+    },
+    {
+      "time": 419.599,
+      "bpm": 210.0
+    },
+    {
+      "time": 474.456,
+      "bpm": 210.0
+    },
+    {
+      "time": 506.456,
+      "bpm": 180.0
+    },
+    {
+      "time": 533.455,
+      "bpm": 210.0
+    },
+    {
+      "time": 539.74,
+      "bpm": 209.0
+    },
+    {
+      "time": 542.036,
+      "bpm": 210.0
+    },
+    {
+      "time": 546.036,
+      "bpm": 211.0
+    },
+    {
+      "time": 547.598,
+      "bpm": 210.0
+    }
+  ]
+}

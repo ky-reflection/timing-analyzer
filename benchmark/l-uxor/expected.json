@@ -1,0 +1,216 @@
+{
+  "id": "l-uxor",
+  "title": "L-Uxor",
+  "artist": "Se-U-Ra",
+  "style": "Hardcore",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/112",
+    "archive": "https://assets.ppy.sh/artists/112/Songs/Se-U-Ra%20-%20L-Uxor.osz",
+    "chart": "Se-U-Ra - L-Uxor.osu",
+    "chart_sha256": "4e586f5faaa4090312db18f592dc1ab5ea4537f10d69a3a03adbf1bc62a70ce6",
+    "audio_sha256": "13f548ff87d5b26350faec1bd224c9599c420872f3a58d10b9c41fd3f6bee9dc",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 45.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        40,
+        -107,
+        46,
+        46,
+        46,
+        46
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 118.0,
+  "tempo": [
+    {
+      "time": 0.755,
+      "bpm": 198.0
+    },
+    {
+      "time": 5.299,
+      "bpm": 198.0
+    },
+    {
+      "time": 9.843,
+      "bpm": 198.0
+    },
+    {
+      "time": 14.387,
+      "bpm": 198.0
+    },
+    {
+      "time": 18.931,
+      "bpm": 198.3333
+    },
+    {
+      "time": 21.199,
+      "bpm": 198.3333
+    },
+    {
+      "time": 23.468,
+      "bpm": 198.3333
+    },
+    {
+      "time": 25.736,
+      "bpm": 198.3333
+    },
+    {
+      "time": 28.005,
+      "bpm": 198.3333
+    },
+    {
+      "time": 30.273,
+      "bpm": 198.3333
+    },
+    {
+      "time": 32.542,
+      "bpm": 198.3333
+    },
+    {
+      "time": 34.81,
+      "bpm": 198.3333
+    },
+    {
+      "time": 37.079,
+      "bpm": 198.3333
+    },
+    {
+      "time": 39.347,
+      "bpm": 198.3333
+    },
+    {
+      "time": 41.616,
+      "bpm": 198.666666
+    },
+    {
+      "time": 43.881,
+      "bpm": 198.666666
+    },
+    {
+      "time": 46.146,
+      "bpm": 198.666666
+    },
+    {
+      "time": 48.411,
+      "bpm": 198.666666
+    },
+    {
+      "time": 50.676,
+      "bpm": 198.666666
+    },
+    {
+      "time": 52.941,
+      "bpm": 198.666666
+    },
+    {
+      "time": 55.206,
+      "bpm": 198.666666
+    },
+    {
+      "time": 57.471,
+      "bpm": 198.666666
+    },
+    {
+      "time": 59.736,
+      "bpm": 199.0
+    },
+    {
+      "time": 61.997,
+      "bpm": 199.0
+    },
+    {
+      "time": 64.258,
+      "bpm": 199.0
+    },
+    {
+      "time": 66.519,
+      "bpm": 199.0
+    },
+    {
+      "time": 68.78,
+      "bpm": 199.0
+    },
+    {
+      "time": 71.041,
+      "bpm": 199.0
+    },
+    {
+      "time": 73.302,
+      "bpm": 199.0
+    },
+    {
+      "time": 75.563,
+      "bpm": 199.0
+    },
+    {
+      "time": 77.824,
+      "bpm": 199.0
+    },
+    {
+      "time": 80.085,
+      "bpm": 199.0
+    },
+    {
+      "time": 82.346,
+      "bpm": 199.5
+    },
+    {
+      "time": 84.601,
+      "bpm": 199.5
+    },
+    {
+      "time": 86.857,
+      "bpm": 199.5
+    },
+    {
+      "time": 89.112,
+      "bpm": 199.5
+    },
+    {
+      "time": 91.368,
+      "bpm": 199.5
+    },
+    {
+      "time": 93.623,
+      "bpm": 199.5
+    },
+    {
+      "time": 95.879,
+      "bpm": 199.5
+    },
+    {
+      "time": 98.134,
+      "bpm": 199.5
+    },
+    {
+      "time": 100.39,
+      "bpm": 199.5
+    },
+    {
+      "time": 102.645,
+      "bpm": 199.5
+    },
+    {
+      "time": 104.901,
+      "bpm": 200.0
+    },
+    {
+      "time": 107.151,
+      "bpm": 200.0
+    },
+    {
+      "time": 109.402,
+      "bpm": 200.0
+    },
+    {
+      "time": 111.652,
+      "bpm": 200.0
+    }
+  ]
+}

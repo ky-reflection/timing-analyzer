@@ -1,0 +1,29 @@
+{
+  "id": "fa-5860",
+  "title": "Ascension to Heaven",
+  "artist": "xi",
+  "style": "Electronic",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/727",
+    "archive": "https://assets.ppy.sh/artists/727/Parousia/xi%20-%20Ascension%20to%20Heaven.osz",
+    "chart": "xi - Ascension to Heaven.osu",
+    "chart_sha256": "388216be98be5e844d8c4a081995b209d9920c1e4b839d417443fb5121bc6c56",
+    "audio_sha256": "3bfaa1a5f93c1d788c2939b919b16452bf3211abcbed21230e54ec9b2c7e3b60",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 47.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 162.2,
+  "tempo": [
+    {
+      "time": 1.223,
+      "bpm": 200.0
+    },
+    {
+      "time": 153.623,
+      "bpm": 190.0
+    }
+  ]
+}

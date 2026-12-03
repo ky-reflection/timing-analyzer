@@ -1,0 +1,121 @@
+{
+  "id": "24eeev0",
+  "title": "24eeev0-$",
+  "artist": "Frums",
+  "style": "IDM",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/68",
+    "archive": "https://assets.ppy.sh/artists/68/osz/Frums%20-%2024eeev0-%24.osz",
+    "chart": "Frums - 24eeev0-$.osu",
+    "chart_sha256": "46a7f7cfb275b41244bcbcd7a4773c59925dc765c660f86835717aea81763045",
+    "audio_sha256": "59786fd66299a08ba3fa509b50f360ad18dd5e9527adb0b1b7f1936088785bca",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 44.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 146.0,
+  "tempo": [
+    {
+      "time": 0.024,
+      "bpm": 100.0
+    },
+    {
+      "time": 21.624,
+      "bpm": 108.0
+    },
+    {
+      "time": 30.513,
+      "bpm": 116.0
+    },
+    {
+      "time": 38.789,
+      "bpm": 124.0
+    },
+    {
+      "time": 46.531,
+      "bpm": 132.0
+    },
+    {
+      "time": 53.803,
+      "bpm": 140.0
+    },
+    {
+      "time": 60.661,
+      "bpm": 148.0
+    },
+    {
+      "time": 67.147,
+      "bpm": 159.0
+    },
+    {
+      "time": 73.185,
+      "bpm": 170.0
+    },
+    {
+      "time": 78.832,
+      "bpm": 181.0
+    },
+    {
+      "time": 84.136,
+      "bpm": 192.0
+    },
+    {
+      "time": 89.136,
+      "bpm": 203.0
+    },
+    {
+      "time": 93.865,
+      "bpm": 214.0
+    },
+    {
+      "time": 98.351,
+      "bpm": 228.0
+    },
+    {
+      "time": 102.561,
+      "bpm": 242.0
+    },
+    {
+      "time": 106.528,
+      "bpm": 256.0
+    },
+    {
+      "time": 110.278,
+      "bpm": 270.0
+    },
+    {
+      "time": 113.834,
+      "bpm": 284.0
+    },
+    {
+      "time": 117.214,
+      "bpm": 298.0
+    },
+    {
+      "time": 120.436,
+      "bpm": 315.0
+    },
+    {
+      "time": 123.483,
+      "bpm": 332.0
+    },
+    {
+      "time": 126.375,
+      "bpm": 349.0
+    },
+    {
+      "time": 129.125,
+      "bpm": 366.0
+    },
+    {
+      "time": 131.748,
+      "bpm": 383.0
+    },
+    {
+      "time": 134.255,
+      "bpm": 100.0
+    }
+  ]
+}

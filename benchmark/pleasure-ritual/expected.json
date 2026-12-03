@@ -1,0 +1,40 @@
+{
+  "id": "pleasure-ritual",
+  "title": "Pleasure Ritual",
+  "artist": "t+pazolite",
+  "style": "Electronic",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/396",
+    "archive": "https://assets.ppy.sh/artists/396/I%20bun%20densho%20A%20la%20carte/t%2Bpazolite%20-%20Pleasure%20Ritual.osz",
+    "chart": "t+pazolite - Pleasure Ritual.osu",
+    "chart_sha256": "cdf604a24fcd37d0549caaa3889337c992a437cbf279b7647e0ba481919c7ae5",
+    "audio_sha256": "a4a0406dc4f1a3f5274077c02463c9fe1a097e9846955129147d01111aa5c720",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 51.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        52,
+        51,
+        52,
+        51,
+        51,
+        51
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 342.4,
+  "tempo": [
+    {
+      "time": 0.16,
+      "bpm": 90.0
+    },
+    {
+      "time": 10.826,
+      "bpm": 180.0
+    }
+  ]
+}

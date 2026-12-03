@@ -1,0 +1,25 @@
+{
+  "id": "crystal-glass",
+  "title": "crystal glass",
+  "artist": "Cranky",
+  "style": "Jazz",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/23",
+    "archive": "https://assets.ppy.sh/artists/23/osz/Cranky%20-%20crystal%20glass.osz",
+    "chart": "Cranky - crystal glass.osu",
+    "chart_sha256": "431dbdde13c6f205ec46c862a56ec6f1f1f4ac7e5ff29fdfdefbf78433bbda2b",
+    "audio_sha256": "7fa8ef0c20e301de13b3e37257651775c559b6a68ea4c171ad66810061e85b6b",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 52.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 158.0,
+  "tempo": [
+    {
+      "time": 1.062,
+      "bpm": 90.0
+    }
+  ]
+}

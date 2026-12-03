@@ -1,0 +1,25 @@
+{
+  "id": "fa-6722",
+  "title": "interdimensional portal leading to a cute place feat. snail's house",
+  "artist": "in love with a ghost",
+  "style": "Downtempo",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/257",
+    "archive": "https://assets.ppy.sh/artists/257/interdimensional%20portal%20leading%20to%20a%20cute%20place/in%20love%20with%20a%20ghost%20-%20interdimensional%20portal%20leading%20to%20a%20cute%20place%20feat.%20snail%27s%20house.osz",
+    "chart": "in love with a ghost - interdimensional portal leading to a cute place feat. snail's house.osu",
+    "chart_sha256": "a3d68a632b0eb2eebb0059f3d6035062dc2ed410bc5e5bc12c60c2cea7575a45",
+    "audio_sha256": "25d47cb69a3d77a4c90b2d2e3d1fe4035027dd6f5dcadd35df6b60490086161e",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 44.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 147.2,
+  "tempo": [
+    {
+      "time": 0.242,
+      "bpm": 121.25
+    }
+  ]
+}

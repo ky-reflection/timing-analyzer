@@ -1,0 +1,37 @@
+{
+  "id": "fa-1997",
+  "title": "メルヘニア -malchenia-",
+  "artist": "LeaF",
+  "style": "Artcore",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/73",
+    "archive": "https://assets.ppy.sh/artists/73/osz/LeaF%20-%20Melhenia%20-malchenia-.osz",
+    "chart": "LeaF - Melhenia -malchenia-.osu",
+    "chart_sha256": "495b2ec6b754ced11d1aab16b1213dabb850f5461d5a8fa9dccce8ab2b65cc03",
+    "audio_sha256": "89882980f709676d246339b44cc1242e219212e99cb44c12fe7fbd3548144fa9",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 44.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 133.9,
+  "tempo": [
+    {
+      "time": 1.225,
+      "bpm": 200.0
+    },
+    {
+      "time": 129.325,
+      "bpm": 180.0
+    },
+    {
+      "time": 129.658,
+      "bpm": 190.0
+    },
+    {
+      "time": 129.973,
+      "bpm": 170.0
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "sick-rock-crazy",
+  "title": "SICK ROCK CRAZY",
+  "artist": "ikaruga_nex",
+  "style": "Electronic",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/446",
+    "archive": "https://assets.ppy.sh/artists/446/SICK%20ROCK%20CRAZY/ikaruga%27nex%20-%20SICK%20ROCK%20CRAZY.osz",
+    "chart": "ikaruga_nex - SICK ROCK CRAZY.osu",
+    "chart_sha256": "63b86184288f627d86282542919546080fc1a9891d438d22108356e2f85ddcf9",
+    "audio_sha256": "3d95446b6d8809aa065339c8ea0bfff082c4ebb87d89c0daa6c0a64413a627be",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 44.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        41,
+        41,
+        43,
+        45,
+        45,
+        44
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 302.1,
+  "tempo": [
+    {
+      "time": 1.635,
+      "bpm": 150.0
+    },
+    {
+      "time": 32.035,
+      "bpm": 160.0
+    },
+    {
+      "time": 35.035,
+      "bpm": 170.0
+    },
+    {
+      "time": 37.858,
+      "bpm": 180.0
+    },
+    {
+      "time": 39.191,
+      "bpm": 185.0
+    },
+    {
+      "time": 91.082,
+      "bpm": 173.0
+    },
+    {
+      "time": 92.469,
+      "bpm": 168.0
+    },
+    {
+      "time": 93.897,
+      "bpm": 156.0
+    },
+    {
+      "time": 95.435,
+      "bpm": 131.0
+    },
+    {
+      "time": 97.267,
+      "bpm": 126.0
+    },
+    {
+      "time": 137.267,
+      "bpm": 150.0
+    },
+    {
+      "time": 167.667,
+      "bpm": 160.0
+    },
+    {
+      "time": 170.667,
+      "bpm": 170.0
+    },
+    {
+      "time": 173.49,
+      "bpm": 180.0
+    },
+    {
+      "time": 174.823,
+      "bpm": 185.0
+    }
+  ]
+}

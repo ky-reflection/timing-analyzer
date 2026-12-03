@@ -1,0 +1,121 @@
+{
+  "id": "fa-2458",
+  "title": "Tool-Assisted Speedcore (TQBF Frame Advance RMX)",
+  "artist": "Kobaryo",
+  "style": "Speedcore",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/96",
+    "archive": "https://assets.ppy.sh/artists/96/osz/Kobaryo%20-%20Tool-Assisted%20Speedcore%20%28TQBF%20Frame%20Advance%20RMX%29.osz?2020",
+    "chart": "Kobaryo - Tool-Assisted Speedcore (TQBF Frame Advance RMX).osu",
+    "chart_sha256": "0cde11bccd9880b23552e8cdeaa907e97de7c1c3653bc61a62426b721b802e71",
+    "audio_sha256": "30b9195d174f2046eb31d1c40e7a1beb6eda509c44e149c118c35dbebaf3383f",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 44.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 248.4,
+  "tempo": [
+    {
+      "time": 0.168,
+      "bpm": 100.0
+    },
+    {
+      "time": 0.768,
+      "bpm": 101.0
+    },
+    {
+      "time": 1.362,
+      "bpm": 102.0
+    },
+    {
+      "time": 1.95,
+      "bpm": 103.0
+    },
+    {
+      "time": 2.532,
+      "bpm": 104.0
+    },
+    {
+      "time": 3.108,
+      "bpm": 105.0
+    },
+    {
+      "time": 4.822,
+      "bpm": 107.0
+    },
+    {
+      "time": 5.943,
+      "bpm": 109.0
+    },
+    {
+      "time": 7.043,
+      "bpm": 112.0
+    },
+    {
+      "time": 8.114,
+      "bpm": 114.0
+    },
+    {
+      "time": 9.175,
+      "bpm": 117.0
+    },
+    {
+      "time": 11.226,
+      "bpm": 120.0
+    },
+    {
+      "time": 12.226,
+      "bpm": 123.0
+    },
+    {
+      "time": 13.201,
+      "bpm": 126.0
+    },
+    {
+      "time": 15.105,
+      "bpm": 130.0
+    },
+    {
+      "time": 16.942,
+      "bpm": 140.0
+    },
+    {
+      "time": 18.659,
+      "bpm": 143.0
+    },
+    {
+      "time": 20.334,
+      "bpm": 151.0
+    },
+    {
+      "time": 21.923,
+      "bpm": 159.0
+    },
+    {
+      "time": 23.432,
+      "bpm": 168.0
+    },
+    {
+      "time": 24.86,
+      "bpm": 176.0
+    },
+    {
+      "time": 26.223,
+      "bpm": 184.0
+    },
+    {
+      "time": 26.875,
+      "bpm": 196.0
+    },
+    {
+      "time": 28.709,
+      "bpm": 196.0
+    },
+    {
+      "time": 192.414,
+      "bpm": 196.0
+    }
+  ]
+}

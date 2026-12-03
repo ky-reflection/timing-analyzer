@@ -1,0 +1,53 @@
+{
+  "id": "fluffy",
+  "title": "Fluffy",
+  "artist": "CHON",
+  "style": "Math rock",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/354",
+    "archive": "https://assets.ppy.sh/artists/354/Newborn%20Sun/CHON%20-%20Fluffy.osz",
+    "chart": "CHON - Fluffy.osu",
+    "chart_sha256": "9ac9353272f3d5af26c728a34041938fe44679aace74347ad92b6a1a662e54c8",
+    "audio_sha256": "e3b6fc7c6b19c2bc97f353a6efc78369c05273725498462e9aac80d9f16f975a",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 50.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 177.4,
+  "tempo": [
+    {
+      "time": 0.235,
+      "bpm": 138.0
+    },
+    {
+      "time": 59.148,
+      "bpm": 138.0
+    },
+    {
+      "time": 163.495,
+      "bpm": 136.5
+    },
+    {
+      "time": 164.375,
+      "bpm": 132.0
+    },
+    {
+      "time": 165.284,
+      "bpm": 122.0
+    },
+    {
+      "time": 166.267,
+      "bpm": 99.0
+    },
+    {
+      "time": 167.479,
+      "bpm": 88.0
+    },
+    {
+      "time": 169.524,
+      "bpm": 80.0
+    }
+  ]
+}

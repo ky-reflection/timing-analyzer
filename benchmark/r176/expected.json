@@ -1,0 +1,29 @@
+{
+  "id": "r176",
+  "title": "R176",
+  "artist": "Cranky",
+  "style": "Happy hardcore / rave",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/23",
+    "archive": "https://assets.ppy.sh/artists/23/osz/Cranky%20-%20R176.osz",
+    "chart": "Cranky - R176.osu",
+    "chart_sha256": "cac978152c9f9154da4b9f392596e76b1151903559cb8963ac67abac5829e198",
+    "audio_sha256": "70cd818dcbeaa1a85f765245aa2b981ebaa6bd20340f94a76fb966e6b4a24978",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 46.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 267.6,
+  "tempo": [
+    {
+      "time": 1.076,
+      "bpm": 190.0
+    },
+    {
+      "time": 105.286,
+      "bpm": 190.0
+    }
+  ]
+}

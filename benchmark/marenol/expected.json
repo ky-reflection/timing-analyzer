@@ -1,0 +1,26 @@
+{
+  "id": "marenol",
+  "title": "MARENOL",
+  "artist": "LeaF",
+  "style": "Phantasma / experimental electronic",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/73",
+    "archive": "https://assets.ppy.sh/artists/73/osz/LeaF%20-%20MARENOL.osz",
+    "chart": "LeaF - MARENOL.osu",
+    "chart_sha256": "7825eb8aece2f7c8f269f3289c832879b95e9067cdcbab79272a2aed86c1100e",
+    "audio_sha256": "657f22290dd337777e50acd0e7b64e10a2944361ea488ad87d13830f65be2130",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 50.0,
+    "original_bms": "https://manbow.nothing.sh/event/event.cgi?action=More_def&event=123&num=370"
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 146.2,
+  "tempo": [
+    {
+      "time": 1.738,
+      "bpm": 140.0
+    }
+  ]
+}

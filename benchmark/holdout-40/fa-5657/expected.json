@@ -1,0 +1,45 @@
+{
+  "id": "fa-5657",
+  "title": "降下する都市",
+  "artist": "Marmalade butcher",
+  "style": "Math Rock",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/220",
+    "archive": "https://assets.ppy.sh/artists/220/Songs/Marmalade%20butcher%20-%20Kouka%20Suru%20Toshi.osz",
+    "chart": "Marmalade butcher - Kouka Suru Toshi.osu",
+    "chart_sha256": "d70a0c9fb4b3cf6cecb2dbe9d0d6acf5b9158f65c98a1cce398a5633cee55363",
+    "audio_sha256": "08b046c185e7f24e046b4b2f435c39dd0d2d80662683749ba0bc2db8b22e35c7",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 57.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 268.1,
+  "tempo": [
+    {
+      "time": 3.949,
+      "bpm": 184.6666666
+    },
+    {
+      "time": 110.519,
+      "bpm": 138.0
+    },
+    {
+      "time": 154.007,
+      "bpm": 184.66666667
+    },
+    {
+      "time": 155.306,
+      "bpm": 184.66666667
+    },
+    {
+      "time": 158.88,
+      "bpm": 184.66666667
+    },
+    {
+      "time": 162.778,
+      "bpm": 184.6666666
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "fa-2005",
+  "title": "Wizdomiot",
+  "artist": "LeaF",
+  "style": "Artcore",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/73",
+    "archive": "https://assets.ppy.sh/artists/73/osz/LeaF%20-%20Wizdomiot.osz?2020",
+    "chart": "LeaF - Wizdomiot.osu",
+    "chart_sha256": "b773b3e772e2bc8c0b9ce8441140fe8f5551ae59d5aa22c5dca2f0496f6311b5",
+    "audio_sha256": "89238793b36d18950cfc679465ef80d868bd2523304b0df0b0cbeab076ffa375",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 48.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 151.9,
+  "tempo": [
+    {
+      "time": 2.728,
+      "bpm": 200.0
+    }
+  ]
+}

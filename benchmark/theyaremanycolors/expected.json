@@ -1,0 +1,84 @@
+{
+  "id": "theyaremanycolors",
+  "title": "theyaremanycolors",
+  "artist": "Frums",
+  "style": "IDM",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/68",
+    "archive": "https://assets.ppy.sh/artists/68/osz/Frums%20-%20theyaremanycolors.osz",
+    "chart": "Frums - theyaremanycolors.osu",
+    "chart_sha256": "93e683b020a6640b02369569f0e0dd6de991cb53820be7ad4db86796b12d951d",
+    "audio_sha256": "68c6dd808b7e18dabc97b000ceb5f7901f717ec53eea03c0ace74021c1690ce3",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 44.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        44,
+        44,
+        45,
+        43,
+        45,
+        45
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 161.7,
+  "tempo": [
+    {
+      "time": 0.205,
+      "bpm": 240.0
+    },
+    {
+      "time": 39.705,
+      "bpm": 180.0
+    },
+    {
+      "time": 40.372,
+      "bpm": 240.0
+    },
+    {
+      "time": 80.372,
+      "bpm": 180.0
+    },
+    {
+      "time": 120.372,
+      "bpm": 184.0
+    },
+    {
+      "time": 121.35,
+      "bpm": 188.0
+    },
+    {
+      "time": 122.307,
+      "bpm": 192.0
+    },
+    {
+      "time": 123.245,
+      "bpm": 196.0
+    },
+    {
+      "time": 124.163,
+      "bpm": 200.0
+    },
+    {
+      "time": 125.063,
+      "bpm": 203.0
+    },
+    {
+      "time": 125.95,
+      "bpm": 206.0
+    },
+    {
+      "time": 126.824,
+      "bpm": 208.0
+    },
+    {
+      "time": 127.689,
+      "bpm": 210.0
+    }
+  ]
+}

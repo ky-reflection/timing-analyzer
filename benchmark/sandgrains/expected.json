@@ -1,0 +1,23 @@
+{
+  "id": "sandgrains",
+  "title": "sandgrains",
+  "artist": "MITCH DOWNVELL",
+  "style": "Dub techno",
+  "source": {
+    "release": "https://hpx.getonpictochat.com/bms/",
+    "archive": "https://hpx.getonpictochat.com/bms/2020/hpx-sandgrains.zip",
+    "chart": "sandgrains.bms",
+    "chart_sha256": "3c59c3cdf830a5beaab4e7c8f6c56f1923648f44bbcbfcc8a34a99dbaa1ecac8",
+    "method": "BMS keysound and BGM render, with #02/#03/#08/#09 timing"
+  },
+  "files": {
+    "audio": "audio.wav"
+  },
+  "comparison_end": 115.93220339,
+  "tempo": [
+    {
+      "time": 2.033898305,
+      "bpm": 118.0
+    }
+  ]
+}

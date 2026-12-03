@@ -1,0 +1,48 @@
+{
+  "id": "kokushi-musou",
+  "title": "国士無双",
+  "artist": "Laur",
+  "style": "Electronic",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/527",
+    "archive": "https://assets.ppy.sh/artists/527/Songs/Laur%20-%20Kokushi%20Musou.osz",
+    "chart": "Laur - Kokushi Musou.osu",
+    "chart_sha256": "5660eac31d1a7c460ab0e85071f53cce5f92770143a7cb15d964910d9d422a80",
+    "audio_sha256": "5bf3396e47a606bd94d3e350a347b026cdda8c400653d30fc2df816efd82de2e",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 51.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        51,
+        51,
+        51,
+        51,
+        52,
+        51
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 191.2,
+  "tempo": [
+    {
+      "time": 1.435,
+      "bpm": 340.0
+    },
+    {
+      "time": 64.964,
+      "bpm": 340.0
+    },
+    {
+      "time": 81.905,
+      "bpm": 340.0
+    },
+    {
+      "time": 173.669,
+      "bpm": 340.0
+    }
+  ]
+}

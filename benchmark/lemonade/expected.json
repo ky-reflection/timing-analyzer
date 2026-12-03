@@ -1,0 +1,36 @@
+{
+  "id": "lemonade",
+  "title": "Lemonade",
+  "artist": "Mili",
+  "style": "Progressive Pop",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/331",
+    "archive": "https://assets.ppy.sh/artists/331/Millenium%20Mother/Mili_-_Lemonade.osz",
+    "chart": "Mili - Lemonade.osu",
+    "chart_sha256": "33ad7ba7c22b53ed2e836f5a7f9543a375c66af4c66882765bacbf9f5046526a",
+    "audio_sha256": "b1164c5eaae62bff677c7e811c2c7fe221cf91d01512e0ef1f8707977c361ae2",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 20.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        21,
+        20,
+        20,
+        20,
+        20,
+        32
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 188.8,
+  "tempo": [
+    {
+      "time": 0.191,
+      "bpm": 56.0
+    }
+  ]
+}

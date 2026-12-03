@@ -1,0 +1,25 @@
+{
+  "id": "fa-680",
+  "title": "crystallized",
+  "artist": "Camellia",
+  "style": "Hardcore",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/31",
+    "archive": "https://assets.ppy.sh/artists/31/crystallized/Camellia%20-%20crystallized.osz",
+    "chart": "Camellia - crystallized.osu",
+    "chart_sha256": "16213087ba399281d8ad9b9673ed0d2f6f4c1eb1ecb648562257d34f4d6bbb4b",
+    "audio_sha256": "feea54995c516ce1ffcae4f6db75aa9f9b671ed61a2fb2b2b05826c0ed388220",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 46.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 273.5,
+  "tempo": [
+    {
+      "time": 8.976,
+      "bpm": 174.0
+    }
+  ]
+}

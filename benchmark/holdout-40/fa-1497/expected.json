@@ -1,0 +1,145 @@
+{
+  "id": "fa-1497",
+  "title": "Mute",
+  "artist": "Native Construct",
+  "style": "Progressive Metal",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/50",
+    "archive": "https://assets.ppy.sh/artists/50/osz/Native%20Construct%20-%20Mute.osz",
+    "chart": "Native Construct - Mute.osu",
+    "chart_sha256": "b3adbca1a722ab7ff62f7c0ab3e93b6cb1c2e57791aec8b5a432228ec35fe991",
+    "audio_sha256": "c229a8794f531e320ae6dba32c0b27edad3703e00b1732b82c8c485d13a4ff5d",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 51.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 380.5,
+  "tempo": [
+    {
+      "time": 1.304,
+      "bpm": 100.2
+    },
+    {
+      "time": 26.214,
+      "bpm": 125.0
+    },
+    {
+      "time": 159.654,
+      "bpm": 125.0
+    },
+    {
+      "time": 163.734,
+      "bpm": 100.0
+    },
+    {
+      "time": 165.534,
+      "bpm": 100.0
+    },
+    {
+      "time": 170.334,
+      "bpm": 100.0
+    },
+    {
+      "time": 178.134,
+      "bpm": 100.0
+    },
+    {
+      "time": 179.334,
+      "bpm": 100.0
+    },
+    {
+      "time": 181.134,
+      "bpm": 100.0
+    },
+    {
+      "time": 185.334,
+      "bpm": 100.0
+    },
+    {
+      "time": 188.334,
+      "bpm": 100.0
+    },
+    {
+      "time": 190.134,
+      "bpm": 100.0
+    },
+    {
+      "time": 192.534,
+      "bpm": 100.0
+    },
+    {
+      "time": 197.334,
+      "bpm": 100.0
+    },
+    {
+      "time": 199.134,
+      "bpm": 100.0
+    },
+    {
+      "time": 201.534,
+      "bpm": 100.0
+    },
+    {
+      "time": 206.334,
+      "bpm": 100.0
+    },
+    {
+      "time": 208.134,
+      "bpm": 100.0
+    },
+    {
+      "time": 210.534,
+      "bpm": 100.0
+    },
+    {
+      "time": 215.334,
+      "bpm": 100.0
+    },
+    {
+      "time": 217.134,
+      "bpm": 100.0
+    },
+    {
+      "time": 219.534,
+      "bpm": 100.0
+    },
+    {
+      "time": 224.334,
+      "bpm": 100.0
+    },
+    {
+      "time": 226.134,
+      "bpm": 100.0
+    },
+    {
+      "time": 228.534,
+      "bpm": 100.0
+    },
+    {
+      "time": 233.334,
+      "bpm": 100.0
+    },
+    {
+      "time": 235.134,
+      "bpm": 100.0
+    },
+    {
+      "time": 237.534,
+      "bpm": 100.0
+    },
+    {
+      "time": 242.334,
+      "bpm": 100.0
+    },
+    {
+      "time": 316.734,
+      "bpm": 200.0
+    },
+    {
+      "time": 369.534,
+      "bpm": 200.0
+    }
+  ]
+}

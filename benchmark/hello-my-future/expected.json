@@ -1,0 +1,25 @@
+{
+  "id": "hello-my-future",
+  "title": "Hello, My future",
+  "artist": "EmoCosine",
+  "style": "Future bass",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/246",
+    "archive": "https://assets.ppy.sh/artists/246/My%20Future%2C%20Your%20Memory/EmoCosine%20-%20Hello%2C%20My%20future.osz",
+    "chart": "EmoCosine - Hello, My future.osu",
+    "chart_sha256": "fb96170160362a21901108a963ece07a706c36d08e9b9448081a36c45031173b",
+    "audio_sha256": "6bdb66812b9366731ce62ea848e8c8a6d68dc1ca737548a5018886a2f65553cc",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 43.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 87.1,
+  "tempo": [
+    {
+      "time": 3.644,
+      "bpm": 185.0
+    }
+  ]
+}

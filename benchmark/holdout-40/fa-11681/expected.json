@@ -1,0 +1,25 @@
+{
+  "id": "fa-11681",
+  "title": "Venomous Virus",
+  "artist": "Laur",
+  "style": "Electronic",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/527",
+    "archive": "https://assets.ppy.sh/artists/527/Songs/Laur%20-%20Venomous%20Virus.osz",
+    "chart": "Laur - Venomous Virus.osu",
+    "chart_sha256": "d1c0ea5701fdd8309938ecb5ee2dc8b77828b1a0c7f03f39368189ebf3126808",
+    "audio_sha256": "3103fa037e585e2aa8589cdef8329ff4f62453df7d2b92a095d674baf83b2cff",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 49.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 328.4,
+  "tempo": [
+    {
+      "time": 9.62,
+      "bpm": 200.0
+    }
+  ]
+}

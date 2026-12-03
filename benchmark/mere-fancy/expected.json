@@ -1,0 +1,77 @@
+{
+  "id": "mere-fancy",
+  "title": "Mere Fancy",
+  "artist": "LeaF",
+  "style": "Artcore",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/73",
+    "archive": "https://assets.ppy.sh/artists/73/osz/LeaF%20-%20Mere%20Fancy.osz?2020",
+    "chart": "LeaF - Mere Fancy.osu",
+    "chart_sha256": "5c8018aa6aa582792b919d401dd4e854e470c7052cdd3762aaf9532d01ca8c54",
+    "audio_sha256": "e7487d24bcda66b53b8ed913f3cb9c9fa651efba5c841be4689301cf22b6d2a6",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 52.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 99.4,
+  "tempo": [
+    {
+      "time": 1.846,
+      "bpm": 131.9333333
+    },
+    {
+      "time": 10.941,
+      "bpm": 131.5
+    },
+    {
+      "time": 17.897,
+      "bpm": 131.9333
+    },
+    {
+      "time": 57.917,
+      "bpm": 131.5
+    },
+    {
+      "time": 65.202,
+      "bpm": 131.93333333
+    },
+    {
+      "time": 77.935,
+      "bpm": 131.5
+    },
+    {
+      "time": 84.898,
+      "bpm": 131.93333333
+    },
+    {
+      "time": 92.174,
+      "bpm": 131.0
+    },
+    {
+      "time": 93.09,
+      "bpm": 130.0
+    },
+    {
+      "time": 93.551,
+      "bpm": 126.0
+    },
+    {
+      "time": 94.027,
+      "bpm": 122.0
+    },
+    {
+      "time": 94.518,
+      "bpm": 118.0
+    },
+    {
+      "time": 95.026,
+      "bpm": 112.0
+    },
+    {
+      "time": 95.293,
+      "bpm": 109.0
+    }
+  ]
+}

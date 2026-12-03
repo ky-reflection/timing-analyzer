@@ -1,0 +1,36 @@
+{
+  "id": "ji-euns-sunset",
+  "title": "Ji-eun's Sunset",
+  "artist": "City Girl",
+  "style": "Downtempo",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/245",
+    "archive": "https://assets.ppy.sh/artists/245/Neon%20Impasse/City%20Girl%20-%20Ji-eun%27s%20Sunset.osz",
+    "chart": "City Girl - Ji-eun's Sunset.osu",
+    "chart_sha256": "7986adc59fd9a95a21b69f932a0f5bcf50f2fb76c016f49066f2889eeda04d2b",
+    "audio_sha256": "0458f662c33eb659dcbdb3f3e707d11adf473c9380ca178f30cd16f92d8d717a",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 44.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        42,
+        44,
+        44,
+        44,
+        44,
+        50
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 167.1,
+  "tempo": [
+    {
+      "time": 0.233,
+      "bpm": 118.0
+    }
+  ]
+}

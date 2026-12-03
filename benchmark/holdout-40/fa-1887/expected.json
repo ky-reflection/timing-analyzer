@@ -1,0 +1,25 @@
+{
+  "id": "fa-1887",
+  "title": "Options",
+  "artist": "Frums",
+  "style": "IDM",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/68",
+    "archive": "https://assets.ppy.sh/artists/68/osz/Frums%20-%20Options.osz",
+    "chart": "Frums - Options.osu",
+    "chart_sha256": "ef99c24e1503caeb8dacbc8ce2cc2d7c8e900facae62a08e027da2b99346b99e",
+    "audio_sha256": "3efabaf62413aa2f12b6eed2bf081b1b2580eb4360d52896b3d6764a5774713c",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 43.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 129.9,
+  "tempo": [
+    {
+      "time": 0.204,
+      "bpm": 87.0
+    }
+  ]
+}

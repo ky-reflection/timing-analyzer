@@ -1,0 +1,36 @@
+{
+  "id": "lyrith",
+  "title": "Lyrith -迷宮リリス-",
+  "artist": "LeaF",
+  "style": "Artcore",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/73",
+    "archive": "https://assets.ppy.sh/artists/73/osz/LeaF%20-%20Lyrith%20-Meikyuu%20Lilith-.osz",
+    "chart": "LeaF - Lyrith -Meikyuu Lilith-.osu",
+    "chart_sha256": "10c12a5927729eee2d42322aa2f77d238bd160df42bc80d64b8b8defc1a65ea8",
+    "audio_sha256": "65c49227f7881325a4c5cd1a14d5cb70bff399603c277f454ebdf7d0ec8223ea",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 45.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        46,
+        45,
+        45,
+        46,
+        45,
+        45
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 145.7,
+  "tempo": [
+    {
+      "time": 0.703,
+      "bpm": 177.0
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "fa-4667",
+  "title": "Flamewall",
+  "artist": "かめりあ",
+  "style": "Rock",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/31",
+    "archive": "https://assets.ppy.sh/artists/31/Tera%20I_O/Camellia%20-%20Flamewall.osz?2022-2",
+    "chart": "Camellia - Flamewall.osu",
+    "chart_sha256": "3ead2ee0581260d7e41bd311118b86f07644a844be65161014defea918351006",
+    "audio_sha256": "9647e83718bdc201cedf96c87f3161ad9b9b45462e621f2a7f6ab2a808d21f76",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 46.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 406.6,
+  "tempo": [
+    {
+      "time": 1.668,
+      "bpm": 300.0
+    },
+    {
+      "time": 155.265,
+      "bpm": 260.0
+    },
+    {
+      "time": 156.188,
+      "bpm": 220.0
+    },
+    {
+      "time": 156.733,
+      "bpm": 150.0
+    },
+    {
+      "time": 157.533,
+      "bpm": 185.0
+    },
+    {
+      "time": 226.996,
+      "bpm": 160.0
+    },
+    {
+      "time": 227.371,
+      "bpm": 120.0
+    },
+    {
+      "time": 227.871,
+      "bpm": 160.0
+    },
+    {
+      "time": 232.371,
+      "bpm": 300.0
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "venue",
+  "title": "Venue",
+  "artist": "K4Y5",
+  "style": "Jackin’ house",
+  "source": {
+    "release": "https://manbow.nothing.sh/event/event.cgi?action=More_def&event=152&num=420",
+    "archive": "https://drive.google.com/file/d/1QEobNv8hdXY6ELOC-ut-SjXAkktyHP8b/view",
+    "chart": "0_spn.bms",
+    "chart_sha256": "1054c3677d758190fd5aeaeccd2970b2ebf4995267f823afec0257dce0e82523",
+    "method": "BMS keysound and BGM render, with #02/#03/#08/#09 timing"
+  },
+  "files": {
+    "audio": "audio.wav"
+  },
+  "comparison_end": 123.692307692,
+  "tempo": [
+    {
+      "time": 2.769230769,
+      "bpm": 130.0
+    }
+  ]
+}

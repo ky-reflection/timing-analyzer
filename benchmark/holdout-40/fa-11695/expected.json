@@ -1,0 +1,121 @@
+{
+  "id": "fa-11695",
+  "title": "SEV-26",
+  "artist": "Laur",
+  "style": "Electronic",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/527",
+    "archive": "https://assets.ppy.sh/artists/527/Songs/Laur_-_SEV-26.osz",
+    "chart": "Laur - SEV-26.osu",
+    "chart_sha256": "ed89bf136cdbd0c5d0f34fc3df2bb464ae85109892b2ddc2dd20146fe4a46fc4",
+    "audio_sha256": "50dc71a755cca8e7d1476167db6c7b411c5d9588cd863b137bff8469ce5b9377",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 52.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 401.7,
+  "tempo": [
+    {
+      "time": 1.36,
+      "bpm": 180.0
+    },
+    {
+      "time": 21.359,
+      "bpm": 180.0
+    },
+    {
+      "time": 29.358,
+      "bpm": 180.0
+    },
+    {
+      "time": 110.691,
+      "bpm": 190.0
+    },
+    {
+      "time": 111.954,
+      "bpm": 200.0
+    },
+    {
+      "time": 113.154,
+      "bpm": 210.0
+    },
+    {
+      "time": 114.296,
+      "bpm": 220.0
+    },
+    {
+      "time": 213.568,
+      "bpm": 220.0
+    },
+    {
+      "time": 215.477,
+      "bpm": 230.0
+    },
+    {
+      "time": 217.303,
+      "bpm": 240.0
+    },
+    {
+      "time": 219.053,
+      "bpm": 250.0
+    },
+    {
+      "time": 220.733,
+      "bpm": 260.0
+    },
+    {
+      "time": 226.271,
+      "bpm": 260.0
+    },
+    {
+      "time": 265.963,
+      "bpm": 250.0
+    },
+    {
+      "time": 266.923,
+      "bpm": 240.0
+    },
+    {
+      "time": 267.923,
+      "bpm": 230.0
+    },
+    {
+      "time": 268.966,
+      "bpm": 220.0
+    },
+    {
+      "time": 273.329,
+      "bpm": 220.0
+    },
+    {
+      "time": 299.51,
+      "bpm": 220.0
+    },
+    {
+      "time": 374.782,
+      "bpm": 220.0
+    },
+    {
+      "time": 376.145,
+      "bpm": 210.0
+    },
+    {
+      "time": 377.573,
+      "bpm": 200.0
+    },
+    {
+      "time": 379.073,
+      "bpm": 190.0
+    },
+    {
+      "time": 380.651,
+      "bpm": 180.0
+    },
+    {
+      "time": 388.651,
+      "bpm": 180.0
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "skia",
+  "title": "σκιά",
+  "kind": "variable",
+  "notes": "Cytoid chart; page lengths are meter/scan grouping, not tempo. Short 200/210 bump at 81s and 215–230 staircase are the hard cases. Rit from 157s is under min_segment_beats.",
+  "source": {
+    "audio": "Downloads/8.wav",
+    "chart": "Downloads/sample_σκιά.json"
+  },
+  "files": {
+    "audio": "audio.wav",
+    "chart": "chart.json"
+  },
+  "offset": 0.0,
+  "time_base": 480,
+  "tempo": [
+    {
+      "time": 0.0,
+      "bpm": 190.000285
+    },
+    {
+      "time": 81.157773,
+      "bpm": 200.0
+    },
+    {
+      "time": 84.157773,
+      "bpm": 210.00021
+    },
+    {
+      "time": 87.014913,
+      "bpm": 190.000285
+    },
+    {
+      "time": 111.646455,
+      "bpm": 200.0
+    },
+    {
+      "time": 114.046455,
+      "bpm": 204.999949
+    },
+    {
+      "time": 116.387919,
+      "bpm": 210.00021
+    },
+    {
+      "time": 140.387895,
+      "bpm": 214.999821
+    },
+    {
+      "time": 142.620455,
+      "bpm": 220.00022
+    },
+    {
+      "time": 144.802271,
+      "bpm": 224.999719
+    },
+    {
+      "time": 146.935607,
+      "bpm": 229.999617
+    },
+    {
+      "time": 149.544307,
+      "bpm": 190.000285
+    },
+    {
+      "time": 157.439032,
+      "bpm": 170.000085
+    },
+    {
+      "time": 157.791973,
+      "bpm": 150.0
+    },
+    {
+      "time": 158.191973,
+      "bpm": 120.0
+    },
+    {
+      "time": 158.691973,
+      "bpm": 60.0
+    },
+    {
+      "time": 159.691973,
+      "bpm": 50.0
+    },
+    {
+      "time": 160.891973,
+      "bpm": 40.0
+    },
+    {
+      "time": 162.391973,
+      "bpm": 30.0
+    },
+    {
+      "time": 164.391973,
+      "bpm": 20.0
+    }
+  ]
+}

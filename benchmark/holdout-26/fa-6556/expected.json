@@ -1,0 +1,25 @@
+{
+  "id": "fa-6556",
+  "title": "The Third Castle",
+  "artist": "EmoCosine",
+  "style": "Future Bass",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/246",
+    "archive": "https://assets.ppy.sh/artists/246/Songs/EmoCosine%20-%20The%20Third%20Castle.osz",
+    "chart": "EmoCosine - The Third Castle.osu",
+    "chart_sha256": "43837e2926b42bf199a302422d9e99c6e09715622598fe135851bb4cc69b80c4",
+    "audio_sha256": "96bc82c690daf3dfb60fac377fcaeae42af113026a4fa86994367c899d2c3f81",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 44.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 123.1,
+  "tempo": [
+    {
+      "time": 0.606,
+      "bpm": 215.0
+    }
+  ]
+}

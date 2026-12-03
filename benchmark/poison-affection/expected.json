@@ -1,0 +1,23 @@
+{
+  "id": "poison-affection",
+  "title": "Poison AND÷OR Affection[NORMAL]",
+  "artist": "LeaF",
+  "style": "Artcore",
+  "source": {
+    "release": "https://manbow.nothing.sh/event/event.cgi?action=More_def&event=96&num=149",
+    "archive": "https://drive.usercontent.google.com/download?id=15_6MjE2udVu0t0YoIzLcYnfHoVZA2lA4&export=download&confirm=t",
+    "chart": "_N7.bms",
+    "chart_sha256": "3ff9a9bc1b1c9bf097218a078d3bc4ec8d46f325a046bcce5824c421e8c08295",
+    "method": "BMS keysound and BGM render, with #02/#03/#08/#09 timing"
+  },
+  "files": {
+    "audio": "audio.wav"
+  },
+  "comparison_end": 124.0,
+  "tempo": [
+    {
+      "time": 2.0,
+      "bpm": 120.0
+    }
+  ]
+}

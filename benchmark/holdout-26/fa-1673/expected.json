@@ -1,0 +1,25 @@
+{
+  "id": "fa-1673",
+  "title": "Lusamine in a Perfect World",
+  "artist": "黒皇帝",
+  "style": "Hardcore",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/58",
+    "archive": "https://assets.ppy.sh/artists/58/osz/Kurokotei%20-%20Lusamine%20in%20a%20Perfect%20World.osz",
+    "chart": "Kurokotei - Lusamine in a Perfect World.osu",
+    "chart_sha256": "5eb77a6dc1bc7a0ae0dc60d29af0b7f298034cf5450292a2873a97d74c4e4ff8",
+    "audio_sha256": "d663a430855798cdeae772c5cbffca7f6e8c2ff76e0a439ae45fed9e3b62c97f",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 39.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 369.8,
+  "tempo": [
+    {
+      "time": 0.051,
+      "bpm": 197.0
+    }
+  ]
+}

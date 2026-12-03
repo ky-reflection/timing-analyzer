@@ -1,0 +1,84 @@
+{
+  "id": "gaviscon",
+  "title": "Gaviscon",
+  "artist": "Ruby My Dear",
+  "style": "Breakcore",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/370",
+    "archive": "https://assets.ppy.sh/artists/370/Brame/Ruby%20My%20Dear%20-%20Gaviscon.osz",
+    "chart": "Ruby My Dear - Gaviscon.osu",
+    "chart_sha256": "5acd08dfce38c08160e175fd77929fcb863be2a4c432811ed556b76f9914c545",
+    "audio_sha256": "b7d3a8c57ed5a3227a474c610a6c93cd43f0d31bf73cd617b27bc6fde826a5d0",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 50.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        55,
+        50,
+        49,
+        48,
+        53,
+        54
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 208.0,
+  "tempo": [
+    {
+      "time": 0.026,
+      "bpm": 272.0
+    },
+    {
+      "time": 185.834,
+      "bpm": 179.75
+    },
+    {
+      "time": 186.501,
+      "bpm": 210.43
+    },
+    {
+      "time": 187.071,
+      "bpm": 264.75
+    },
+    {
+      "time": 187.524,
+      "bpm": 316.43
+    },
+    {
+      "time": 187.903,
+      "bpm": 255.0
+    },
+    {
+      "time": 188.138,
+      "bpm": 298.0
+    },
+    {
+      "time": 188.339,
+      "bpm": 342.75
+    },
+    {
+      "time": 188.514,
+      "bpm": 282.0
+    },
+    {
+      "time": 188.62,
+      "bpm": 348.0
+    },
+    {
+      "time": 188.706,
+      "bpm": 408.0
+    },
+    {
+      "time": 188.779,
+      "bpm": 428.0
+    },
+    {
+      "time": 188.849,
+      "bpm": 272.0
+    }
+  ]
+}

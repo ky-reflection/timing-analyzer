@@ -1,0 +1,36 @@
+{
+  "id": "new-han-river-anthem",
+  "title": "신 한강수타령",
+  "artist": "Sound piercer feat.ΣX",
+  "style": "Hardcore",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/334",
+    "archive": "https://assets.ppy.sh/artists/334/Songs/Sound%20piercer%20feat.%20SigmaX%20-%20The%20New%20Han%20River%20Anthem.osz",
+    "chart": "Sound piercer feat. SigmaX - The New Han River Anthem.osu",
+    "chart_sha256": "133c42bbb85b64b135c22e997e1267089e56d130366f4e3a24b2cc250e7a3c92",
+    "audio_sha256": "c6213aea9b7477c3083181459db577c8d3f152f5d3c1eeb40d6697b9a08c65ce",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 49.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        49,
+        49,
+        48,
+        49,
+        48,
+        48
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 158.2,
+  "tempo": [
+    {
+      "time": 0.724,
+      "bpm": 158.0
+    }
+  ]
+}

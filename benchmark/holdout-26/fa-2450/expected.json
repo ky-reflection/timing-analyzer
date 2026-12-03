@@ -1,0 +1,25 @@
+{
+  "id": "fa-2450",
+  "title": "Magical Sanctuary",
+  "artist": "Kobaryo",
+  "style": "Speedcore",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/96",
+    "archive": "https://assets.ppy.sh/artists/96/osz/Kobaryo%20-%20Magical%20Sanctuary.osz?2020",
+    "chart": "Kobaryo - Magical Sanctuary.osu",
+    "chart_sha256": "478902c20ee8a9f09084dc52744df92e784a91e214973453c976754be35f9ec5",
+    "audio_sha256": "a16871fcb7710b065a2c8155e1f71e60a46be7251b9e922ecbeb8d7cc09d51e6",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 50.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 244.9,
+  "tempo": [
+    {
+      "time": 4.05,
+      "bpm": 333.0
+    }
+  ]
+}

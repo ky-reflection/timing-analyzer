@@ -1,0 +1,56 @@
+Search 60–400 BPM | integer multiples equivalent
+Passing a song requires BPM within ±1 for at least 99% of scored time, all cuts hit with 0 extras, and at least 95% of both beat grids matched.
+Cuts and beats must be within ±25 ms. Both BPMs of a cut must also be within ±1.
+
+Group      Songs passed   BPM passed  Cuts passed Beats passed
+All               22/43        25/43        23/43        26/43
+Constant          22/27        23/27        23/27        24/27
+Variable           0/16         2/16         0/16         2/16
+
+Tempo cuts across scored songs   23/764 hit, 741 missed, 177 extra
+
+Result lists the checks that failed. A dash under Cuts hit means the chart has no scored tempo changes.
+Song                Result           BPM correct  Cuts hit Extra cuts          Beats hit Unmatched output beats
+jidai               PASS                  100.0%         -          0   228/228 (100.0%)                      0
+apartment-noise     PASS                  100.0%         -          0    191/192 (99.5%)                      1
+limen               PASS                  100.0%         -          0    236/237 (99.6%)                      0
+wavetapper          PASS                  100.0%         -          0   296/296 (100.0%)                      0
+venue               PASS                  100.0%         -          0   262/262 (100.0%)                      0
+marenol             BPM, CUTS, BEATS       78.4%         -         11    278/329 (84.5%)                    141
+ribido              PASS                  100.0%         -          0    367/368 (99.7%)                      0
+r176                BPM, CUTS              97.8%         -          1    830/844 (98.3%)                     14
+homura              PASS                  100.0%         -          0    356/357 (99.7%)                      0
+shirohitorisama     PASS                  100.0%         -          0   655/655 (100.0%)                      0
+doppelganger        PASS                  100.0%         -          0   337/337 (100.0%)                      0
+dew                 BPM, CUTS, BEATS       64.9%       0/1         10    388/584 (66.4%)                    383
+skia                BPM, CUTS, BEATS       88.9%      5/18          5    503/524 (96.0%)                     65
+aleph0              BPM, CUTS, BEATS       65.9%     1/153         25    426/466 (91.4%)                     54
+bpm-plus-one        BPM, CUTS, BEATS       34.0%     2/200         43    299/408 (73.3%)                    232
+m1lli0n-pp          BPM, CUTS, BEATS       91.5%      3/26         13   554/1515 (36.6%)                   1021
+hall                BPM, CUTS, BEATS       86.8%     1/233         15  1269/1611 (78.8%)                    226
+qyoh                CUTS                   99.3%       0/5          0  1700/1708 (99.5%)                      9
+alive               CUTS                   99.3%      0/16          0    286/287 (99.7%)                      1
+l2m                 PASS                  100.0%         -          0   261/261 (100.0%)                      0
+crystal-glass       PASS                  100.0%         -          0    235/236 (99.6%)                      0
+nineteen-zz         BPM, CUTS, BEATS       92.3%         -          5    211/225 (93.8%)                     42
+blanclands          BPM, CUTS              95.7%         -          2    201/208 (96.6%)                      8
+sandgrains          PASS                  100.0%         -          0    224/225 (99.6%)                      0
+step-to-sky         PASS                  100.0%         -          0   293/293 (100.0%)                      0
+poison-affection    PASS                  100.0%         -          0   244/244 (100.0%)                      0
+wildred             PASS                  100.0%         -          0   304/304 (100.0%)                      0
+shannon             PASS                  100.0%         -          0   332/332 (100.0%)                      0
+nhelv               PASS                  100.0%         -          0   407/407 (100.0%)                      0
+hello-my-future     PASS                  100.0%         -          0   258/258 (100.0%)                      0
+evanescent          PASS                  100.0%         -          0    392/393 (99.7%)                      0
+calamity-fortune    PASS                  100.0%         -          0    436/437 (99.8%)                      0
+finixe              PASS                  100.0%         -          0    590/591 (99.8%)                      0
+freedom-dive        BEATS                 100.0%         -          0       0/534 (0.0%)                    533
+heterochromia-iridis PASS                  100.0%         -          0   460/460 (100.0%)                      0
+24eeev0             BPM, CUTS, BEATS       75.0%     11/24         17    257/404 (63.6%)                    267
+aragami             BPM, CUTS, BEATS       92.4%      0/13          0       2/355 (0.6%)                    364
+bubble-dream        BPM, CUTS, BEATS       94.8%       0/7          1    298/317 (94.0%)                     12
+fluffy              BPM, CUTS, BEATS       92.2%       0/6          0    245/398 (61.6%)                    162
+jam-with-pancake    BPM, CUTS, BEATS       81.1%      0/19          0    271/376 (72.1%)                     47
+mere-fancy          BPM, CUTS, BEATS       93.5%      0/13          0    149/215 (69.3%)                     66
+sedap-malam         BPM, CUTS, BEATS       85.8%      0/24          0     70/302 (23.2%)                    277
+xnor                BPM, CUTS, BEATS       71.2%       0/6         29  1029/1596 (64.5%)                    825

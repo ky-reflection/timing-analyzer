@@ -1,0 +1,23 @@
+{
+  "id": "evanescent",
+  "title": "Evanescent[LUCID]",
+  "artist": "LeaF",
+  "style": "Artcore",
+  "source": {
+    "release": "https://leafbms.web.fc2.com/song.html",
+    "archive": "https://drive.usercontent.google.com/download?id=1KDaD8vc323Zx1-X_bEFcpQFIUkYDiFwj&export=download&confirm=t",
+    "chart": "_L7.bms",
+    "chart_sha256": "d76e2635508e42343e7bc59942450026d414dfd8750e561dd1833d827a3c2135",
+    "method": "BMS keysound and BGM render, with #02/#03/#08/#09 timing"
+  },
+  "files": {
+    "audio": "audio.wav"
+  },
+  "comparison_end": 126.315789474,
+  "tempo": [
+    {
+      "time": 2.526315789,
+      "bpm": 190.0
+    }
+  ]
+}

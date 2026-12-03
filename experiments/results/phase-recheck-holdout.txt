@@ -1,0 +1,124 @@
+30 single-tempo tracks independent of the 100-song development catalog
+Baseline (auto range)
+
+Automatic BPM range per song | integer multiples equivalent
+Passing a song requires BPM within ±1 for at least 99% of scored time, all cuts hit with 0 extras, and at least 95% of both beat grids matched.
+Cuts and beats must be within ±25 ms. Both BPMs of a cut must also be within ±1.
+Score /100 is the mean of BPM time coverage, cut F1 and beat F1, as percentages.
+
+Group       Mean /100 Songs passed   BPM passed  Cuts passed Beats passed
+All              92.5        24/30        26/30        26/30        25/30
+Constant         92.5        24/30        26/30        26/30        25/30
+
+Tempo cuts across scored songs   0/0 hit, 0 missed, 32 extra
+
+Result lists the checks that failed. A dash under Cuts hit means the chart has no scored tempo changes.
+Song                Score /100 Result           BPM correct  Cuts hit Extra cuts          Beats hit Unmatched output beats   BPM search
+fa-8487                   52.7 BPM, CUTS, BEATS       82.7%         -         22    415/485 (85.6%)                    201   60–400
+fa-1893                  100.0 PASS                  100.0%         -          0   486/486 (100.0%)                      0   60–300
+fa-7967                  100.0 PASS                  100.0%         -          0   458/458 (100.0%)                      0   60–300
+fa-8600                  100.0 PASS                  100.0%         -          0   533/533 (100.0%)                      0   60–300
+fa-5667                   63.3 BPM, CUTS              93.9%         -          3    222/230 (96.5%)                     11   60–300
+fa-9325                  100.0 PASS                  100.0%         -          0   387/387 (100.0%)                      0   60–300
+fa-6094                  100.0 PASS                  100.0%         -          0  1241/1242 (99.9%)                      0   60–300
+fa-9899                  100.0 PASS                  100.0%         -          0   712/712 (100.0%)                      0   60–300
+fa-8190                  100.0 PASS                  100.0%         -          0    538/539 (99.8%)                      0   60–300
+fa-1665                  100.0 PASS                  100.0%         -          0   687/687 (100.0%)                      0   60–300
+fa-7345                  100.0 PASS                  100.0%         -          0   670/670 (100.0%)                      0   60–300
+fa-6530                  100.0 PASS                  100.0%         -          0   351/351 (100.0%)                      0   60–300
+fa-8597                  100.0 PASS                  100.0%         -          0    349/350 (99.7%)                      0   60–300
+fa-11652                 100.0 PASS                  100.0%         -          0   643/643 (100.0%)                      0   60–300
+fa-512                    99.9 PASS                  100.0%         -          0    305/306 (99.7%)                      0   60–300
+fa-8178                  100.0 PASS                  100.0%         -          0   601/601 (100.0%)                      0   60–300
+fa-684                   100.0 PASS                  100.0%         -          0 1217/1217 (100.0%)                      0   60–300
+fa-6555                  100.0 PASS                  100.0%         -          0   382/382 (100.0%)                      0   60–300
+fa-10367                 100.0 PASS                  100.0%         -          0   700/700 (100.0%)                      0   60–300
+fa-8780                   63.2 BPM, CUTS, BEATS       94.6%         -          3    675/705 (95.7%)                     43   60–300
+fa-9906                  100.0 PASS                  100.0%         -          0 1070/1070 (100.0%)                      0   60–300
+fa-2719                   66.7 BEATS                 100.0%         -          0       0/414 (0.0%)                    413   60–300
+fa-8394                  100.0 PASS                  100.0%         -          0   302/302 (100.0%)                      0   60–300
+fa-9552                  100.0 PASS                  100.0%         -          0   506/506 (100.0%)                      0   60–300
+fa-5861                  100.0 PASS                  100.0%         -          0   224/224 (100.0%)                      0   60–300
+fa-11668                  62.5 BPM, CUTS, BEATS       96.9%         -          4    660/730 (90.4%)                     68   60–300
+fa-1666                  100.0 PASS                  100.0%         -          0   967/967 (100.0%)                      0   60–300
+fa-7970                  100.0 PASS                  100.0%         -          0   956/956 (100.0%)                      0   60–400
+fa-8396                  100.0 PASS                  100.0%         -          0   388/388 (100.0%)                      0   60–300
+fa-1895                   66.7 BEATS                 100.0%         -          0       0/317 (0.0%)                    316   60–300
+
+Half-beat phase recheck
+
+External timing maps | integer multiples equivalent
+Passing a song requires BPM within ±1 for at least 99% of scored time, all cuts hit with 0 extras, and at least 95% of both beat grids matched.
+Cuts and beats must be within ±25 ms. Both BPMs of a cut must also be within ±1.
+Score /100 is the mean of BPM time coverage, cut F1 and beat F1, as percentages.
+
+Group       Mean /100 Songs passed   BPM passed  Cuts passed Beats passed
+All              93.6        25/30        26/30        26/30        26/30
+Constant         93.6        25/30        26/30        26/30        26/30
+
+Tempo cuts across scored songs   0/0 hit, 0 missed, 32 extra
+
+Result lists the checks that failed. A dash under Cuts hit means the chart has no scored tempo changes.
+Song                Score /100 Result           BPM correct  Cuts hit Extra cuts          Beats hit Unmatched output beats
+fa-8487                   52.7 BPM, CUTS, BEATS       82.7%         -         22    415/485 (85.6%)                    201
+fa-1893                  100.0 PASS                  100.0%         -          0   486/486 (100.0%)                      0
+fa-7967                  100.0 PASS                  100.0%         -          0   458/458 (100.0%)                      0
+fa-8600                  100.0 PASS                  100.0%         -          0   533/533 (100.0%)                      0
+fa-5667                   63.3 BPM, CUTS              93.9%         -          3    222/230 (96.5%)                     11
+fa-9325                  100.0 PASS                  100.0%         -          0   387/387 (100.0%)                      0
+fa-6094                  100.0 PASS                  100.0%         -          0  1241/1242 (99.9%)                      0
+fa-9899                  100.0 PASS                  100.0%         -          0   712/712 (100.0%)                      0
+fa-8190                  100.0 PASS                  100.0%         -          0    538/539 (99.8%)                      0
+fa-1665                  100.0 PASS                  100.0%         -          0   687/687 (100.0%)                      0
+fa-7345                  100.0 PASS                  100.0%         -          0   670/670 (100.0%)                      0
+fa-6530                  100.0 PASS                  100.0%         -          0   351/351 (100.0%)                      0
+fa-8597                  100.0 PASS                  100.0%         -          0    349/350 (99.7%)                      0
+fa-11652                 100.0 PASS                  100.0%         -          0   643/643 (100.0%)                      0
+fa-512                    99.9 PASS                  100.0%         -          0    305/306 (99.7%)                      0
+fa-8178                  100.0 PASS                  100.0%         -          0   601/601 (100.0%)                      0
+fa-684                   100.0 PASS                  100.0%         -          0 1217/1217 (100.0%)                      0
+fa-6555                  100.0 PASS                  100.0%         -          0   382/382 (100.0%)                      0
+fa-10367                 100.0 PASS                  100.0%         -          0   700/700 (100.0%)                      0
+fa-8780                   63.2 BPM, CUTS, BEATS       94.6%         -          3    675/705 (95.7%)                     43
+fa-9906                  100.0 PASS                  100.0%         -          0 1070/1070 (100.0%)                      0
+fa-2719                  100.0 PASS                  100.0%         -          0   414/414 (100.0%)                      0
+fa-8394                  100.0 PASS                  100.0%         -          0   302/302 (100.0%)                      0
+fa-9552                  100.0 PASS                  100.0%         -          0   506/506 (100.0%)                      0
+fa-5861                  100.0 PASS                  100.0%         -          0   224/224 (100.0%)                      0
+fa-11668                  62.5 BPM, CUTS, BEATS       96.9%         -          4    660/730 (90.4%)                     68
+fa-1666                  100.0 PASS                  100.0%         -          0   967/967 (100.0%)                      0
+fa-7970                  100.0 PASS                  100.0%         -          0   956/956 (100.0%)                      0
+fa-8396                  100.0 PASS                  100.0%         -          0   388/388 (100.0%)                      0
+fa-1895                   66.7 BEATS                 100.0%         -          0       0/317 (0.0%)                    316
+
+Sources (ID, title, artist, BPM, shift ms, end s, chart, archive)
+fa-8487	Sacred Play Secret Place	KASHIWA Daisuke	84.0	45.0	347.7	KASHIWA Daisuke - Sacred Play Secret Place.osu	https://assets.ppy.sh/artists/343/Songs/KASHIWA%20Daisuke%20-%20Sacred%20Play%20Secret%20Place.osz
+fa-1893	the end of this world, and the girl who crossed the moon's oceans.	Frums	95.0	46.0	328.2	Frums - the end of this world, and the girl who crossed the moon's oceans..osu	https://assets.ppy.sh/artists/68/osz/Frums%20-%20the%20end%20of%20this%20world%2C%20and%20the%20girl%20who%20crossed%20the%20moon%27s%20oceans..osz
+fa-7967	ごめんね ごめんね	きくお	110.0	40.0	284.1	Kikuo - Gomenne Gomenne.osu	https://assets.ppy.sh/artists/314/Kikuo%20Miku%202/Kikuo%20-%20Gomenne%20Gomenne.osz
+fa-8600	Continue?	CHON	127.0	51.0	253.5	CHON - Continue.osu	https://assets.ppy.sh/artists/354/Homey/CHON%20-%20Continue.osz
+fa-5667	Drop	Marmalade butcher	130.0	49.0	108.0	Marmalade butcher - Drop.osu	https://assets.ppy.sh/artists/220/Waltz%20For%20Chroma/Marmalade%20butcher%20-%20Drop.osz
+fa-9325	Magic Raffles	t+pazolite	105.0	38.0	221.6	t+pazolite - Magic Raffles.osu	https://assets.ppy.sh/artists/396/Songs/t%2Bpazolite%20-%20Magic%20Raffles.osz
+fa-6094	ANIMA	Release Hallucination	134.0	50.0	570.8	Release Hallucination - ANIMA.osu	https://assets.ppy.sh/artists/194/ANIMA/Release%20Hallucination%20-%20ANIMA.osz
+fa-9899	雨はりらりら	Shibayan feat. nachi	118.7	50.0	360.5	Shibayan feat. nachi - Ame wa Rira Rira.osu	https://assets.ppy.sh/artists/432/M%C3%A1gico%20Cat%C3%A1strofe/Shibayan%20feat.%20nachi%20-%20Ame%20wa%20Rira%20Rira.osz
+fa-8190	Iron Lotus	Mili	138.0	46.0	234.6	Mili - Iron Lotus.osu	https://assets.ppy.sh/artists/331/To%20Kill%20a%20Living%20Book%20-for%20Library%20of%20Ruina-/Mili%20-%20Iron%20Lotus.osz
+fa-1665	Dystopian Warriors	黒皇帝	150.0	45.0	274.8	Kurokotei - Dystopian Warriors.osu	https://assets.ppy.sh/artists/58/Into%20the%20Void/Kurokotei%20-%20Dystopian%20Warriors.osz
+fa-7345	Glasya-Labolas	Team Grimoire vs. siromaru	160.0	41.0	266.3	Team Grimoire vs. siromaru - Glasya-Labolas.osu	https://assets.ppy.sh/artists/226/Monochrome%20Rainbow/Team%20Grimoire%20vs.%20siromaru%20-%20Glasya-Labolas.osz
+fa-6530	Contour (feat. Christina Shin)	City Girl	162.0	48.0	142.5	City Girl - Contour (feat. Christina Shin).osu	https://assets.ppy.sh/artists/245/Chroma%20Velocity/City%20Girl%20-%20Contour%20%28feat.%20Christina%20Shin%29.osz
+fa-8597	Splash	CHON	144.0	46.0	145.4	CHON - Splash.osu	https://assets.ppy.sh/artists/354/Grow/CHON%20-%20Splash.osz
+fa-11652	Psyched Fevereiro (Uncut Edition)	t+pazolite	150.0	43.0	257.1	t+pazolite - Psyched Fevereiro (Uncut Edition).osu	https://assets.ppy.sh/artists/396/without%20Permission/tpazolite_-_Psyched_Fevereiro_Uncut_Edition.osz
+fa-512	Canon (Cranky Remix)	J. Pachelbel	176.0	43.0	105.5	J. Pachelbel - Canon (Cranky Remix).osu	https://assets.ppy.sh/artists/23/osz/J.%20Pachelbel%20-%20Canon%20%28Cranky%20Remix%29.osz
+fa-8178	Ga1ahad and Scientific Witchery	Mili	166.0	35.0	217.5	Mili - Ga1ahad and Scientific Witchery.osu	https://assets.ppy.sh/artists/331/Miracle%20Milk/Mili%20-%20Ga1ahad%20and%20Scientific%20Witchery.osz
+fa-684	GHOST	Camellia	220.0	47.0	340.5	Camellia - GHOST.osu	https://assets.ppy.sh/artists/31/Cyphisonia%20EP/Camellia%20-%20GHOST.osz
+fa-6555	ネコジャラシ	EmoCosine	185.0	44.0	127.9	EmoCosine - Nekojarashi.osu	https://assets.ppy.sh/artists/246/Songs/EmoCosine%20-%20Nekojarashi.osz
+fa-10367	CuttingEdgeInsaneArtifact	Marmalade butcher	190.0	17.0	222.5	Marmalade butcher - CuttingEdgeInsaneArtifact.osu	https://assets.ppy.sh/artists/220/Songs/Marmalade_butcher_-_CuttingEdgeInsaneArtifact.osz
+fa-8780	Alain	Igorrr & Ruby My Dear	190.0	24.0	222.6	Igorrr & Ruby My Dear - Alain.osu	https://assets.ppy.sh/artists/370/Maigre/Igorrr%20%26%20Ruby%20My%20Dear%20-%20Alain.osz
+fa-9906	タイニーリトル・アジアンタム	Shibayan feat. 3L	186.0	45.0	345.7	Shibayan feat. 3L - Tiny Little Adiantum.osu	https://assets.ppy.sh/artists/432/TOHO%20BOSSA%20NOVA%202/Shibayan%20feat.%203L%20-%20Tiny%20Little%20Adiantum.osz
+fa-2719	PUPA	モリモリあつし	202.0	42.0	125.1	Morimori Atsushi - PUPA.osu	https://assets.ppy.sh/artists/108/osz/Morimori%20Atsushi%20-%20PUPA.osz?2020
+fa-8394	Schur's Theorem	w_tre respect for AT&HU	180.0	48.0	102.0	w_tre respect for AT&HU - Schur's Theorem.osu	https://assets.ppy.sh/artists/338/Schur%27s%20Theorem/w_tre%20respect%20for%20AT%26HU%20-%20Schur%27s%20Theorem.osz
+fa-9552	Campanella	Lime	227.0	45.0	136.9	Lime - Campanella.osu	https://assets.ppy.sh/artists/116/Songs/Lime_-_Campanella.osz
+fa-5861	Beatrice	xi	240.0	49.0	113.3	xi - Beatrice.osu	https://assets.ppy.sh/artists/727/Parousia/xi%20-%20Beatrice.osz
+fa-11668	Attractor Dimension	Laur	290.0	49.0	152.2	Laur - Attractor Dimension.osu	https://assets.ppy.sh/artists/527/Songs/Laur%20-%20Attractor%20Dimension.osz
+fa-1666	Fracture Temporelle (Extended)	黒皇帝	232.0	42.0	253.2	Kurokotei - Fracture Temporelle (Extended).osu	https://assets.ppy.sh/artists/58/Into%20the%20Void/Kurokotei%20-%20Fracture%20Temporelle%20%28Extended%29.osz
+fa-7970	愛して愛して愛して	きくお	230.0	46.0	249.7	Kikuo - Aishite Aishite Aishite.osu	https://assets.ppy.sh/artists/314/Kikuo%20Miku%203/Kikuo%20-%20Aishite%20Aishite%20Aishite.osz
+fa-8396	Super Macaron	Sobrem	232.0	39.0	100.4	Sobrem - Super Macaron.osu	https://assets.ppy.sh/artists/338/Super%20Macaron/Sobrem%20-%20Super%20Macaron.osz
+fa-1895	スター・オブ・ザ・COME ON!!	Frums	250.0	-84.0	155.2	Frums - Star Of The COME ON!!.osu	https://assets.ppy.sh/artists/68/osz/Frums_-_Star_Of_The_COME_ON.osz

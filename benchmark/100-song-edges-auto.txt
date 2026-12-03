@@ -1,0 +1,114 @@
+Automatic BPM range per song | integer multiples equivalent
+Passing a song requires BPM within ±1 for at least 99% of scored time, all cuts hit with 0 extras, and at least 95% of both beat grids matched.
+Cuts and beats must be within ±25 ms. Both BPMs of a cut must also be within ±1.
+Score /100 is the mean of BPM time coverage, cut F1 and beat F1, as percentages.
+
+Group       Mean /100 Songs passed   BPM passed  Cuts passed Beats passed
+All              83.2       57/100       62/100       60/100       68/100
+Constant         97.7        56/60        58/60        59/60        56/60
+Variable         61.5         1/40         4/40         1/40        12/40
+
+Tempo cuts across scored songs   405/1212 hit, 807 missed, 177 extra
+
+Result lists the checks that failed. A dash under Cuts hit means the chart has no scored tempo changes.
+Song                Score /100 Result           BPM correct  Cuts hit Extra cuts          Beats hit Unmatched output beats   BPM search
+jidai                    100.0 PASS                  100.0%         -          0   228/228 (100.0%)                      0   60–300
+apartment-noise           99.8 PASS                  100.0%         -          0    191/192 (99.5%)                      1   60–300
+limen                     99.9 PASS                  100.0%         -          0    236/237 (99.6%)                      0   60–300
+wavetapper               100.0 PASS                  100.0%         -          0   296/296 (100.0%)                      0   60–300
+venue                    100.0 PASS                  100.0%         -          0   262/262 (100.0%)                      0   60–300
+marenol                  100.0 PASS                  100.0%         -          0   338/338 (100.0%)                      0   60–300
+ribido                   100.0 PASS                  100.0%         -          0    367/368 (99.7%)                      0   60–300
+r176                     100.0 PASS                  100.0%         -          0   844/844 (100.0%)                      0   60–300
+homura                   100.0 PASS                  100.0%         -          0    356/357 (99.7%)                      0   60–300
+shirohitorisama          100.0 PASS                  100.0%         -          0   655/655 (100.0%)                      0   60–300
+doppelganger             100.0 PASS                  100.0%         -          0   337/337 (100.0%)                      0   60–300
+dew                       63.1 BPM, CUTS              92.7%       0/1          4    569/584 (97.4%)                     25   60–300
+skia                      88.0 BPM, CUTS, BEATS       92.2%     11/18          0    518/524 (98.9%)                     39   60–300
+aleph0                    96.1 BPM, CUTS              94.8%   152/153          5    444/466 (95.3%)                     21   35–400
+bpm-plus-one              99.9 CUTS                  100.0%   199/200          0   408/408 (100.0%)                      0   60–300
+m1lli0n-pp                57.1 BPM, CUTS, BEATS       90.1%      5/26         10   867/1513 (57.3%)                    675   60–300
+hall                      56.4 BPM, CUTS, BEATS       86.8%     1/233         15  1269/1611 (78.8%)                    226   60–400
+qyoh                      66.3 CUTS                   99.3%       0/5          0  1700/1708 (99.5%)                      9   60–300
+alive                     66.3 CUTS                   99.3%      0/16          0    286/287 (99.7%)                      1   60–300
+l2m                      100.0 PASS                  100.0%         -          0   261/261 (100.0%)                      0   60–300
+crystal-glass             99.9 PASS                  100.0%         -          0    235/236 (99.6%)                      0   60–300
+nineteen-zz              100.0 PASS                  100.0%         -          0   225/225 (100.0%)                      0   60–300
+blanclands                99.9 PASS                  100.0%         -          0    207/208 (99.5%)                      0   60–300
+sandgrains                99.9 PASS                  100.0%         -          0    224/225 (99.6%)                      0   60–300
+step-to-sky              100.0 PASS                  100.0%         -          0   293/293 (100.0%)                      0   60–300
+poison-affection         100.0 PASS                  100.0%         -          0   244/244 (100.0%)                      0   60–300
+wildred                  100.0 PASS                  100.0%         -          0   304/304 (100.0%)                      0   60–300
+shannon                  100.0 PASS                  100.0%         -          0   332/332 (100.0%)                      0   60–300
+nhelv                    100.0 PASS                  100.0%         -          0    452/453 (99.8%)                      0   60–300
+hello-my-future          100.0 PASS                  100.0%         -          0   258/258 (100.0%)                      0   60–300
+evanescent               100.0 PASS                  100.0%         -          0    392/393 (99.7%)                      0   60–300
+calamity-fortune         100.0 PASS                  100.0%         -          0    436/437 (99.8%)                      0   60–300
+finixe                   100.0 PASS                  100.0%         -          0    590/591 (99.8%)                      0   60–300
+freedom-dive             100.0 PASS                  100.0%         -          0   534/534 (100.0%)                      0   60–300
+heterochromia-iridis      100.0 PASS                  100.0%         -          0   460/460 (100.0%)                      0   60–300
+24eeev0                   82.5 BPM, CUTS, BEATS       81.7%     21/24          5    379/408 (92.9%)                    139   60–400
+aragami                   60.8 BPM, CUTS, BEATS       92.4%      0/13          0    325/355 (91.5%)                     41   60–300
+bubble-dream              60.3 BPM, CUTS, BEATS       91.1%       0/7          3    254/286 (88.8%)                     26   60–300
+fluffy                    64.5 BPM, CUTS              96.6%       0/6          1    392/398 (98.5%)                     20   60–300
+jam-with-pancake          58.8 BPM, CUTS, BEATS       81.8%      0/19          8    591/631 (93.7%)                     28   60–300
+mere-fancy                54.3 BPM, CUTS, BEATS       93.5%      0/13          0    149/215 (69.3%)                     66   60–300
+sedap-malam               35.8 BPM, CUTS, BEATS       85.8%      0/24          0     70/302 (23.2%)                    277   60–300
+xnor                      43.6 BPM, CUTS, BEATS       71.2%       0/6         29  1029/1596 (64.5%)                    825   60–400
+lemonade                 100.0 PASS                  100.0%         -          0   177/177 (100.0%)                      0   60–300
+all-time                  48.8 BPM, CUTS, BEATS       92.8%         -          3    144/240 (60.0%)                    155   60–400
+bathtub-mermaid           46.6 BPM, BEATS              0.0%         -          0    142/285 (49.8%)                    285   60–300
+gakkou-yasunda            99.9 PASS                  100.0%         -          0    316/317 (99.7%)                      0   60–300
+endless-artificial       100.0 PASS                  100.0%         -          0   337/337 (100.0%)                      0   60–300
+que-ela-vem              100.0 PASS                  100.0%         -          0   182/182 (100.0%)                      0   60–300
+pleasure-ritual          100.0 PASS                  100.0%         -          0 1011/1011 (100.0%)                      0   60–300
+complex-feelings         100.0 PASS                  100.0%         -          0   134/134 (100.0%)                      0   60–300
+we-were-lovers            98.1 BEATS                 100.0%         -          0    269/286 (94.1%)                     16   60–300
+le-cirque-de-minuit      100.0 PASS                  100.0%         -          0   772/772 (100.0%)                      0   60–300
+ji-euns-sunset           100.0 PASS                  100.0%         -          0   329/329 (100.0%)                      0   60–300
+ten-sen-men-rittai       100.0 PASS                  100.0%         -          0   265/265 (100.0%)                      0   60–300
+elegante                 100.0 PASS                  100.0%         -          0   286/286 (100.0%)                      0   60–300
+magik-motion             100.0 PASS                  100.0%         -          0   700/700 (100.0%)                      0   60–300
+milk                     100.0 PASS                  100.0%         -          0   290/290 (100.0%)                      0   60–300
+blaze-your-soul           66.7 BEATS                 100.0%         -          0       0/305 (0.0%)                    305   60–300
+mephisto                 100.0 PASS                  100.0%         -          0   342/342 (100.0%)                      0   60–300
+lyrith                   100.0 PASS                  100.0%         -          0   428/428 (100.0%)                      0   60–300
+credits                  100.0 PASS                  100.0%         -          0   224/224 (100.0%)                      0   60–300
+mopemope                 100.0 PASS                  100.0%         -          0   360/360 (100.0%)                      0   60–300
+re-end-of-a-dream        100.0 PASS                  100.0%         -          0   494/494 (100.0%)                      0   60–300
+new-han-river-anthem      100.0 PASS                  100.0%         -          0   415/415 (100.0%)                      0   60–300
+pixel-planet             100.0 PASS                  100.0%         -          0   433/433 (100.0%)                      0   60–300
+chronomia                100.0 PASS                  100.0%         -          0   540/540 (100.0%)                      0   60–300
+abhory                   100.0 PASS                  100.0%         -          0   215/215 (100.0%)                      0   60–300
+last-noble-flame         100.0 PASS                  100.0%         -          0   878/878 (100.0%)                      0   60–300
+gokusai-sekai            100.0 PASS                  100.0%         -          0   324/324 (100.0%)                      0   60–300
+count-down-321           100.0 PASS                  100.0%         -          0   595/595 (100.0%)                      0   60–300
+kokushi-musou            100.0 PASS                  100.0%         -          0   538/538 (100.0%)                      0   60–300
+hello-bpm-2021            55.5 BPM, CUTS, BEATS       87.2%      0/47          3    561/843 (66.5%)                     13   60–300
+resonant-musical-automaton       42.3 BPM, CUTS, BEATS       64.3%      0/32         15    392/658 (59.6%)                    203   60–400
+bermuda-triangle          64.7 BPM, CUTS              95.3%      0/12          1    636/645 (98.6%)                      8   60–400
+cant-wait                 64.9 BPM, CUTS              96.1%       0/4          0    405/412 (98.3%)                      4   60–300
+waterslide                64.0 BPM, CUTS              95.5%       0/3          0    568/585 (97.1%)                     24   60–300
+if-chon                   57.2 BPM, CUTS, BEATS       84.2%      0/29          0    302/343 (88.0%)                     46   60–300
+101-kittens               64.7 BPM, CUTS              96.6%       0/4          0    565/576 (98.1%)                     19   60–300
+power-of-love             62.2 BPM, CUTS, BEATS       92.6%       0/8          3    423/433 (97.7%)                     44   60–300
+moonlight-sonata          57.5 BPM, CUTS, BEATS       91.3%      0/10          0    236/292 (80.8%)                     53   60–300
+nisemono                  47.6 BPM, CUTS, BEATS       91.0%      0/14          8   551/1052 (52.4%)                    521   60–300
+theyaremanycolors         47.6 BPM, CUTS, BEATS       72.1%      0/12          8    406/584 (69.5%)                    160   60–300
+swan-song                 51.0 BPM, CUTS, BEATS       78.8%      1/59         16  1017/1335 (76.2%)                    485   60–300
+hole-dwelling             60.6 BPM, CUTS, BEATS       92.6%       0/1          0    534/584 (91.4%)                     78   60–300
+sound-chimera             60.6 BPM, CUTS, BEATS       89.4%       0/8          7    838/888 (94.4%)                     89   60–400
+afflict                  100.0 PASS                  100.0%       2/2          0 1114/1114 (100.0%)                      0   60–400
+chromatic-aberration       56.7 BPM, CUTS, BEATS       86.3%      1/13         10  1273/1653 (77.0%)                    441   60–400
+gaviscon                  65.6 BPM, CUTS              98.6%      0/12          0    468/481 (97.3%)                      4   60–300
+barbecue                  49.6 BPM, CUTS, BEATS       68.9%       0/3          0    564/678 (83.2%)                    171   60–300
+l-uxor                    40.1 BPM, CUTS, BEATS       88.8%       0/5          0    126/410 (30.7%)                    262   60–300
+do-i-smile                57.0 BPM, CUTS, BEATS       87.6%      0/40          0    525/676 (77.7%)                     58   60–300
+death-piano               33.0 BPM, CUTS, BEATS       41.7%      1/19         12    258/429 (60.1%)                    325   35–400
+world-fragments-i         62.0 BPM, CUTS, BEATS       91.8%      0/21          0    656/681 (96.3%)                     58   60–300
+world-fragments-iii       55.6 BPM, CUTS, BEATS       80.5%      0/76          5    801/878 (91.2%)                    179   35–400
+sick-rock-crazy           85.4 BPM, CUTS, BEATS       91.0%     11/14          6    809/845 (95.7%)                     61   60–300
+gelv1                    100.0 PASS                  100.0%         -          0   257/257 (100.0%)                      0   60–300
+depth-meter              100.0 PASS                  100.0%         -          0    333/334 (99.7%)                      0   60–300
+gelv2                     99.9 PASS                  100.0%         -          0    259/260 (99.6%)                      1   60–300
+elation                  100.0 PASS                  100.0%         -          0   288/288 (100.0%)                      0   60–300

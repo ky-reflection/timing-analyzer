@@ -1,0 +1,29 @@
+{
+  "id": "fa-11676",
+  "title": "PRISTINE",
+  "artist": "Laur",
+  "style": "Electronic",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/527",
+    "archive": "https://assets.ppy.sh/artists/527/Songs/Laur%20-%20PRISTINE.osz",
+    "chart": "Laur - PRISTINE.osu",
+    "chart_sha256": "a7f9f43607bdf5f894ae83f11eac1b6e7ae794a73a65cb950b9cc6b8fe38f87b",
+    "audio_sha256": "b112352f2f33245512ba6c5c2cbe495a8476e4a6aa2131889c5fe8e071b30c59",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 45.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 315.0,
+  "tempo": [
+    {
+      "time": 0.205,
+      "bpm": 118.0
+    },
+    {
+      "time": 69.357,
+      "bpm": 174.0
+    }
+  ]
+}

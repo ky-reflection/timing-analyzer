@@ -1,0 +1,37 @@
+{
+  "id": "fa-2846",
+  "title": "Weiβ Schwarz",
+  "artist": "Se-U-Ra",
+  "style": "Hardcore",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/112",
+    "archive": "https://assets.ppy.sh/artists/112/Songs/Se-U-Ra%20-%20Weiss%20Schwarz.osz",
+    "chart": "Se-U-Ra - Weiss Schwarz.osu",
+    "chart_sha256": "db736bddc65e6f99c8c3f3c55d8ed306dc31aa14165ab26937f8788ef4347f8c",
+    "audio_sha256": "3f625cc33795f8c17d6024053d7f85a99980e67bacc3745fa8c6013f9e80c2a7",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 45.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 120.8,
+  "tempo": [
+    {
+      "time": 0.55,
+      "bpm": 191.0
+    },
+    {
+      "time": 30.078,
+      "bpm": 191.0
+    },
+    {
+      "time": 54.58,
+      "bpm": 191.0
+    },
+    {
+      "time": 64.004,
+      "bpm": 191.0
+    }
+  ]
+}

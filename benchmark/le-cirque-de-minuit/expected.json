@@ -1,0 +1,40 @@
+{
+  "id": "le-cirque-de-minuit",
+  "title": "Le Cirque de Minuit (2019 Re：work)",
+  "artist": "モリモリあつし",
+  "style": "Hardcore",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/108",
+    "archive": "https://assets.ppy.sh/artists/108/osz/Morimori%20Atsushi%20-%20Le%20Cirque%20de%20Minuit%20%282019%20Rework%29.osz",
+    "chart": "Morimori Atsushi - Le Cirque de Minuit (2019 Rework).osu",
+    "chart_sha256": "b208e884f0c5879e07e90fca7d299bf8570becd9f39b4373efbc8936f0cb3df8",
+    "audio_sha256": "2c5eeb1baa26606f2198494faf69c84c2df49add36dbf68029d4d870b76405df",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 41.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        42,
+        40,
+        41,
+        42,
+        41,
+        40
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 222.7,
+  "tempo": [
+    {
+      "time": 0.528,
+      "bpm": 111.0
+    },
+    {
+      "time": 28.095,
+      "bpm": 222.0
+    }
+  ]
+}

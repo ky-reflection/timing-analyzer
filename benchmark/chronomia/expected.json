@@ -1,0 +1,36 @@
+{
+  "id": "chronomia",
+  "title": "Chronomia",
+  "artist": "Lime",
+  "style": "Hardcore",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/116",
+    "archive": "https://assets.ppy.sh/artists/116/osz/Lime%20-%20Chronomia.osz",
+    "chart": "Lime - Chronomia.osu",
+    "chart_sha256": "78163c7954e42f6d2db62ba9c61b5a89349dd313c4697186d68c8fc139dda118",
+    "audio_sha256": "3f01ad4af74503a519c0dc2bf75272909f18fb5baf6d4a2b7da9956d3d84be27",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 48.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        47,
+        48,
+        48,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 145.8,
+  "tempo": [
+    {
+      "time": 3.192,
+      "bpm": 227.0
+    }
+  ]
+}

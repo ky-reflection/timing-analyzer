@@ -1,0 +1,185 @@
+{
+  "id": "dew",
+  "title": "Dew",
+  "artist": "CHON",
+  "style": "Math rock / live band",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/354",
+    "archive": "https://assets.ppy.sh/artists/354/Newborn%20Sun/CHON%20-%20Dew.osz",
+    "chart": "CHON - Dew.osu",
+    "chart_sha256": "bd59ddd6599b1a196602d7fe6bc1fae3f79c09ea92af507511dcaa89feaf3350",
+    "audio_sha256": "533a5f970f062465b0ed82007b729a931f5e26cf93287a4a95e980277b776f6a",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 43.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 195.4,
+  "tempo": [
+    {
+      "time": 1.189,
+      "bpm": 150.0
+    },
+    {
+      "time": 3.989,
+      "bpm": 150.0
+    },
+    {
+      "time": 5.589,
+      "bpm": 150.0
+    },
+    {
+      "time": 7.589,
+      "bpm": 150.0
+    },
+    {
+      "time": 10.389,
+      "bpm": 150.0
+    },
+    {
+      "time": 11.989,
+      "bpm": 150.0
+    },
+    {
+      "time": 13.989,
+      "bpm": 150.0
+    },
+    {
+      "time": 43.989,
+      "bpm": 150.0
+    },
+    {
+      "time": 48.789,
+      "bpm": 150.0
+    },
+    {
+      "time": 50.789,
+      "bpm": 150.0
+    },
+    {
+      "time": 55.189,
+      "bpm": 150.0
+    },
+    {
+      "time": 59.989,
+      "bpm": 150.0
+    },
+    {
+      "time": 61.989,
+      "bpm": 150.0
+    },
+    {
+      "time": 64.789,
+      "bpm": 150.0
+    },
+    {
+      "time": 66.389,
+      "bpm": 150.0
+    },
+    {
+      "time": 68.389,
+      "bpm": 150.0
+    },
+    {
+      "time": 71.189,
+      "bpm": 150.0
+    },
+    {
+      "time": 72.789,
+      "bpm": 150.0
+    },
+    {
+      "time": 74.789,
+      "bpm": 150.0
+    },
+    {
+      "time": 77.989,
+      "bpm": 200.0
+    },
+    {
+      "time": 97.189,
+      "bpm": 200.0
+    },
+    {
+      "time": 99.289,
+      "bpm": 200.0
+    },
+    {
+      "time": 100.489,
+      "bpm": 200.0
+    },
+    {
+      "time": 108.889,
+      "bpm": 200.0
+    },
+    {
+      "time": 110.089,
+      "bpm": 200.0
+    },
+    {
+      "time": 116.389,
+      "bpm": 200.0
+    },
+    {
+      "time": 123.289,
+      "bpm": 200.0
+    },
+    {
+      "time": 125.389,
+      "bpm": 200.0
+    },
+    {
+      "time": 132.289,
+      "bpm": 200.0
+    },
+    {
+      "time": 134.389,
+      "bpm": 200.0
+    },
+    {
+      "time": 135.589,
+      "bpm": 200.0
+    },
+    {
+      "time": 137.089,
+      "bpm": 200.0
+    },
+    {
+      "time": 144.589,
+      "bpm": 200.0
+    },
+    {
+      "time": 150.289,
+      "bpm": 200.0
+    },
+    {
+      "time": 152.389,
+      "bpm": 200.0
+    },
+    {
+      "time": 154.789,
+      "bpm": 200.0
+    },
+    {
+      "time": 173.989,
+      "bpm": 200.0
+    },
+    {
+      "time": 176.089,
+      "bpm": 200.0
+    },
+    {
+      "time": 177.289,
+      "bpm": 200.0
+    },
+    {
+      "time": 185.689,
+      "bpm": 200.0
+    },
+    {
+      "time": 186.889,
+      "bpm": 200.0
+    }
+  ]
+}

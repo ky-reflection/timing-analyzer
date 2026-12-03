@@ -1,0 +1,25 @@
+{
+  "id": "fa-11984",
+  "title": "am i a girl? am i a boy? do i really care? i'm hungry anyway",
+  "artist": "in love with a ghost",
+  "style": "Downtempo",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/257",
+    "archive": "https://assets.ppy.sh/artists/257/healing/in_love_with_a_ghost_-_am_i_a_girl_am_i_a_boy_do_i_really_care_im_hungry_anyway.osz",
+    "chart": "in love with a ghost - am i a girl am i a boy do i really care i'm hungry anyway.osu",
+    "chart_sha256": "c18664c2bc766e17159a5c99f3beee16edf994f3a3beb9dc0dfa6de64ca59fcd",
+    "audio_sha256": "593823c2296d8e4775b6e38a66d23ec7005fcc4f83de3c97353ef8b20d538cce",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 50.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 59.6,
+  "tempo": [
+    {
+      "time": 0.231,
+      "bpm": 105.0
+    }
+  ]
+}

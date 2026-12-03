@@ -1,0 +1,36 @@
+{
+  "id": "count-down-321",
+  "title": "Count down 321",
+  "artist": "t+pazolite",
+  "style": "Electronic",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/396",
+    "archive": "https://assets.ppy.sh/artists/396/KAKATTEKOYEAH%E2%80%8B%21%E2%80%8B%21%E2%80%8B%21%E2%80%8B%21/t%2Bpazolite%20-%20Count%20down%20321.osz",
+    "chart": "t+pazolite - Count down 321.osu",
+    "chart_sha256": "aa8a9b6d98fe4b8befc1960acc7130f71ffb06521a20c13aa7e8cf6755af9ad5",
+    "audio_sha256": "4976abe2b2cdac775147485d30d85ab87ad15778d035579a7a484c72311b409f",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 12.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        12,
+        11,
+        17,
+        13,
+        11,
+        12
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 222.4,
+  "tempo": [
+    {
+      "time": 0.032,
+      "bpm": 321.0
+    }
+  ]
+}

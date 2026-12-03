@@ -1,0 +1,25 @@
+{
+  "id": "l2m",
+  "title": "L2M (feat. Kelsey Kuan)",
+  "artist": "City Girl",
+  "style": "Vocal pop",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/245",
+    "archive": "https://assets.ppy.sh/artists/245/C-GIRL/City%20Girl%20-%20L2M%20%28feat.%20Kelsey%20Kuan%29.osz",
+    "chart": "City Girl - L2M (feat. Kelsey Kuan).osu",
+    "chart_sha256": "20636c7e17a2fced99dd9d8d88579c2106846a57f111d233e66af3cc9e02b989",
+    "audio_sha256": "1a287c3bbc9dc63ef0dba3272868b753b292b3c7f344c8dd9cb7e7a53689b879",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 43.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 182.6,
+  "tempo": [
+    {
+      "time": 0.667,
+      "bpm": 86.0
+    }
+  ]
+}

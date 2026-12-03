@@ -1,0 +1,36 @@
+{
+  "id": "blaze-your-soul",
+  "title": "BLAZE YOUR SOUL",
+  "artist": "Sound piercer x ginkiha",
+  "style": "Hardcore",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/334",
+    "archive": "https://assets.ppy.sh/artists/334/Songs/Sound%20piercer%20x%20ginkiha%20-%20BLAZE%20YOUR%20SOUL.osz",
+    "chart": "Sound piercer x ginkiha - BLAZE YOUR SOUL.osu",
+    "chart_sha256": "d3f56a4a525de41c23d7399dfd2c04b6d56542a5daf5e71746f58ce1dc248a14",
+    "audio_sha256": "8b582e40d2d81e87147f1c5fc5415e286c25f979dc06538b7f4c0b9dd3e56422",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 58.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        57,
+        58,
+        58,
+        58,
+        58,
+        59
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 118.0,
+  "tempo": [
+    {
+      "time": 0.055,
+      "bpm": 155.0
+    }
+  ]
+}

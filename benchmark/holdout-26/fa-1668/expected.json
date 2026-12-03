@@ -1,0 +1,25 @@
+{
+  "id": "fa-1668",
+  "title": "Neurotoxicity",
+  "artist": "黒皇帝",
+  "style": "Hardcore",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/58",
+    "archive": "https://assets.ppy.sh/artists/58/Into%20the%20Void/Kurokotei%20-%20Neurotoxicity.osz",
+    "chart": "Kurokotei - Neurotoxicity.osu",
+    "chart_sha256": "6738cd328d4a9b177e2c03d6e5c1da3259e6d4ae532d9bc667bbcc3b3e17a828",
+    "audio_sha256": "710eb7f0bf1b54cbf9668183a52d60cc555f78c8d273db6599ac4b67299c1689",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 42.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 226.5,
+  "tempo": [
+    {
+      "time": 20.776,
+      "bpm": 140.0
+    }
+  ]
+}

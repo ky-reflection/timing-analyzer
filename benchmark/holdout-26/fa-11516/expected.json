@@ -1,0 +1,33 @@
+{
+  "id": "fa-11516",
+  "title": "Misericorde II – Anatomy of Quiescence",
+  "artist": "Ne Obliviscaris",
+  "style": "Progressive Metal",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/86",
+    "archive": "https://assets.ppy.sh/artists/86/Exul/Ne%20Obliviscaris%20-%20Misericorde%20II%20-%20Anatomy%20of%20Quiescence.osz",
+    "chart": "Ne Obliviscaris - Misericorde II - Anatomy of Quiescence.osu",
+    "chart_sha256": "1bd2f0dc1eab681bbed5634fd6b07fe548d078462cbf8b78442e1931d0800498",
+    "audio_sha256": "382d535e75f64c67be55fae311706262f865f7f85813e0dc457cc6bd8554c2e4",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 47.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 552.1,
+  "tempo": [
+    {
+      "time": 0.093,
+      "bpm": 114.0
+    },
+    {
+      "time": 70.611,
+      "bpm": 110.0
+    },
+    {
+      "time": 227.703,
+      "bpm": 120.0
+    }
+  ]
+}

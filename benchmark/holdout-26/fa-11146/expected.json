@@ -1,0 +1,89 @@
+{
+  "id": "fa-11146",
+  "title": "Saint Patron",
+  "artist": "Ruby My Dear",
+  "style": "Breakcore",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/370",
+    "archive": "https://assets.ppy.sh/artists/370/Songs/Ruby_My_Dear_-_Saint_Patron.osz",
+    "chart": "Ruby My Dear - Saint Patron.osu",
+    "chart_sha256": "17ae4b380429bcfdc3a416e85867ba55f42ecf23f70ac578e31f13665894ade4",
+    "audio_sha256": "7a8216aca9d159efdf842f4967b04c773cf89290b746d9ac00f165997b570e00",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 46.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 199.6,
+  "tempo": [
+    {
+      "time": 4.935,
+      "bpm": 220.0
+    },
+    {
+      "time": 105.844,
+      "bpm": 220.0
+    },
+    {
+      "time": 125.48,
+      "bpm": 220.0
+    },
+    {
+      "time": 131.207,
+      "bpm": 220.0
+    },
+    {
+      "time": 135.844,
+      "bpm": 220.0
+    },
+    {
+      "time": 140.48,
+      "bpm": 220.0
+    },
+    {
+      "time": 145.116,
+      "bpm": 220.0
+    },
+    {
+      "time": 149.753,
+      "bpm": 220.0
+    },
+    {
+      "time": 154.389,
+      "bpm": 220.0
+    },
+    {
+      "time": 159.025,
+      "bpm": 220.0
+    },
+    {
+      "time": 163.662,
+      "bpm": 220.0
+    },
+    {
+      "time": 168.298,
+      "bpm": 220.0
+    },
+    {
+      "time": 173.48,
+      "bpm": 220.0
+    },
+    {
+      "time": 180.298,
+      "bpm": 220.0
+    },
+    {
+      "time": 186.844,
+      "bpm": 220.0
+    },
+    {
+      "time": 190.662,
+      "bpm": 220.0
+    },
+    {
+      "time": 194.48,
+      "bpm": 220.0
+    }
+  ]
+}

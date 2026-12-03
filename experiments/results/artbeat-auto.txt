@@ -1,0 +1,28 @@
+ARTBeaT | automatic BPM range | one-to-one beats within 25 ms | original metrical level
+Case                                   Hits  Reference  Output      F1
+01_ARTBeaT_Basic_calib                   19         20      19   0.974
+02_ARTBeaT_Basic_arp1                    41         42      41   0.988
+03_ARTBeaT_Deception_arp2                43         43      43   1.000
+04_ARTBeaT_Polyrhythm_arp3               18         37      54   0.396
+05_ARTBeaT_TempoA_75to150                25         26      33   0.847
+06_ARTBeaT_TempoA_150to75                25         26      26   0.962
+07_ARTBeaT_TempoA_75to112.5              17         21      25   0.739
+08_ARTBeaT_TempoA_112.5to75              17         22      26   0.708
+09_ARTBeaT_TempoA_90to80                 16         25      52   0.416
+10_ARTBeaT_TempoA_90to120                21         29      49   0.538
+11_ARTBeaT_TempoA_60to80                 15         21      46   0.448
+12_ARTBeaT_TempoA_80to150                33         33      45   0.846
+13_ARTBeaT_TempoA_180to120               24         33      40   0.658
+14_ARTBeaT_TempoA_240to96                16         41      32   0.438
+15_ARTBeaT_TempoA_85to127.5              23         40      62   0.451
+16_ARTBeaT_Odd_beat7                     29         30      30   0.967
+17_ARTBeaT_Odd_doom7                     30         35      69   0.577
+18_ARTBeaT_TempoC_piano                  24         44      75   0.403
+19_ARTBeaT_TempoC_80to200                23         40      33   0.630
+20_ARTBeaT_TempoC_200to80                25         40      49   0.562
+21_ARTBeaT_Polyrhythm_140to105           23         23      51   0.622
+22_ARTBeaT_Polyrhythm_94                 17         17      33   0.680
+23_ARTBeaT_Deception_102                  0         33      46   0.000
+24_ARTBeaT_Syncopated_94                  0         42      82   0.000
+25_ARTBeaT_Odd_metal11                   52        104      52   0.667
+Mean track F1 (25 excerpts): 0.621

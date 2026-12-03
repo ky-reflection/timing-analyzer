@@ -1,0 +1,364 @@
+{
+  "id": "swan-song",
+  "title": "Swan Song",
+  "artist": "KASHIWA Daisuke",
+  "style": "Modern Classical",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/343",
+    "archive": "https://assets.ppy.sh/artists/343/Songs/KASHIWA%20Daisuke%20-%20Swan%20Song.osz",
+    "chart": "KASHIWA Daisuke - Swan Song.osu",
+    "chart_sha256": "f8d6c271e46abbe4533b0cdf07e0703ea7d043f8126f2b621cb299d71bf2b644",
+    "audio_sha256": "96f778273401c81b25788ff971c9ed6d17936455d8eb0e1c6e0f4c11a4cbce08",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 45.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        44,
+        48,
+        53,
+        42,
+        45,
+        45
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 599.8,
+  "tempo": [
+    {
+      "time": 1.07,
+      "bpm": 107.0
+    },
+    {
+      "time": 1.63,
+      "bpm": 86.0
+    },
+    {
+      "time": 5.467,
+      "bpm": 74.0
+    },
+    {
+      "time": 10.331,
+      "bpm": 86.0
+    },
+    {
+      "time": 20.098,
+      "bpm": 86.0
+    },
+    {
+      "time": 22.888,
+      "bpm": 86.0
+    },
+    {
+      "time": 25.329,
+      "bpm": 86.0
+    },
+    {
+      "time": 26.375,
+      "bpm": 86.0
+    },
+    {
+      "time": 34.049,
+      "bpm": 86.0
+    },
+    {
+      "time": 37.537,
+      "bpm": 116.0
+    },
+    {
+      "time": 38.054,
+      "bpm": 106.5
+    },
+    {
+      "time": 40.317,
+      "bpm": 96.0
+    },
+    {
+      "time": 40.942,
+      "bpm": 100.0
+    },
+    {
+      "time": 41.542,
+      "bpm": 120.0
+    },
+    {
+      "time": 42.042,
+      "bpm": 140.0
+    },
+    {
+      "time": 51.042,
+      "bpm": 130.0
+    },
+    {
+      "time": 51.503,
+      "bpm": 124.0
+    },
+    {
+      "time": 51.986,
+      "bpm": 120.0
+    },
+    {
+      "time": 52.486,
+      "bpm": 140.0
+    },
+    {
+      "time": 54.2,
+      "bpm": 136.0
+    },
+    {
+      "time": 54.788,
+      "bpm": 128.0
+    },
+    {
+      "time": 55.155,
+      "bpm": 140.0
+    },
+    {
+      "time": 101.44,
+      "bpm": 140.0
+    },
+    {
+      "time": 103.154,
+      "bpm": 140.0
+    },
+    {
+      "time": 131.439,
+      "bpm": 128.0
+    },
+    {
+      "time": 134.251,
+      "bpm": 136.0
+    },
+    {
+      "time": 141.309,
+      "bpm": 140.0
+    },
+    {
+      "time": 142.166,
+      "bpm": 140.0
+    },
+    {
+      "time": 147.308,
+      "bpm": 148.0
+    },
+    {
+      "time": 185.416,
+      "bpm": 88.0
+    },
+    {
+      "time": 186.097,
+      "bpm": 148.0
+    },
+    {
+      "time": 186.502,
+      "bpm": 148.0
+    },
+    {
+      "time": 214.474,
+      "bpm": 140.0
+    },
+    {
+      "time": 214.688,
+      "bpm": 138.0
+    },
+    {
+      "time": 214.905,
+      "bpm": 136.0
+    },
+    {
+      "time": 215.125,
+      "bpm": 134.0
+    },
+    {
+      "time": 215.348,
+      "bpm": 132.0
+    },
+    {
+      "time": 215.575,
+      "bpm": 130.0
+    },
+    {
+      "time": 215.805,
+      "bpm": 144.0
+    },
+    {
+      "time": 294.971,
+      "bpm": 130.0
+    },
+    {
+      "time": 295.894,
+      "bpm": 144.0
+    },
+    {
+      "time": 315.06,
+      "bpm": 134.0
+    },
+    {
+      "time": 315.955,
+      "bpm": 144.0
+    },
+    {
+      "time": 335.955,
+      "bpm": 148.0
+    },
+    {
+      "time": 339.198,
+      "bpm": 148.0
+    },
+    {
+      "time": 348.927,
+      "bpm": 140.0
+    },
+    {
+      "time": 351.927,
+      "bpm": 128.0
+    },
+    {
+      "time": 354.27,
+      "bpm": 128.0
+    },
+    {
+      "time": 369.738,
+      "bpm": 64.0
+    },
+    {
+      "time": 372.55,
+      "bpm": 128.0
+    },
+    {
+      "time": 378.175,
+      "bpm": 120.0
+    },
+    {
+      "time": 379.675,
+      "bpm": 128.0
+    },
+    {
+      "time": 381.081,
+      "bpm": 128.0
+    },
+    {
+      "time": 386.706,
+      "bpm": 128.0
+    },
+    {
+      "time": 389.987,
+      "bpm": 148.0
+    },
+    {
+      "time": 391.203,
+      "bpm": 148.0
+    },
+    {
+      "time": 444.716,
+      "bpm": 148.0
+    },
+    {
+      "time": 445.121,
+      "bpm": 144.0
+    },
+    {
+      "time": 445.537,
+      "bpm": 140.0
+    },
+    {
+      "time": 447.251,
+      "bpm": 140.0
+    },
+    {
+      "time": 447.679,
+      "bpm": 136.0
+    },
+    {
+      "time": 448.561,
+      "bpm": 130.0
+    },
+    {
+      "time": 449.137,
+      "bpm": 124.0
+    },
+    {
+      "time": 449.983,
+      "bpm": 148.0
+    },
+    {
+      "time": 525.388,
+      "bpm": 140.0
+    },
+    {
+      "time": 525.709,
+      "bpm": 136.0
+    },
+    {
+      "time": 526.039,
+      "bpm": 132.0
+    },
+    {
+      "time": 526.379,
+      "bpm": 124.0
+    },
+    {
+      "time": 526.741,
+      "bpm": 124.0
+    },
+    {
+      "time": 529.103,
+      "bpm": 128.0
+    },
+    {
+      "time": 532.853,
+      "bpm": 128.0
+    },
+    {
+      "time": 539.884,
+      "bpm": 104.0
+    },
+    {
+      "time": 541.614,
+      "bpm": 104.0
+    },
+    {
+      "time": 553.729,
+      "bpm": 100.0
+    },
+    {
+      "time": 555.529,
+      "bpm": 100.0
+    },
+    {
+      "time": 561.529,
+      "bpm": 94.0
+    },
+    {
+      "time": 562.805,
+      "bpm": 100.0
+    },
+    {
+      "time": 565.355,
+      "bpm": 94.0
+    },
+    {
+      "time": 565.833,
+      "bpm": 94.0
+    },
+    {
+      "time": 566.453,
+      "bpm": 100.0
+    },
+    {
+      "time": 570.053,
+      "bpm": 92.0
+    },
+    {
+      "time": 573.966,
+      "bpm": 80.0
+    },
+    {
+      "time": 578.466,
+      "bpm": 60.0
+    }
+  ]
+}

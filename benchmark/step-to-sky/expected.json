@@ -1,0 +1,25 @@
+{
+  "id": "step-to-sky",
+  "title": "Step to Sky (Short Ver.)",
+  "artist": "EmoCosine",
+  "style": "Future bass",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/246",
+    "archive": "https://assets.ppy.sh/artists/246/Shake%20The%20Future%21%20EP/EmoCosine_-_Step_to_Sky_Short_Ver..osz",
+    "chart": "EmoCosine - Step to Sky (Short Ver.).osu",
+    "chart_sha256": "ade7d0d2fb53dd6e48e3b229b894853a5da05218723714dde13faa3f3edac79e",
+    "audio_sha256": "9432d96857ab49b45ce8bea9d77e95419b3f39bc54dbd6adc166f345fee7a9d4",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 40.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 131.0,
+  "tempo": [
+    {
+      "time": 0.911,
+      "bpm": 135.0
+    }
+  ]
+}

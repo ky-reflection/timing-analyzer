@@ -1,0 +1,121 @@
+{
+  "id": "sedap-malam",
+  "title": "Sedap Malam",
+  "artist": "xi",
+  "style": "Piano-led electronic",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/727",
+    "archive": "https://assets.ppy.sh/artists/727/Parousia/xi%20-%20Sedap%20Malam.osz",
+    "chart": "xi - Sedap Malam.osu",
+    "chart_sha256": "27afaff33709bb9f0d04fe7dab1771b178ebf60e9670581116d25492ba9deb8d",
+    "audio_sha256": "89ae3e730b852a91955f3051f4ff45ac41d15456b157564fb1d78677e6c6d7b4",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 40.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 246.9,
+  "tempo": [
+    {
+      "time": 3.559,
+      "bpm": 75.0
+    },
+    {
+      "time": 22.759,
+      "bpm": 72.0
+    },
+    {
+      "time": 26.082,
+      "bpm": 67.0
+    },
+    {
+      "time": 28.768,
+      "bpm": 77.0
+    },
+    {
+      "time": 30.288,
+      "bpm": 75.0
+    },
+    {
+      "time": 52.719,
+      "bpm": 73.0
+    },
+    {
+      "time": 56.006,
+      "bpm": 75.0
+    },
+    {
+      "time": 65.606,
+      "bpm": 74.0
+    },
+    {
+      "time": 68.849,
+      "bpm": 75.0
+    },
+    {
+      "time": 105.649,
+      "bpm": 71.0
+    },
+    {
+      "time": 107.331,
+      "bpm": 75.0
+    },
+    {
+      "time": 119.331,
+      "bpm": 71.0
+    },
+    {
+      "time": 120.176,
+      "bpm": 75.0
+    },
+    {
+      "time": 158.576,
+      "bpm": 72.0
+    },
+    {
+      "time": 160.23,
+      "bpm": 64.0
+    },
+    {
+      "time": 162.105,
+      "bpm": 75.0
+    },
+    {
+      "time": 174.105,
+      "bpm": 71.0
+    },
+    {
+      "time": 174.95,
+      "bpm": 75.0
+    },
+    {
+      "time": 186.15,
+      "bpm": 68.0
+    },
+    {
+      "time": 187.914,
+      "bpm": 75.0
+    },
+    {
+      "time": 199.914,
+      "bpm": 72.0
+    },
+    {
+      "time": 200.747,
+      "bpm": 75.0
+    },
+    {
+      "time": 235.947,
+      "bpm": 72.5
+    },
+    {
+      "time": 241.74,
+      "bpm": 60.0
+    },
+    {
+      "time": 243.733,
+      "bpm": 52.0
+    }
+  ]
+}

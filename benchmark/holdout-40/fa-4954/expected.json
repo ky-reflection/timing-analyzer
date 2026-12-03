@@ -1,0 +1,57 @@
+{
+  "id": "fa-4954",
+  "title": "Chronostasis",
+  "artist": "Release Hallucination",
+  "style": "Metal",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/194",
+    "archive": "https://assets.ppy.sh/artists/194/Chronostasis/Release%20Hallucination%20-%20Chronostasis.osz",
+    "chart": "Release Hallucination - Chronostasis.osu",
+    "chart_sha256": "0252bd6b3a86c65e74326b87e3fdea9dced24902eb453bcce137a7dfafb01ef6",
+    "audio_sha256": "f5deacba83a85f442bd45258d37c5c1c7a231cdb812d22e068e9bd6fc46586ee",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 46.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 380.8,
+  "tempo": [
+    {
+      "time": 2.186,
+      "bpm": 200.0
+    },
+    {
+      "time": 20.186,
+      "bpm": 220.0
+    },
+    {
+      "time": 20.458,
+      "bpm": 200.0
+    },
+    {
+      "time": 21.958,
+      "bpm": 170.0
+    },
+    {
+      "time": 22.31,
+      "bpm": 215.0
+    },
+    {
+      "time": 22.589,
+      "bpm": 200.0
+    },
+    {
+      "time": 279.989,
+      "bpm": 200.0
+    },
+    {
+      "time": 282.089,
+      "bpm": 200.0
+    },
+    {
+      "time": 293.489,
+      "bpm": 200.0
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "id": "resonant-musical-automaton",
+  "title": "双硝瑪瑙ノ自鳴機巧",
+  "artist": "かめりあ vs. 上ノ瀬つかさ",
+  "style": "Electronic",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/31",
+    "archive": "https://assets.ppy.sh/artists/31/Songs/Camellia_vs._Kaminose_Tsukasa_-_Resonant_Musical_Automaton_of_Twin_Agates.osz",
+    "chart": "Camellia vs. Kaminose Tsukasa - Resonant Musical Automaton of Twin Agates.osu",
+    "chart_sha256": "a1569212b7e63fe8be42eda77179e523c65d7dfe1096810919148edf6070be28",
+    "audio_sha256": "aceed5e93254d1ff3c4bb63e47ceaa5a46302b73eaf398ddcdb8bb2466922500",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 48.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        49,
+        48,
+        48,
+        48,
+        47,
+        47
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 152.6,
+  "tempo": [
+    {
+      "time": 1.025,
+      "bpm": 300.0
+    },
+    {
+      "time": 5.925,
+      "bpm": 280.0
+    },
+    {
+      "time": 6.354,
+      "bpm": 270.0
+    },
+    {
+      "time": 6.687,
+      "bpm": 310.0
+    },
+    {
+      "time": 11.429,
+      "bpm": 310.0
+    },
+    {
+      "time": 29.719,
+      "bpm": 300.0
+    },
+    {
+      "time": 32.119,
+      "bpm": 290.0
+    },
+    {
+      "time": 34.602,
+      "bpm": 280.0
+    },
+    {
+      "time": 37.173,
+      "bpm": 270.0
+    },
+    {
+      "time": 39.84,
+      "bpm": 262.0
+    },
+    {
+      "time": 48.084,
+      "bpm": 350.0
+    },
+    {
+      "time": 53.056,
+      "bpm": 260.0
+    },
+    {
+      "time": 53.286,
+      "bpm": 240.0
+    },
+    {
+      "time": 53.536,
+      "bpm": 160.0
+    },
+    {
+      "time": 53.724,
+      "bpm": 90.0
+    },
+    {
+      "time": 54.057,
+      "bpm": 350.0
+    },
+    {
+      "time": 65.029,
+      "bpm": 355.0
+    },
+    {
+      "time": 69.761,
+      "bpm": 355.0
+    },
+    {
+      "time": 70.437,
+      "bpm": 335.0
+    },
+    {
+      "time": 71.154,
+      "bpm": 330.0
+    },
+    {
+      "time": 71.881,
+      "bpm": 320.0
+    },
+    {
+      "time": 72.631,
+      "bpm": 190.0
+    },
+    {
+      "time": 75.157,
+      "bpm": 45.0
+    },
+    {
+      "time": 76.491,
+      "bpm": 360.0
+    },
+    {
+      "time": 76.991,
+      "bpm": 360.0
+    },
+    {
+      "time": 135.657,
+      "bpm": 365.0
+    },
+    {
+      "time": 145.356,
+      "bpm": 290.0
+    },
+    {
+      "time": 146.183,
+      "bpm": 350.0
+    },
+    {
+      "time": 146.869,
+      "bpm": 345.0
+    },
+    {
+      "time": 147.565,
+      "bpm": 340.0
+    },
+    {
+      "time": 148.271,
+      "bpm": 330.0
+    },
+    {
+      "time": 148.998,
+      "bpm": 320.0
+    },
+    {
+      "time": 149.748,
+      "bpm": 310.0
+    },
+    {
+      "time": 150.522,
+      "bpm": 300.0
+    },
+    {
+      "time": 151.322,
+      "bpm": 280.0
+    },
+    {
+      "time": 151.536,
+      "bpm": 265.0
+    },
+    {
+      "time": 151.763,
+      "bpm": 240.0
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "fa-5888",
+  "title": "Double Helix",
+  "artist": "xi",
+  "style": "Electronic",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/727",
+    "archive": "https://assets.ppy.sh/artists/727/World%20Fragments/xi%20-%20Double%20Helix.osz",
+    "chart": "xi - Double Helix.osu",
+    "chart_sha256": "876b8efbd04a27ec03929b566cf2139dcbe59d2e600fc7e0225fbe269dd0e00f",
+    "audio_sha256": "bf9294b5529bed24ced29c851f738d0413d2e6324145cfbe48284f58f479a141",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 46.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 319.8,
+  "tempo": [
+    {
+      "time": 2.071,
+      "bpm": 156.0
+    },
+    {
+      "time": 116.686,
+      "bpm": 156.0
+    },
+    {
+      "time": 207.455,
+      "bpm": 153.0
+    },
+    {
+      "time": 209.023,
+      "bpm": 150.0
+    },
+    {
+      "time": 210.623,
+      "bpm": 147.5
+    },
+    {
+      "time": 212.25,
+      "bpm": 160.0
+    },
+    {
+      "time": 212.625,
+      "bpm": 144.0
+    },
+    {
+      "time": 213.041,
+      "bpm": 151.0
+    },
+    {
+      "time": 213.835,
+      "bpm": 142.0
+    },
+    {
+      "time": 214.68,
+      "bpm": 135.0
+    },
+    {
+      "time": 215.568,
+      "bpm": 150.0
+    },
+    {
+      "time": 217.168,
+      "bpm": 150.0
+    },
+    {
+      "time": 217.968,
+      "bpm": 151.0
+    },
+    {
+      "time": 219.16,
+      "bpm": 154.75
+    },
+    {
+      "time": 221.873,
+      "bpm": 156.0
+    }
+  ]
+}

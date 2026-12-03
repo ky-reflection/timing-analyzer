@@ -1,0 +1,25 @@
+{
+  "id": "fa-2847",
+  "title": "呼無のカミサマ",
+  "artist": "Se-U-Ra",
+  "style": "Hardcore",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/112",
+    "archive": "https://assets.ppy.sh/artists/112/Songs/Se-U-Ra%20-%20Yobi%20Mu%20no%20Kamisama.osz",
+    "chart": "Se-U-Ra - Yobi Mu no Kamisama.osu",
+    "chart_sha256": "73cb4b6786bee7387e6dd07d106ffc8423d501358520ff1cd71472a3263b4968",
+    "audio_sha256": "91ed24e167719d415bb86e99102b4a1cd4fe8326f01873b1e0a663f8cae80761",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 41.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 106.8,
+  "tempo": [
+    {
+      "time": 1.282,
+      "bpm": 190.0
+    }
+  ]
+}

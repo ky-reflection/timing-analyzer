@@ -1,0 +1,40 @@
+{
+  "id": "hole-dwelling",
+  "title": "あなぐらぐらし",
+  "artist": "きくお",
+  "style": "Progressive Pop",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/314",
+    "archive": "https://assets.ppy.sh/artists/314/Kikuo%20Miku%206/Kikuo%20-%20Hole%20Dwelling.osz",
+    "chart": "Kikuo - Hole Dwelling.osu",
+    "chart_sha256": "962a358492bdfab1e916f4fa2e5f65d6203df449ffa5b01f1440d46a195b5d1d",
+    "audio_sha256": "161ef8d230c6e207412617b47ae902fdfc43a481d92fc5ee0c4159b75eef6e63",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 43.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        41,
+        42,
+        43,
+        43,
+        44,
+        44
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 355.9,
+  "tempo": [
+    {
+      "time": 1.905,
+      "bpm": 128.0
+    },
+    {
+      "time": 28.148,
+      "bpm": 96.5
+    }
+  ]
+}

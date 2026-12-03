@@ -1,0 +1,78 @@
+{
+  "id": "aragami",
+  "title": "Aragami",
+  "artist": "xi",
+  "style": "Piano-led artcore",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/727",
+    "archive": "https://assets.ppy.sh/artists/727/World%20Fragments/xi%20-%20Aragami.osz",
+    "chart": "xi - Aragami.osu",
+    "chart_sha256": "05ecda8cfb38eb50c3078bb003251d3f68954a91bf0fe19d922e8eadf0473ea9",
+    "audio_sha256": "ecbd5086759173222102ea1f43c12bc03f5f55952d6b328c8efc09d279bcb425",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 42.0,
+    "original_bms": "https://manbow.nothing.sh/event/event.cgi?action=More_def&event=96&num=211"
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 117.0,
+  "tempo": [
+    {
+      "time": 0.028,
+      "bpm": 98.0
+    },
+    {
+      "time": 9.823,
+      "bpm": 88.0
+    },
+    {
+      "time": 10.504,
+      "bpm": 78.0
+    },
+    {
+      "time": 11.273,
+      "bpm": 68.0
+    },
+    {
+      "time": 12.155,
+      "bpm": 58.0
+    },
+    {
+      "time": 13.189,
+      "bpm": 53.0
+    },
+    {
+      "time": 14.321,
+      "bpm": 48.0
+    },
+    {
+      "time": 15.571,
+      "bpm": 196.0
+    },
+    {
+      "time": 113.836,
+      "bpm": 190.0
+    },
+    {
+      "time": 114.783,
+      "bpm": 184.0
+    },
+    {
+      "time": 115.272,
+      "bpm": 178.0
+    },
+    {
+      "time": 115.44,
+      "bpm": 172.0
+    },
+    {
+      "time": 115.614,
+      "bpm": 166.0
+    },
+    {
+      "time": 115.794,
+      "bpm": 178.0
+    }
+  ]
+}

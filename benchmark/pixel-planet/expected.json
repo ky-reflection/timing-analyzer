@@ -1,0 +1,36 @@
+{
+  "id": "pixel-planet",
+  "title": "Pixel Planet",
+  "artist": "Lime",
+  "style": "Electronic",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/116",
+    "archive": "https://assets.ppy.sh/artists/116/Songs/Lime_-_Pixel_Planet.osz",
+    "chart": "2095123 Lime - Pixel Planet.osu",
+    "chart_sha256": "28acc7f265467c91d0a7ac80ae53712b1b00b989cf3b533229e276e7f3e28a6a",
+    "audio_sha256": "0667bf87964b97f1e93193f37eb730b0d41eb7cc9adf483943b8892850fa41c5",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 30.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        30,
+        30,
+        30,
+        -105,
+        30,
+        30
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 117.9,
+  "tempo": [
+    {
+      "time": 1.109,
+      "bpm": 222.0
+    }
+  ]
+}

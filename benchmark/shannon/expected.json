@@ -1,0 +1,25 @@
+{
+  "id": "shannon",
+  "title": "Shannon's Theorem",
+  "artist": "w_tre",
+  "style": "Jazz fusion",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/338",
+    "archive": "https://assets.ppy.sh/artists/338/Shannon%27s%20Theorem/w_tre%20-%20Shannon%27s%20Theorem.osz",
+    "chart": "w_tre - Shannon's Theorem.osu",
+    "chart_sha256": "ac8e737b99dba2b61166fc46238647562ba90264ccd8d755826dbcfc77d69e43",
+    "audio_sha256": "2e3673ed7bab5472faf21a6a4a3bfc2683492aa58389de40c274744f9b9ad76d",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 49.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 113.8,
+  "tempo": [
+    {
+      "time": 0.057,
+      "bpm": 175.0
+    }
+  ]
+}

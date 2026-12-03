@@ -1,0 +1,113 @@
+{
+  "id": "fa-8191",
+  "title": "String Theocracy",
+  "artist": "Mili",
+  "style": "Progressive Pop",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/331",
+    "archive": "https://assets.ppy.sh/artists/331/To%20Kill%20a%20Living%20Book%20-for%20Library%20of%20Ruina-/Mili%20-%20String%20Theocracy.osz?2023",
+    "chart": "Mili - String Theocracy.osu",
+    "chart_sha256": "f4895ff661e50b6c90d825a780ce501083201d853f1fd6f254c097bb4dc1611a",
+    "audio_sha256": "33b02eb31eeccc89f3c28e9d00c465d259bcbd6d5f93f105633c614ec8d67c38",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 53.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 172.5,
+  "tempo": [
+    {
+      "time": 0.633,
+      "bpm": 232.0
+    },
+    {
+      "time": 15.892,
+      "bpm": 232.0
+    },
+    {
+      "time": 32.443,
+      "bpm": 232.0
+    },
+    {
+      "time": 38.649,
+      "bpm": 232.0
+    },
+    {
+      "time": 84.167,
+      "bpm": 229.0
+    },
+    {
+      "time": 88.361,
+      "bpm": 241.0
+    },
+    {
+      "time": 89.355,
+      "bpm": 232.0
+    },
+    {
+      "time": 137.975,
+      "bpm": 232.0
+    },
+    {
+      "time": 144.181,
+      "bpm": 232.0
+    },
+    {
+      "time": 158.665,
+      "bpm": 226.0
+    },
+    {
+      "time": 159.726,
+      "bpm": 212.0
+    },
+    {
+      "time": 160.292,
+      "bpm": 114.0
+    },
+    {
+      "time": 160.818,
+      "bpm": 97.0
+    },
+    {
+      "time": 162.055,
+      "bpm": 103.0
+    },
+    {
+      "time": 162.346,
+      "bpm": 92.0
+    },
+    {
+      "time": 162.673,
+      "bpm": 115.0
+    },
+    {
+      "time": 163.194,
+      "bpm": 75.0
+    },
+    {
+      "time": 163.594,
+      "bpm": 83.0
+    },
+    {
+      "time": 163.955,
+      "bpm": 76.0
+    },
+    {
+      "time": 164.349,
+      "bpm": 56.0
+    },
+    {
+      "time": 164.884,
+      "bpm": 55.0
+    },
+    {
+      "time": 165.247,
+      "bpm": 57.0
+    },
+    {
+      "time": 165.597,
+      "bpm": 57.0
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "elegante",
+  "title": "elegante",
+  "artist": "Junk",
+  "style": "Trance",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/365",
+    "archive": "https://assets.ppy.sh/artists/365/Songs/Junk%20-%20elegante.osz",
+    "chart": "Junk - elegante (d) [d].osu",
+    "chart_sha256": "ccabe5e6093ed5380cc8d72f1872a44c4e89dbe56be2eb76c332649f74d6dc35",
+    "audio_sha256": "ac99b28469dc88258dc531c1751740bfab2a69adc92f6ccf34f4141489faa492",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 48.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        51,
+        47,
+        48,
+        48,
+        46,
+        47
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 129.2,
+  "tempo": [
+    {
+      "time": 0.233,
+      "bpm": 133.0
+    }
+  ]
+}

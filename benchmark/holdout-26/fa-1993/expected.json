@@ -1,0 +1,25 @@
+{
+  "id": "fa-1993",
+  "title": "狂喜蘭舞",
+  "artist": "LeaF",
+  "style": "Artcore",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/73",
+    "archive": "https://assets.ppy.sh/artists/73/osz/LeaF%20-%20Kyouki%20Ranbu.osz",
+    "chart": "LeaF - Kyouki Ranbu.osu",
+    "chart_sha256": "073a5a9a45eb9f07e383c25821a8c139ccc23f1006c4857a1b73b5af1bb0480a",
+    "audio_sha256": "1e29e32e311efa4364791974cb4f9debb9e3285f6c9877db9cde52b1c62d1854",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 45.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 154.8,
+  "tempo": [
+    {
+      "time": 0.545,
+      "bpm": 230.0
+    }
+  ]
+}

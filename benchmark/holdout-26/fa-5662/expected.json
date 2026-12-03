@@ -1,0 +1,25 @@
+{
+  "id": "fa-5662",
+  "title": "In lacrimis",
+  "artist": "Marmalade butcher",
+  "style": "Math Rock",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/220",
+    "archive": "https://assets.ppy.sh/artists/220/Uteruchesis/Marmalade%20butcher%20-%20In%20lacrimis.osz",
+    "chart": "Marmalade butcher - In lacrimis.osu",
+    "chart_sha256": "76b0243731763b792fd6ca61048abe9ac65551dbbada1e122902e504ab4e99b3",
+    "audio_sha256": "4935e695acc52d9563e1ea552a954d656b8df4103590c8a771bef314fc56f9bf",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 49.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 270.9,
+  "tempo": [
+    {
+      "time": 8.967,
+      "bpm": 188.0
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "power-of-love",
+  "title": "power of love",
+  "artist": "Cranky",
+  "style": "Trance",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/23",
+    "archive": "https://assets.ppy.sh/artists/23/osz/Cranky%20-%20power%20of%20love.osz",
+    "chart": "Cranky - power of love.osu",
+    "chart_sha256": "02d439b8af579eecfc2305b6e5a968e0639b152c776eadc685b04a8b296efb29",
+    "audio_sha256": "9f7907f65294a95bb631078f8e8b548bde48ea1daf9cf843dbe53cea433034de",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 44.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        48,
+        48,
+        44,
+        44,
+        45,
+        44
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 197.1,
+  "tempo": [
+    {
+      "time": 5.674,
+      "bpm": 100.0
+    },
+    {
+      "time": 24.874,
+      "bpm": 90.0
+    },
+    {
+      "time": 26.207,
+      "bpm": 88.0
+    },
+    {
+      "time": 26.888,
+      "bpm": 84.0
+    },
+    {
+      "time": 27.245,
+      "bpm": 79.0
+    },
+    {
+      "time": 27.624,
+      "bpm": 75.0
+    },
+    {
+      "time": 28.424,
+      "bpm": 68.0
+    },
+    {
+      "time": 28.865,
+      "bpm": 54.5
+    },
+    {
+      "time": 31.066,
+      "bpm": 54.5
+    },
+    {
+      "time": 37.62,
+      "bpm": 145.0
+    },
+    {
+      "time": 39.275,
+      "bpm": 145.0
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "milk",
+  "title": "MilK",
+  "artist": "モリモリあつし",
+  "style": "Hardcore",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/108",
+    "archive": "https://assets.ppy.sh/artists/108/osz/Morimori%20Atsushi%20-%20MilK.osz",
+    "chart": "Morimori Atsushi - MilK.osu",
+    "chart_sha256": "851faa4c3de58032585a01213e73240295d0aa86674a6701d223a3d9cae11897",
+    "audio_sha256": "fcac2c41c820e52e1dee0f6302ebdf505f48ea66d49806d528f73ff948987e46",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 40.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        40,
+        39,
+        40,
+        40,
+        40,
+        38
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 117.3,
+  "tempo": [
+    {
+      "time": 1.623,
+      "bpm": 150.0
+    }
+  ]
+}

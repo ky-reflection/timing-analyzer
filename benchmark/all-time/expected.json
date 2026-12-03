@@ -1,0 +1,36 @@
+{
+  "id": "all-time",
+  "title": "All Time",
+  "artist": "KNOWER",
+  "style": "EDM",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/48",
+    "archive": "https://assets.ppy.sh/artists/48/osz/KNOWER%20-%20All%20Time.osz",
+    "chart": "KNOWER - All Time.osu",
+    "chart_sha256": "e70c1353f63a7bf057b14dc5b4fc77ab4c050f2a8ae7b3e23603139ca7191022",
+    "audio_sha256": "547130f009067f54c66a2f4922a0968a859e1de5602608a9c28ff4ae474c6d4b",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 43.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        42,
+        43,
+        47,
+        49,
+        41,
+        42
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 221.4,
+  "tempo": [
+    {
+      "time": 0.668,
+      "bpm": 65.0
+    }
+  ]
+}

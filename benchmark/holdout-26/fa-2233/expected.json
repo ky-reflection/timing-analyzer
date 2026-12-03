@@ -1,0 +1,45 @@
+{
+  "id": "fa-2233",
+  "title": "Urn (Part I) - And Within the Void We Are Breathless",
+  "artist": "Ne Obliviscaris",
+  "style": "Progressive Metal",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/86",
+    "archive": "https://assets.ppy.sh/artists/86/osz/Ne%20Obliviscaris%20-%20Urn%20%28Part%20I%29%20-%20And%20Within%20the%20Void%20We%20Are%20Breathless.osz",
+    "chart": "Ne Obliviscaris - Urn (Part I) - And Within the Void We Are Breathless.osu",
+    "chart_sha256": "82b384bea17a216ba00d644a9ee8e295cc227a1d5ebae5278df4ed96b6018054",
+    "audio_sha256": "9eac37e83cabe7f6800ec0e36c3641515a2c770a5bae77bcaa6c7a0c83ae3645",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 59.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 449.5,
+  "tempo": [
+    {
+      "time": 0.138,
+      "bpm": 123.0
+    },
+    {
+      "time": 93.803,
+      "bpm": 225.0
+    },
+    {
+      "time": 250.603,
+      "bpm": 150.0
+    },
+    {
+      "time": 263.403,
+      "bpm": 225.0
+    },
+    {
+      "time": 276.203,
+      "bpm": 150.0
+    },
+    {
+      "time": 289.003,
+      "bpm": 225.0
+    }
+  ]
+}

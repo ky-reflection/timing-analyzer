@@ -1,0 +1,172 @@
+{
+  "id": "nisemono",
+  "title": "偽物",
+  "artist": "Frums",
+  "style": "IDM",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/68",
+    "archive": "https://assets.ppy.sh/artists/68/osz/Frums%20-%20Nisemono.osz",
+    "chart": "Frums - Nisemono.osu",
+    "chart_sha256": "2734780e544dffd70cae68a4bc6677448fcff0f6d216c15b329715cdab16c2fb",
+    "audio_sha256": "1ed1d01e318e854530c7bcfcd00c14d54620c7b0c0195ef8521b762da95c2829",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 45.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        47,
+        46,
+        43,
+        41,
+        44,
+        43
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 385.3,
+  "tempo": [
+    {
+      "time": 0.021,
+      "bpm": 75.0
+    },
+    {
+      "time": 76.821,
+      "bpm": 150.0
+    },
+    {
+      "time": 128.821,
+      "bpm": 150.0
+    },
+    {
+      "time": 146.621,
+      "bpm": 150.0
+    },
+    {
+      "time": 148.421,
+      "bpm": 150.0
+    },
+    {
+      "time": 150.221,
+      "bpm": 150.0
+    },
+    {
+      "time": 152.021,
+      "bpm": 150.0
+    },
+    {
+      "time": 153.821,
+      "bpm": 150.0
+    },
+    {
+      "time": 155.621,
+      "bpm": 150.0
+    },
+    {
+      "time": 157.421,
+      "bpm": 150.0
+    },
+    {
+      "time": 159.321,
+      "bpm": 150.0
+    },
+    {
+      "time": 161.121,
+      "bpm": 150.0
+    },
+    {
+      "time": 162.921,
+      "bpm": 151.0
+    },
+    {
+      "time": 163.715,
+      "bpm": 158.0
+    },
+    {
+      "time": 164.664,
+      "bpm": 160.0
+    },
+    {
+      "time": 165.414,
+      "bpm": 168.0
+    },
+    {
+      "time": 166.306,
+      "bpm": 170.0
+    },
+    {
+      "time": 167.011,
+      "bpm": 173.0
+    },
+    {
+      "time": 168.398,
+      "bpm": 173.5
+    },
+    {
+      "time": 169.435,
+      "bpm": 175.0
+    },
+    {
+      "time": 170.12,
+      "bpm": 177.0
+    },
+    {
+      "time": 170.797,
+      "bpm": 178.5
+    },
+    {
+      "time": 171.469,
+      "bpm": 179.0
+    },
+    {
+      "time": 173.229,
+      "bpm": 180.0
+    },
+    {
+      "time": 181.229,
+      "bpm": 180.0
+    },
+    {
+      "time": 190.562,
+      "bpm": 180.0
+    },
+    {
+      "time": 191.562,
+      "bpm": 180.0
+    },
+    {
+      "time": 199.562,
+      "bpm": 180.0
+    },
+    {
+      "time": 208.895,
+      "bpm": 180.0
+    },
+    {
+      "time": 211.561,
+      "bpm": 230.0
+    },
+    {
+      "time": 217.821,
+      "bpm": 230.0
+    },
+    {
+      "time": 225.125,
+      "bpm": 230.0
+    },
+    {
+      "time": 230.603,
+      "bpm": 230.0
+    },
+    {
+      "time": 231.646,
+      "bpm": 300.0
+    },
+    {
+      "time": 321.245,
+      "bpm": 60.0
+    }
+  ]
+}

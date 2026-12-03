@@ -1,0 +1,25 @@
+{
+  "id": "fa-9344",
+  "title": "BPM=RT (Uncut Edition)",
+  "artist": "t+pazolite",
+  "style": "Electronic",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/396",
+    "archive": "https://assets.ppy.sh/artists/396/without%20Permission/t%2Bpazolite%20-%20BPM%3DRT%20%28Uncut%20Edition%29.osz",
+    "chart": "t+pazolite - BPM=RT (Uncut Edition).osu",
+    "chart_sha256": "886fbb030a6208b68eb28cabd4bcd1e18b0456e0abc383232473e2263e960fa9",
+    "audio_sha256": "2217eed6e8b4cc141de8b6c16581c01e68b51e2b0ec4125a4def7cacbc3fd811",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 42.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 232.6,
+  "tempo": [
+    {
+      "time": 0.281,
+      "bpm": 245.25
+    }
+  ]
+}

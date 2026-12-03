@@ -1,0 +1,25 @@
+{
+  "id": "nineteen-zz",
+  "title": "19ZZ",
+  "artist": "Frums （unknown \"λ\"）",
+  "style": "IDM",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/68",
+    "archive": "https://assets.ppy.sh/artists/68/Songs/Frums_unknown_lambda_-_19ZZ.osz",
+    "chart": "Frums (unknown lambda) - 19ZZ.osu",
+    "chart_sha256": "3e096c3b875952533a01118697111b4711bb4ca2304459ac54c2ee551dcb2ed2",
+    "audio_sha256": "e4b11c6dfa5cf011a725f37d30c82af32d958704c9c4ce1c7bb84f466e488a78",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 52.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 160.5,
+  "tempo": [
+    {
+      "time": 0.203,
+      "bpm": 84.0
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "doppelganger",
+  "title": "Doppelganger",
+  "artist": "LeaF",
+  "style": "Dark electronic / artcore",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/73",
+    "archive": "https://assets.ppy.sh/artists/73/osz/LeaF%20-%20Doppelganger.osz",
+    "chart": "LeaF - Doppelganger.osu",
+    "chart_sha256": "7e6fddd5b6645dda211be7068167c18934f3b4fb649abd66ec783d90da374452",
+    "audio_sha256": "0aa0aec67ecc31b78cdfb04e439e7499619c0cc8fb82d82b26f7c605901ab905",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 45.0,
+    "original_bms": "https://manbow.nothing.sh/event/event.cgi?action=More_def&event=88&num=142"
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 144.8,
+  "tempo": [
+    {
+      "time": 0.459,
+      "bpm": 280.0
+    }
+  ]
+}

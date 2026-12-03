@@ -1,0 +1,49 @@
+{
+  "id": "fa-9382",
+  "title": "One One",
+  "artist": "TWC Sound Team \"Zeroth Powers\"",
+  "style": "Electronic",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/58",
+    "archive": "https://assets.ppy.sh/artists/58/Songs/TWC_Sound_Team_Zeroth_Powers_-_One_One.osz",
+    "chart": "TWC Sound Team Zeroth Powers - One One.osu",
+    "chart_sha256": "745a89985db4a415f36e6b942aecf5f500d65377f91f3600484dfccdf305c5ea",
+    "audio_sha256": "ad3331037a222c74bdaacab8d006610d09dec462a5b78939d5af55e2ec6eb2d8",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 37.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 425.9,
+  "tempo": [
+    {
+      "time": 0.517,
+      "bpm": 250.0
+    },
+    {
+      "time": 111.877,
+      "bpm": 187.5
+    },
+    {
+      "time": 204.037,
+      "bpm": 140.625
+    },
+    {
+      "time": 285.957,
+      "bpm": 281.25
+    },
+    {
+      "time": 378.116,
+      "bpm": 281.25
+    },
+    {
+      "time": 381.53,
+      "bpm": 281.25
+    },
+    {
+      "time": 398.596,
+      "bpm": 281.25
+    }
+  ]
+}

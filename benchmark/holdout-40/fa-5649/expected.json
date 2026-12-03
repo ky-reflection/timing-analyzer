@@ -1,0 +1,45 @@
+{
+  "id": "fa-5649",
+  "title": "-273.15℃",
+  "artist": "Marmalade butcher",
+  "style": "Math Rock",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/220",
+    "archive": "https://assets.ppy.sh/artists/220/Fukasetsu%20Fukasetsuten%20Fukanou%20Sekai/Marmalade%20butcher%20-%20-273.15C.osz",
+    "chart": "Marmalade butcher - -273.15C.osu",
+    "chart_sha256": "a64f23c30b0ff4b1f620772e33ed361c27a73f6a25c4a6fea78ffc608c6e5965",
+    "audio_sha256": "06fe179a4cfca93b1d8747b47497cdd3b73cbe50985df3503d72ca15cfb6096f",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 43.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 224.5,
+  "tempo": [
+    {
+      "time": 1.278,
+      "bpm": 194.0
+    },
+    {
+      "time": 30.968,
+      "bpm": 194.0
+    },
+    {
+      "time": 39.937,
+      "bpm": 194.0
+    },
+    {
+      "time": 49.524,
+      "bpm": 194.0
+    },
+    {
+      "time": 215.297,
+      "bpm": 194.0
+    },
+    {
+      "time": 219.936,
+      "bpm": 194.0
+    }
+  ]
+}

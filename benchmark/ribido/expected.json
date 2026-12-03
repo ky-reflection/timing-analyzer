@@ -1,0 +1,23 @@
+{
+  "id": "ribido",
+  "title": "リビドマテリアリズム(BMS Edit) [Normal]",
+  "artist": "Sakamiya feat.月雫あい",
+  "style": "Internet J-pop",
+  "source": {
+    "release": "https://manbow.nothing.sh/event/event.cgi?action=More_def&event=152&num=90",
+    "archive": "https://www.dropbox.com/scl/fi/8fzpoxy2q59g719p8s3nk/ribido_sakamiya_BMS.zip?rlkey=mrj3nutdw4s61d17gjebc4p41&dl=1",
+    "chart": "_N.bms",
+    "chart_sha256": "d4747c69495da37bf0c33bff677c30ef641c2ebb6cb35c363ae1a28c37f4b1a4",
+    "method": "BMS keysound and BGM render, with #02/#03/#08/#09 timing"
+  },
+  "files": {
+    "audio": "audio.wav"
+  },
+  "comparison_end": 147.236842105,
+  "tempo": [
+    {
+      "time": 1.973684211,
+      "bpm": 152.0
+    }
+  ]
+}

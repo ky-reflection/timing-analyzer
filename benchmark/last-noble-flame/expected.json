@@ -1,0 +1,36 @@
+{
+  "id": "last-noble-flame",
+  "title": "Last Noble Flame",
+  "artist": "INNOCENT NOIZE",
+  "style": "Rock",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/226",
+    "archive": "https://assets.ppy.sh/artists/226/Reverse%20Clock/INNOCENT%20NOIZE%20-%20Last%20Noble%20Flame.osz",
+    "chart": "INNOCENT NOIZE - Last Noble Flame.osu",
+    "chart_sha256": "6e1a8de33dbdfa407374b06e4e4ab76a7003745dff9f67d103b98e88f0044c32",
+    "audio_sha256": "ecd33b3d79292cc995fea3fb1fcd97c1e02efa9d1632be2bb815239ede79ca39",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 52.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        50,
+        52,
+        51,
+        51,
+        51,
+        52
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 202.8,
+  "tempo": [
+    {
+      "time": 0.274,
+      "bpm": 260.0
+    }
+  ]
+}

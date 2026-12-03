@@ -1,0 +1,24 @@
+{
+  "id": "gelv2",
+  "title": "g.elv.2",
+  "artist": "Hyparpax",
+  "style": "Tracker-style electronic",
+  "source": {
+    "release": "https://hpx.getonpictochat.com/bms/",
+    "archive": "https://hpx.getonpictochat.com/bms/2025/hpx-gelv2.zip",
+    "chart": "_g_elv_2_7k_05_n.bms",
+    "chart_sha256": "03bac6597c023a420466f567a987dfe8763b8b09871e3c9253a45919ab7c8cc6",
+    "method": "BMS keysound and BGM render, with #02/#03/#08/#09 timing",
+    "audio_sha256": "c647e15fc7efe34b90a1ace94cf29e819c9b9f17586a457c60026ff46777a91b"
+  },
+  "files": {
+    "audio": "audio.wav"
+  },
+  "comparison_end": 122.790697674,
+  "tempo": [
+    {
+      "time": 1.860465116,
+      "bpm": 129.0
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "abhory",
+  "title": "abhory",
+  "artist": "Se-U-Ra",
+  "style": "Hardcore",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/112",
+    "archive": "https://assets.ppy.sh/artists/112/Songs/Se-U-Ra%20-%20abhory.osz",
+    "chart": "Se-U-Ra - abhory.osu",
+    "chart_sha256": "8344ce52809567593d249b9b9717473770f2d2a866aaeaa3d5b03826f94af1dd",
+    "audio_sha256": "b2cc07d2a4c704ecaa38461ac1110c323e8ef51fafa0f051deb706cf2d947fbf",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 44.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        45,
+        44,
+        42,
+        44,
+        46,
+        48
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 117.1,
+  "tempo": [
+    {
+      "time": 10.021,
+      "bpm": 240.0
+    }
+  ]
+}

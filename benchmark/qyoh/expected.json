@@ -1,0 +1,45 @@
+{
+  "id": "qyoh",
+  "title": "Qyoh (Nine Stars)",
+  "artist": "かめりあ",
+  "style": "Electronic / hardcore",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/31",
+    "archive": "https://assets.ppy.sh/artists/31/Songs/Camellia%20-%20Qyoh%20%28Nine%20Stars%29.osz",
+    "chart": "Camellia - Qyoh (Nine Stars).osu",
+    "chart_sha256": "c4f22a5375ae43531756649038294640cb1fdf7fdbdd8b4f1587ed962913d4b9",
+    "audio_sha256": "7c3cd81c055370396213c049404bbfe8b14d18e459ff6347b290a8a4278fe4aa",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 43.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 425.4,
+  "tempo": [
+    {
+      "time": 1.759,
+      "bpm": 242.0
+    },
+    {
+      "time": 59.651,
+      "bpm": 209.2
+    },
+    {
+      "time": 60.798,
+      "bpm": 174.2
+    },
+    {
+      "time": 61.372,
+      "bpm": 220.0
+    },
+    {
+      "time": 61.917,
+      "bpm": 173.0
+    },
+    {
+      "time": 62.502,
+      "bpm": 242.0
+    }
+  ]
+}

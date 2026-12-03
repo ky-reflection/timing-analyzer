@@ -1,0 +1,36 @@
+{
+  "id": "gakkou-yasunda",
+  "title": "学校を休んだ日のこと",
+  "artist": "きくお",
+  "style": "Progressive Pop",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/314",
+    "archive": "https://assets.ppy.sh/artists/314/Kikuo%20Miku%206/Kikuo%20-%20Gakkou%20o%20Yasunda%20Hi%20no%20Koto.osz",
+    "chart": "Kikuo - Gakkou o Yasunda Hi no Koto.osu",
+    "chart_sha256": "b07a48d86421c80747f557e1608e3ad37f3dbeaafcbf6cd159bd20889da09992",
+    "audio_sha256": "422d20274922dc6332b71af9a18f93c21e67a5542c1f25e45745172f7282e67a",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 36.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        46,
+        36,
+        35,
+        36,
+        35,
+        36
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 237.3,
+  "tempo": [
+    {
+      "time": 0.025,
+      "bpm": 80.0
+    }
+  ]
+}

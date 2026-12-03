@@ -1,0 +1,25 @@
+{
+  "id": "fa-6526",
+  "title": "LOSING SLEEP (feat. Kelsey Kuan)",
+  "artist": "City Girl",
+  "style": "Pop",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/245",
+    "archive": "https://assets.ppy.sh/artists/245/C-GIRL/City%20Girl%20-%20LOSING%20SLEEP%20%28feat.%20Kelsey%20Kuan%29.osz",
+    "chart": "City Girl - LOSING SLEEP (feat. Kelsey Kuan).osu",
+    "chart_sha256": "3725e655f5ce6a2bdbaa23dd7e162338a278f7589f2c849c1951e220cce33f64",
+    "audio_sha256": "d846327e1b851412f39c67fd630db69454cac8ef99bae85cbca0ed3fbf2d985a",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 49.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 146.2,
+  "tempo": [
+    {
+      "time": 0.595,
+      "bpm": 124.0
+    }
+  ]
+}

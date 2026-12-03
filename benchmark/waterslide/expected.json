@@ -1,0 +1,52 @@
+{
+  "id": "waterslide",
+  "title": "Waterslide",
+  "artist": "CHON",
+  "style": "Math Rock",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/354",
+    "archive": "https://assets.ppy.sh/artists/354/Homey/CHON%20-%20Waterslide.osz",
+    "chart": "CHON - Waterslide.osu",
+    "chart_sha256": "045572c0ba00b1e9f57efd9c945486b71a6d2fc3c823e51adacc4856eed21c7d",
+    "audio_sha256": "5db3f652594e23598e04aed2f549c64e06aa48f911f28b3b54320a7d75933064",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 45.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        44,
+        46,
+        43,
+        44,
+        45,
+        45
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 204.4,
+  "tempo": [
+    {
+      "time": 0.359,
+      "bpm": 174.0
+    },
+    {
+      "time": 195.19,
+      "bpm": 126.0
+    },
+    {
+      "time": 197.094,
+      "bpm": 114.0
+    },
+    {
+      "time": 199.311,
+      "bpm": 100.0
+    },
+    {
+      "time": 199.461,
+      "bpm": 100.0
+    }
+  ]
+}

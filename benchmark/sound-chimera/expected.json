@@ -1,0 +1,68 @@
+{
+  "id": "sound-chimera",
+  "title": "Sound Chimera",
+  "artist": "Laur",
+  "style": "Electronic",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/527",
+    "archive": "https://assets.ppy.sh/artists/527/Songs/Laur%20-%20Sound%20Chimera.osz",
+    "chart": "Laur - Sound Chimera.osu",
+    "chart_sha256": "3351df87aa27f3a44b16ad4764c7149afae49005f376e15b5d9adaa75d4f5c6d",
+    "audio_sha256": "219920daabb1e1a6e30b4b8d60c8df63c5d1c4f9e73cd003faebefc8cadd708c",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 53.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        53,
+        53,
+        53,
+        54,
+        53,
+        47
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 304.5,
+  "tempo": [
+    {
+      "time": 2.547,
+      "bpm": 190.0
+    },
+    {
+      "time": 154.125,
+      "bpm": 138.0
+    },
+    {
+      "time": 228.907,
+      "bpm": 143.5
+    },
+    {
+      "time": 230.579,
+      "bpm": 150.0
+    },
+    {
+      "time": 232.179,
+      "bpm": 160.0
+    },
+    {
+      "time": 233.679,
+      "bpm": 170.0
+    },
+    {
+      "time": 235.09,
+      "bpm": 176.0
+    },
+    {
+      "time": 236.453,
+      "bpm": 185.0
+    },
+    {
+      "time": 237.75,
+      "bpm": 190.0
+    }
+  ]
+}

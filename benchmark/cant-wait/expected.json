@@ -1,0 +1,64 @@
+{
+  "id": "cant-wait",
+  "title": "Can't Wait",
+  "artist": "CHON",
+  "style": "Math Rock",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/354",
+    "archive": "https://assets.ppy.sh/artists/354/Grow/CHON%20-%20Can%27t%20Wait.osz",
+    "chart": "CHON - Can't Wait.osu",
+    "chart_sha256": "a51264217d63397b2d39694d8ca7f82135d82c96a4d04c44e41363e9bb82377d",
+    "audio_sha256": "c49cf6fdbdb4518c7e71ba694c6f7e1163be0bd12383bd4f6fb4b3f412724df5",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 33.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        33,
+        33,
+        33,
+        33,
+        33,
+        33
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 185.9,
+  "tempo": [
+    {
+      "time": 0.253,
+      "bpm": 131.0
+    },
+    {
+      "time": 5.134,
+      "bpm": 131.0
+    },
+    {
+      "time": 5.248,
+      "bpm": 131.0
+    },
+    {
+      "time": 7.538,
+      "bpm": 135.0
+    },
+    {
+      "time": 9.356,
+      "bpm": 135.0
+    },
+    {
+      "time": 11.133,
+      "bpm": 123.0
+    },
+    {
+      "time": 12.543,
+      "bpm": 134.0
+    },
+    {
+      "time": 14.808,
+      "bpm": 132.0
+    }
+  ]
+}

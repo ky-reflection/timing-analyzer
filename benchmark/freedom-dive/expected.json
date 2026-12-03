@@ -1,0 +1,25 @@
+{
+  "id": "freedom-dive",
+  "title": "FREEDOM DiVE↓",
+  "artist": "xi",
+  "style": "Happy hardcore",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/727",
+    "archive": "https://assets.ppy.sh/artists/727/Parousia/xi%20-%20FREEDOM%20DiVE.osz",
+    "chart": "xi - FREEDOM DiVE.osu",
+    "chart_sha256": "b174f75678ebd4495faa046e5dca95b00f3dd285bd2e6983bdadbf857c08daf4",
+    "audio_sha256": "ddd035078cb740107c60a99d4963bc8425dc9095e225b08e2fd912fc22912f47",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 46.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 145.1,
+  "tempo": [
+    {
+      "time": 1.104,
+      "bpm": 222.2222222
+    }
+  ]
+}

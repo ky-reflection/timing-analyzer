@@ -1,0 +1,36 @@
+{
+  "id": "mephisto",
+  "title": "MEPHISTO",
+  "artist": "LeaF",
+  "style": "Artcore",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/73",
+    "archive": "https://assets.ppy.sh/artists/73/osz/LeaF%20-%20MEPHISTO.osz",
+    "chart": "LeaF - MEPHISTO.osu",
+    "chart_sha256": "e7ef1294d72216b9dd283e4fbff32ff9763c4f0959cbb07fee1e55328da049b4",
+    "audio_sha256": "4afb6cb4e9277519d3645aef2cb411b9f849985c576a92ec48d7e8b3f98f765d",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 44.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        43,
+        44,
+        44,
+        44,
+        43,
+        44
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 122.1,
+  "tempo": [
+    {
+      "time": 1.446,
+      "bpm": 170.0
+    }
+  ]
+}

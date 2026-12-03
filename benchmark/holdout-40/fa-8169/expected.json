@@ -1,0 +1,61 @@
+{
+  "id": "fa-8169",
+  "title": "Gertrauda",
+  "artist": "Mili",
+  "style": "Progressive Pop",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/331",
+    "archive": "https://assets.ppy.sh/artists/331/Millenium%20Mother/Mili%20-%20Gertrauda.osz",
+    "chart": "Mili - Gertrauda.osu",
+    "chart_sha256": "b9fa14cd1c76a7464d5e6b3c892425a3888f106844a32613863daa60d41edd3a",
+    "audio_sha256": "181d690f32c382d394b472bf6f987f515a0ec9209a630519a6d53b1d95b539cb",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 18.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 124.0,
+  "tempo": [
+    {
+      "time": 1.078,
+      "bpm": 116.0
+    },
+    {
+      "time": 9.353,
+      "bpm": 77.2
+    },
+    {
+      "time": 27.988,
+      "bpm": 116.0
+    },
+    {
+      "time": 44.535,
+      "bpm": 77.2
+    },
+    {
+      "time": 50.749,
+      "bpm": 116.0
+    },
+    {
+      "time": 63.17,
+      "bpm": 116.0
+    },
+    {
+      "time": 92.127,
+      "bpm": 77.2
+    },
+    {
+      "time": 98.344,
+      "bpm": 116.0
+    },
+    {
+      "time": 110.731,
+      "bpm": 77.0
+    },
+    {
+      "time": 120.069,
+      "bpm": 77.2
+    }
+  ]
+}

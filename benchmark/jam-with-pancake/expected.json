@@ -1,0 +1,101 @@
+{
+  "id": "jam-with-pancake",
+  "title": "Jam with Pancake",
+  "artist": "Frums",
+  "style": "IDM",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/68",
+    "archive": "https://assets.ppy.sh/artists/68/osz/Frums%20-%20Jam%20with%20Pancake.osz",
+    "chart": "Frums - Jam with Pancake.osu",
+    "chart_sha256": "a9a102944942645ae17abad4c19bfcc99d2ad18c3d767ca24adefa31631ff6ac",
+    "audio_sha256": "0c51ae4f8cae20ecf19dddb217a7bf2ca0e2688bd467c82675cfa254f94ab3f3",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 49.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 149.4,
+  "tempo": [
+    {
+      "time": 0.209,
+      "bpm": 256.0
+    },
+    {
+      "time": 121.147,
+      "bpm": 252.0
+    },
+    {
+      "time": 121.861,
+      "bpm": 248.0
+    },
+    {
+      "time": 122.587,
+      "bpm": 244.0
+    },
+    {
+      "time": 123.324,
+      "bpm": 240.0
+    },
+    {
+      "time": 124.074,
+      "bpm": 232.0
+    },
+    {
+      "time": 124.85,
+      "bpm": 224.0
+    },
+    {
+      "time": 125.654,
+      "bpm": 208.0
+    },
+    {
+      "time": 126.519,
+      "bpm": 192.0
+    },
+    {
+      "time": 127.457,
+      "bpm": 168.0
+    },
+    {
+      "time": 130.671,
+      "bpm": 265.0
+    },
+    {
+      "time": 134.067,
+      "bpm": 270.0
+    },
+    {
+      "time": 135.4,
+      "bpm": 275.0
+    },
+    {
+      "time": 136.71,
+      "bpm": 280.0
+    },
+    {
+      "time": 137.995,
+      "bpm": 285.0
+    },
+    {
+      "time": 139.258,
+      "bpm": 295.0
+    },
+    {
+      "time": 140.479,
+      "bpm": 305.0
+    },
+    {
+      "time": 141.659,
+      "bpm": 315.0
+    },
+    {
+      "time": 142.802,
+      "bpm": 325.0
+    },
+    {
+      "time": 143.91,
+      "bpm": 234.5
+    }
+  ]
+}

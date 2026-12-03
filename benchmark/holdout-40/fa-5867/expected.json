@@ -1,0 +1,29 @@
+{
+  "id": "fa-5867",
+  "title": "Halcyon",
+  "artist": "xi",
+  "style": "Electronic",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/727",
+    "archive": "https://assets.ppy.sh/artists/727/Parousia/xi%20-%20Halcyon.osz",
+    "chart": "xi - Halcyon.osu",
+    "chart_sha256": "51b82e715066daaa9273f8a87244e00d8c7b8c9a72141624d094f54ceb8a4c1c",
+    "audio_sha256": "fc0534bca04216eec882542ef5ddd261c3ac46f05bef52ab4f5f86b065e3aff0",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 43.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 155.8,
+  "tempo": [
+    {
+      "time": 5.032,
+      "bpm": 191.0
+    },
+    {
+      "time": 27.021,
+      "bpm": 191.0
+    }
+  ]
+}

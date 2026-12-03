@@ -1,0 +1,212 @@
+{
+  "id": "do-i-smile",
+  "title": "Do I Smile?",
+  "artist": "t+pazolite",
+  "style": "Electronic",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/396",
+    "archive": "https://assets.ppy.sh/artists/396/Songs/t%2Bpazolite%20-%20Do%20I%20Smile.osz",
+    "chart": "t+pazolite - Do I Smile.osu",
+    "chart_sha256": "a2e58804464e60d1c5b018f8b2a3b6e4c2e3d6ebf21d4509be96d2a66de88a93",
+    "audio_sha256": "a09300d06fb3531f5b5ed40f57d73bcf695bb44e65ea2304e5a65185b9f6c8a6",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 36.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        34,
+        35,
+        48,
+        37,
+        36,
+        36
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 269.2,
+  "tempo": [
+    {
+      "time": 0.076,
+      "bpm": 130.0
+    },
+    {
+      "time": 29.614,
+      "bpm": 260.0
+    },
+    {
+      "time": 59.152,
+      "bpm": 130.0
+    },
+    {
+      "time": 118.228,
+      "bpm": 260.0
+    },
+    {
+      "time": 125.611,
+      "bpm": 136.0
+    },
+    {
+      "time": 127.375,
+      "bpm": 149.0
+    },
+    {
+      "time": 128.985,
+      "bpm": 159.0
+    },
+    {
+      "time": 130.494,
+      "bpm": 171.0
+    },
+    {
+      "time": 131.897,
+      "bpm": 184.0
+    },
+    {
+      "time": 133.201,
+      "bpm": 196.0
+    },
+    {
+      "time": 134.425,
+      "bpm": 208.0
+    },
+    {
+      "time": 135.578,
+      "bpm": 220.0
+    },
+    {
+      "time": 136.668,
+      "bpm": 231.0
+    },
+    {
+      "time": 137.706,
+      "bpm": 243.0
+    },
+    {
+      "time": 138.693,
+      "bpm": 252.0
+    },
+    {
+      "time": 139.645,
+      "bpm": 266.0
+    },
+    {
+      "time": 140.547,
+      "bpm": 278.0
+    },
+    {
+      "time": 141.41,
+      "bpm": 295.0
+    },
+    {
+      "time": 142.223,
+      "bpm": 300.0
+    },
+    {
+      "time": 143.023,
+      "bpm": 320.0
+    },
+    {
+      "time": 150.148,
+      "bpm": 166.0
+    },
+    {
+      "time": 150.509,
+      "bpm": 178.0
+    },
+    {
+      "time": 150.846,
+      "bpm": 184.5
+    },
+    {
+      "time": 151.171,
+      "bpm": 192.0
+    },
+    {
+      "time": 151.483,
+      "bpm": 209.0
+    },
+    {
+      "time": 151.77,
+      "bpm": 200.0
+    },
+    {
+      "time": 152.07,
+      "bpm": 219.0
+    },
+    {
+      "time": 152.344,
+      "bpm": 240.0
+    },
+    {
+      "time": 152.594,
+      "bpm": 229.0
+    },
+    {
+      "time": 152.856,
+      "bpm": 253.0
+    },
+    {
+      "time": 153.093,
+      "bpm": 266.5
+    },
+    {
+      "time": 153.318,
+      "bpm": 283.0
+    },
+    {
+      "time": 153.747,
+      "bpm": 319.0
+    },
+    {
+      "time": 153.935,
+      "bpm": 300.0
+    },
+    {
+      "time": 154.135,
+      "bpm": 342.5
+    },
+    {
+      "time": 154.31,
+      "bpm": 365.5
+    },
+    {
+      "time": 154.474,
+      "bpm": 326.0
+    },
+    {
+      "time": 154.658,
+      "bpm": 372.5
+    },
+    {
+      "time": 154.98,
+      "bpm": 397.0
+    },
+    {
+      "time": 155.131,
+      "bpm": 454.5
+    },
+    {
+      "time": 155.659,
+      "bpm": 560.5
+    },
+    {
+      "time": 156.301,
+      "bpm": 666.5
+    },
+    {
+      "time": 156.481,
+      "bpm": 736.0
+    },
+    {
+      "time": 159.11,
+      "bpm": 130.0
+    },
+    {
+      "time": 160.033,
+      "bpm": 260.0
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "homura",
+  "title": "焔",
+  "artist": "YUDAI",
+  "style": "Old-school rock",
+  "source": {
+    "release": "https://manbow.nothing.sh/event/event.cgi?action=More_def&event=120&num=53",
+    "archive": "https://drive.google.com/file/d/1WB48CxEjZqyPBD7m9B0xqOxcfbwT8Ua0/view",
+    "chart": "ho2.bms",
+    "chart_sha256": "b906797f3dca86d9e00b4700ca570565efc23d32f7fd725dfa92f6d6c8e284fe",
+    "method": "BMS keysound and BGM render, with #02/#03/#08/#09 timing"
+  },
+  "files": {
+    "audio": "audio.wav"
+  },
+  "comparison_end": 108.0,
+  "tempo": [
+    {
+      "time": 1.2,
+      "bpm": 200.0
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "bathtub-mermaid",
+  "title": "Bathtub Mermaid",
+  "artist": "Mili",
+  "style": "Progressive Pop",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/331",
+    "archive": "https://assets.ppy.sh/artists/331/Miracle%20Milk/Mili_-_Bathtub_Mermaid.osz",
+    "chart": "Mili - Bathtub Mermaid.osu",
+    "chart_sha256": "e84b1ccd05fdba10da4274e5c45841ad659dd8c36494e2a2b3e3280a47cdd890",
+    "audio_sha256": "d8c7669680620c84b24b5a572802ef116a668ceee6809d4dda9559ce1e00ac35",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 47.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        48,
+        47,
+        47,
+        42,
+        51,
+        51
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 223.6,
+  "tempo": [
+    {
+      "time": 4.854,
+      "bpm": 78.0
+    }
+  ]
+}

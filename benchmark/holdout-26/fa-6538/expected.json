@@ -1,0 +1,25 @@
+{
+  "id": "fa-6538",
+  "title": "Dream with Me",
+  "artist": "EmoCosine",
+  "style": "Future Bass",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/246",
+    "archive": "https://assets.ppy.sh/artists/246/Love%20Kills%20U%20EP/EmoCosine%20-%20Dream%20with%20Me.osz",
+    "chart": "EmoCosine - Dream with Me.osu",
+    "chart_sha256": "8866653ac6347db421da4abfdf64467b791fbbb1d7f35f91ef5f9bae7688bbf3",
+    "audio_sha256": "23a41015477c11e475c8486d199719a4860eec02e93ec9d6a6e14e8431308633",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 44.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 202.1,
+  "tempo": [
+    {
+      "time": 1.569,
+      "bpm": 155.0
+    }
+  ]
+}

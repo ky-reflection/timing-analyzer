@@ -1,0 +1,29 @@
+{
+  "id": "fa-916",
+  "title": "Chik Habit",
+  "artist": "The Flashbulb",
+  "style": "IDM",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/37",
+    "archive": "https://assets.ppy.sh/artists/37/osz/The%20Flashbulb%20-%20Chik%20Habit.osz",
+    "chart": "The Flashbulb - Chik Habit.osu",
+    "chart_sha256": "b43aea2499bc019270f589671c73dc1feeacf39e5a1e104d1d5b975574839778",
+    "audio_sha256": "55bdb6ee9cbfeb0f6cc39f7c3df23acfd17f60e772ca9ae3cb21d560b112feed",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 53.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 153.1,
+  "tempo": [
+    {
+      "time": 0.243,
+      "bpm": 210.0
+    },
+    {
+      "time": 87.1,
+      "bpm": 240.0
+    }
+  ]
+}

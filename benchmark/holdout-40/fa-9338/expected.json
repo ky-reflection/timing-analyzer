@@ -1,0 +1,29 @@
+{
+  "id": "fa-9338",
+  "title": "Burnout",
+  "artist": "t+pazolite",
+  "style": "Electronic",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/396",
+    "archive": "https://assets.ppy.sh/artists/396/complete%20deposition/t%2Bpazolite%20-%20Burnout.osz",
+    "chart": "t+pazolite - Burnout.osu",
+    "chart_sha256": "9841f896019055a19dda11faa5998d6c71755d47cfaeba57b8d2bed071536977",
+    "audio_sha256": "785ac00e83f0019ca8110efb4759a46b85f8e94e06f0685b2e351e9753e4d94f",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 48.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 327.2,
+  "tempo": [
+    {
+      "time": 0.963,
+      "bpm": 135.0
+    },
+    {
+      "time": 28.518,
+      "bpm": 135.0
+    }
+  ]
+}

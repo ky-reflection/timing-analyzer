@@ -1,0 +1,16 @@
+[package]
+name = "timing-analyzer"
+version = "0.1.0"
+edition = "2021"
+default-run = "timing-analyzer"
+description = "Beat-grid / BPM-map / offset analyzer for rhythm-game charting"
+license = "MIT"
+publish = false
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
+rustfft = "6.4"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+symphonia = { version = "0.5", features = ["aac", "flac", "isomp4", "mkv", "mp3", "ogg", "pcm", "vorbis", "wav"] }
+thiserror = "2.0"

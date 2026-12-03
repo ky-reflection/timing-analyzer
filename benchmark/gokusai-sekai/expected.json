@@ -1,0 +1,36 @@
+{
+  "id": "gokusai-sekai",
+  "title": "愛と煩悩と輪廻と常識の極彩世界",
+  "artist": "Sound piercer feat. Ritsu",
+  "style": "Rock",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/334",
+    "archive": "https://assets.ppy.sh/artists/334/Songs/Sound%20piercer%20feat.%20Ritsu%20-%20Ai%20to%20Bonnou%20to%20Rinne%20to%20Joushiki%20no%20Gokusai%20Sekai.osz",
+    "chart": "Sound piercer feat. Ritsu - Ai to Bonnou to Rinne to Joushiki no Gokusai Sekai.osu",
+    "chart_sha256": "6b96c60e67342d14d93cdc7f9415337f2d43c15e8a5afc7f6ae5428680923cf9",
+    "audio_sha256": "f46b0c50d5c4e08747c86963cbb91dec99ce31daedf25297dd3ced02fe4bfd79",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 36.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        36,
+        36,
+        36,
+        36,
+        36,
+        35
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 141.6,
+  "tempo": [
+    {
+      "time": 0.113,
+      "bpm": 274.0
+    }
+  ]
+}

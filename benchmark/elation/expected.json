@@ -1,0 +1,24 @@
+{
+  "id": "elation",
+  "title": "Submerged shadows (Elation)",
+  "artist": "Hyparpax",
+  "style": "Abstract footwork",
+  "source": {
+    "release": "https://hpx.getonpictochat.com/bms/",
+    "archive": "https://hpx.getonpictochat.com/bms/2022/hpx-elation.zip",
+    "chart": "_elation_7k_n.bms",
+    "chart_sha256": "623a388dcb9219d5fa589923e720e1b215a07bd008f9f8eeda5bed0162248359",
+    "method": "BMS keysound and BGM render, with #02/#03/#08/#09 timing",
+    "audio_sha256": "c2a88fea32052e9a4777bc2a07123881d702be75ec64291c142dce42d4b0b32a"
+  },
+  "files": {
+    "audio": "audio.wav"
+  },
+  "comparison_end": 109.5,
+  "tempo": [
+    {
+      "time": 1.5,
+      "bpm": 160.0
+    }
+  ]
+}

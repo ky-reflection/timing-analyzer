@@ -1,0 +1,15 @@
+External timing maps | integer multiples equivalent
+Passing a song requires BPM within ±1 for at least 99% of scored time, all cuts hit with 0 extras, and at least 95% of both beat grids matched.
+Cuts and beats must be within ±25 ms. Both BPMs of a cut must also be within ±1.
+
+Group      Songs passed   BPM passed  Cuts passed Beats passed
+All                 0/3          0/3          0/3          0/3
+Variable            0/3          0/3          0/3          0/3
+
+Tempo cuts across scored songs   5/371 hit, 366 missed, 493 extra
+
+Result lists the checks that failed. A dash under Cuts hit means the chart has no scored tempo changes.
+Song                Result           BPM correct  Cuts hit Extra cuts          Beats hit Unmatched output beats
+aleph0              BPM, CUTS, BEATS       49.4%     0/153        111    263/379 (69.4%)                     23
+skia                BPM, CUTS, BEATS       18.0%      1/18        230    355/481 (73.8%)                     85
+bpm-plus-one        BPM, CUTS, BEATS       30.4%     4/200        152    302/405 (74.6%)                    117

@@ -1,0 +1,25 @@
+{
+  "id": "fa-2735",
+  "title": "Noel",
+  "artist": "モリモリあつし vs. uma",
+  "style": "Hardcore",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/108",
+    "archive": "https://assets.ppy.sh/artists/108/osz/Morimori%20Atsushi%20vs.%20uma%20-%20Noel.osz",
+    "chart": "Morimori Atsushi vs. uma - Noel.osu",
+    "chart_sha256": "ded1d637409134801e1ca8f2a1da20488a6fe7b7f7e5f30953e949b2136f427a",
+    "audio_sha256": "73ced504b7104d0f696bcfd00c3489d2274a1b878e7ed1fd158cc20df0ea5b3e",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 45.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 138.2,
+  "tempo": [
+    {
+      "time": 1.11,
+      "bpm": 220.0
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "wavetapper",
+  "title": "Wavetapper",
+  "artist": "Frums",
+  "style": "Glitch / experimental electronic",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/68",
+    "archive": "https://assets.ppy.sh/artists/68/osz/Frums%20-%20Wavetapper.osz",
+    "chart": "Frums - Wavetapper.osu",
+    "chart_sha256": "ef02737e611f161ac2919d4625eb525d4a617d01312f4fea836620f5ef4bd0ed",
+    "audio_sha256": "992fb0e851576611b8beef90307fd9b802cfcf29730014cb300dc00cd86e4683",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 42.0,
+    "original_bms": "https://manbow.nothing.sh/event/event.cgi?action=More_def&event=104&num=142"
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 158.4,
+  "tempo": [
+    {
+      "time": 0.202,
+      "bpm": 112.0
+    }
+  ]
+}

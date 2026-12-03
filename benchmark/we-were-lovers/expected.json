@@ -1,0 +1,36 @@
+{
+  "id": "we-were-lovers",
+  "title": "i thought we were lovers w/ basil",
+  "artist": "in love with a ghost",
+  "style": "Downtempo",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/257",
+    "archive": "https://assets.ppy.sh/artists/257/discography%20%282016%29/in%20love%20with%20a%20ghost%20-%20i%20thought%20we%20were%20lovers%20w%20basil.osz",
+    "chart": "in love with a ghost - i thought we were lovers w basil.osu",
+    "chart_sha256": "47afad2dfcc0a777e7828ed4c250dbe7266f1db66d035b56bea34b3a15383040",
+    "audio_sha256": "2466108c8f1945ceddcaa4972534c7fe8b1a4ef0d852be8102e016e456ee53bd",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 41.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        37,
+        38,
+        40,
+        42,
+        44,
+        46
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 156.3,
+  "tempo": [
+    {
+      "time": 0.243,
+      "bpm": 109.71
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "fa-488",
+  "title": "La fuite des jours",
+  "artist": "Cranky",
+  "style": "Jazz",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/23",
+    "archive": "https://assets.ppy.sh/artists/23/osz/Cranky%20-%20La%20fuite%20des%20jours.osz",
+    "chart": "Cranky - La fuite des jours.osu",
+    "chart_sha256": "9c89be0301b80a373888b9a1da08777709e1863443912f95cdb79bcf8794d748",
+    "audio_sha256": "18146fdbc491f0e022e01fc7043dd607f23d0e0903ace84e5bd05fdac966f6e7",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 54.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 153.1,
+  "tempo": [
+    {
+      "time": 1.489,
+      "bpm": 150.0
+    },
+    {
+      "time": 2.689,
+      "bpm": 160.0
+    },
+    {
+      "time": 3.814,
+      "bpm": 158.0
+    },
+    {
+      "time": 4.953,
+      "bpm": 155.0
+    },
+    {
+      "time": 6.114,
+      "bpm": 153.0
+    },
+    {
+      "time": 7.29,
+      "bpm": 150.0
+    },
+    {
+      "time": 7.69,
+      "bpm": 133.0
+    },
+    {
+      "time": 8.141,
+      "bpm": 128.0
+    },
+    {
+      "time": 8.453,
+      "bpm": 119.0
+    },
+    {
+      "time": 9.461,
+      "bpm": 150.0
+    },
+    {
+      "time": 10.461,
+      "bpm": 126.0
+    },
+    {
+      "time": 10.778,
+      "bpm": 155.0
+    },
+    {
+      "time": 15.422,
+      "bpm": 112.0
+    },
+    {
+      "time": 17.029,
+      "bpm": 90.0
+    },
+    {
+      "time": 95.695,
+      "bpm": 90.0
+    }
+  ]
+}

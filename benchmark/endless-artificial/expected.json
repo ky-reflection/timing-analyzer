@@ -1,0 +1,40 @@
+{
+  "id": "endless-artificial",
+  "title": "Endless and Artificial",
+  "artist": "City Girl",
+  "style": "EDM",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/245",
+    "archive": "https://assets.ppy.sh/artists/245/Chroma%20Velocity/City%20Girl%20-%20Endless%20and%20Artificial.osz",
+    "chart": "City Girl - Endless and Artificial.osu",
+    "chart_sha256": "e0112f14406776d6f56db6e16b3b3afd49a3560ac5629bcbc040759c90182239",
+    "audio_sha256": "1275aebec2a0c5d7eb1283de49627355b3e55694afe55bf5d6d2809a2c0ccb25",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 43.0,
+    "offset_calibration": {
+      "method": "fixed decoder-origin shift from multiband positive spectral flux over the template beat grid",
+      "section_peak_shifts_ms": [
+        43,
+        46,
+        44,
+        44,
+        41,
+        42
+      ]
+    }
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 233.0,
+  "tempo": [
+    {
+      "time": 0.923,
+      "bpm": 87.0
+    },
+    {
+      "time": 67.819,
+      "bpm": 87.0
+    }
+  ]
+}

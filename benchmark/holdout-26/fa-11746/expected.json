@@ -1,0 +1,29 @@
+{
+  "id": "fa-11746",
+  "title": "アイロニーナ",
+  "artist": "煮ル果実",
+  "style": "J-Pop",
+  "source": {
+    "release": "https://osu.ppy.sh/beatmaps/artists/278",
+    "archive": "https://assets.ppy.sh/artists/278/POPGATO/NILFRUITS_-_Ironina.osz",
+    "chart": "NILFRUITS - Ironina.osu",
+    "chart_sha256": "c4c588bbb8be70e641a523292353e19c8d97199519959850d6973a900b1ec2ac",
+    "audio_sha256": "adcec6bd7cf18ef84f5ea9978601b23fb6a11f517f35d68a14cf4bf5e49ad7f2",
+    "method": "uninherited timing points in the matching osu! template",
+    "template_time_shift_ms": 41.0
+  },
+  "files": {
+    "audio": "audio.mp3"
+  },
+  "comparison_end": 225.8,
+  "tempo": [
+    {
+      "time": 1.737,
+      "bpm": 140.0
+    },
+    {
+      "time": 130.308,
+      "bpm": 140.0
+    }
+  ]
+}
