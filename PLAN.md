@@ -130,6 +130,7 @@ dr/dt = (B_ref − B_actual) / 60    ⇒    B_actual = B_ref − 60 · dr/dt
 - **局部残差再剥离**：对偏离全局主速较远的长段，以该段自身 BPM 重算一次残差曲线，以检出被全局混叠掩盖的二次小台阶。
 - **短段、规律变速与重复乐句**：
   - `short_segments`：联合调整相邻短段边界与速度；
+  - `microsteps`：当常规路径因合并容差退回单段、但残差曲线呈现高相干且经 2σ 多窗检验优于单速的长微步斜率时，恢复低于合并阈值的缓变段；
   - `acceleration`：针对连续等幅升速（如每 1/2/4 拍固定加整数 BPM），在共享拍钟上直接拟合步进并用弱尾段起音校验延伸；
   - `patterns`：重建等拍数阶梯、稀疏起音阶梯，以及同曲中时移一致的重复变速乐句。
 
@@ -167,6 +168,7 @@ src/
   tracker.rs               滑窗监控、小节/拍网格二分切分、切点精修、半速段检测
   tracker/
     acceleration.rs        规律等幅升速拟合与弱尾段延伸
+    microsteps.rs          高相干残差曲线微步变速恢复
     short_segments.rs      相邻短段联合边界与速度精修
     patterns.rs            等拍数阶梯、稀疏起音阶梯与重复乐句重建
     patterns/{attacks,repeats,sparse}.rs
