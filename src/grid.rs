@@ -110,8 +110,10 @@ pub fn build_beats(segments: &[TempoSegment], duration: f64, onsets: &[Onset]) -
 }
 
 fn nearest_onset_strength(onsets: &[Onset], time: f64, window: f64) -> f32 {
-    onsets
+    let lo = onsets.partition_point(|o| o.time < time - window - 1e-9);
+    onsets[lo..]
         .iter()
+        .take_while(|o| o.time <= time + window + 1e-9)
         .filter(|o| (o.time - time).abs() <= window)
         .map(|o| o.strength)
         .fold(0.0f32, f32::max)

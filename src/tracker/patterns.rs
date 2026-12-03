@@ -77,7 +77,18 @@ pub(crate) fn refine_patterns(
     apply_fits(fits, onsets, map, duration);
 }
 
+struct CadenceSearch<'a> {
+    onsets: &'a [Onset],
+    map: &'a [TempoSegment],
+    config: &'a AnalyzerConfig,
+}
+
 fn cadence_fits(onsets: &[Onset], map: &[TempoSegment], config: &AnalyzerConfig) -> Vec<Fit> {
+    let search = CadenceSearch {
+        onsets,
+        map,
+        config,
+    };
     let mut fits = Vec::new();
     for start in 0..map.len() - 3 {
         for scale in [1.0, 0.5, 2.0] {
@@ -96,9 +107,7 @@ fn cadence_fits(onsets: &[Onset], map: &[TempoSegment], config: &AnalyzerConfig)
                     if fixed_step.is_some() && !regular {
                         continue;
                     }
-                    propose(
-                        onsets, map, start, bpm, interval, fixed_step, config, &mut fits,
-                    );
+                    search.propose(start, bpm, interval, fixed_step, &mut fits);
                 }
             }
         }
@@ -136,80 +145,83 @@ fn apply_fits(mut fits: Vec<Fit>, onsets: &[Onset], map: &mut Vec<TempoSegment>,
     }
 }
 
-fn propose(
-    onsets: &[Onset],
-    map: &[TempoSegment],
-    start: usize,
-    initial: f64,
-    interval: f64,
-    fixed_step: Option<f64>,
-    config: &AnalyzerConfig,
-    fits: &mut Vec<Fit>,
-) {
-    let mut bpm = initial;
-    let mut time = map[start].start_time;
-    let mut steps = Vec::new();
-    let mut missing = 0;
-    let mut matches = 0;
-    let mut direction = 0.0;
-    for _ in 0..16 {
-        steps.push(TempoSegment {
-            start_time: time,
-            bpm,
-            confidence: 0.0,
-        });
-        time += interval / bpm;
-        if time > map.last().unwrap().start_time + ANCHOR_TOLERANCE {
-            break;
-        }
-        if let Some(end) = measured_anchor(map, time) {
-            matches += 1;
-            let same_count = end == start + steps.len();
-            if missing > 0
-                && steps.len() >= 3
-                && end > start + 1
-                && (matches >= 2 || same_count)
-                && !already_regular(&map[start..=end])
-            {
-                let stop = map[end].start_time;
-                let local = onsets_in_range(onsets, map[start].start_time, stop);
-                if local.len() >= 8 {
-                    let weight: f64 = local.iter().map(|o| f64::from(o.strength)).sum();
-                    let gain = (score(local, &steps, initial, 0.0)
-                        - score(local, &map[start..end], initial, 0.0))
-                        / weight;
-                    if gain > config.split_rel_gain {
-                        fits.push(Fit {
-                            gain,
-                            start,
-                            end,
-                            steps: steps.clone(),
-                        });
+impl CadenceSearch<'_> {
+    fn propose(
+        &self,
+        start: usize,
+        initial: f64,
+        interval: f64,
+        fixed_step: Option<f64>,
+        fits: &mut Vec<Fit>,
+    ) {
+        let onsets = self.onsets;
+        let map = self.map;
+        let config = self.config;
+        let mut bpm = initial;
+        let mut time = map[start].start_time;
+        let mut steps = Vec::new();
+        let mut missing = 0;
+        let mut matches = 0;
+        let mut direction = 0.0;
+        for _ in 0..16 {
+            steps.push(TempoSegment {
+                start_time: time,
+                bpm,
+                confidence: 0.0,
+            });
+            time += interval / bpm;
+            if time > map.last().unwrap().start_time + ANCHOR_TOLERANCE {
+                break;
+            }
+            if let Some(end) = measured_anchor(map, time) {
+                matches += 1;
+                let same_count = end == start + steps.len();
+                if missing > 0
+                    && steps.len() >= 3
+                    && end > start + 1
+                    && (matches >= 2 || same_count)
+                    && !already_regular(&map[start..=end])
+                {
+                    let stop = map[end].start_time;
+                    let local = onsets_in_range(onsets, map[start].start_time, stop);
+                    if local.len() >= 8 {
+                        let weight: f64 = local.iter().map(|o| f64::from(o.strength)).sum();
+                        let gain = (score(local, &steps, initial, 0.0)
+                            - score(local, &map[start..end], initial, 0.0))
+                            / weight;
+                        if gain > config.split_rel_gain {
+                            fits.push(Fit {
+                                gain,
+                                start,
+                                end,
+                                steps: steps.clone(),
+                            });
+                        }
                     }
                 }
+            } else {
+                missing += 1;
             }
-        } else {
-            missing += 1;
-        }
-        // A noisy boundary can be late by a beat. Read the measured tempo
-        // at the plateau midpoint, or continue the step seen at the first cut.
-        let next = match fixed_step {
-            Some(step) => bpm + step,
-            None => {
-                let i = map.partition_point(|s| s.start_time <= time + 0.5 * interval / bpm);
-                nearest_octave(map[i - 1].bpm, bpm).round()
+            // A noisy boundary can be late by a beat. Read the measured tempo
+            // at the plateau midpoint, or continue the step seen at the first cut.
+            let next = match fixed_step {
+                Some(step) => bpm + step,
+                None => {
+                    let i = map.partition_point(|s| s.start_time <= time + 0.5 * interval / bpm);
+                    nearest_octave(map[i - 1].bpm, bpm).round()
+                }
+            };
+            let delta = next - bpm;
+            if !(config.bpm_min..=config.bpm_max).contains(&next)
+                || delta == 0.0
+                || delta.abs() > 0.25 * bpm
+                || direction * delta < 0.0
+            {
+                break;
             }
-        };
-        let delta = next - bpm;
-        if !(config.bpm_min..=config.bpm_max).contains(&next)
-            || delta == 0.0
-            || delta.abs() > 0.25 * bpm
-            || direction * delta < 0.0
-        {
-            break;
+            direction = delta;
+            bpm = next;
         }
-        direction = delta;
-        bpm = next;
     }
 }
 

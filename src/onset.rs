@@ -167,15 +167,15 @@ fn complex_onset_envelope(samples: &[f32], sample_rate: u32, config: &AnalyzerCo
     let bass_bins =
         (55.0 * n_fft as f64 / sr).ceil() as usize..=(170.0 * n_fft as f64 / sr).floor() as usize;
 
+    let mut buf = vec![Complex::new(0.0f32, 0.0); n_fft];
+    let mut scratch = vec![Complex::new(0.0f32, 0.0); fft.get_inplace_scratch_len()];
+
     for frame_idx in 0..n_frames {
         let start = frame_idx * hop;
-        let mut buf: Vec<Complex<f32>> = (0..n_fft)
-            .map(|i| Complex {
-                re: samples[start + i] * window[i],
-                im: 0.0,
-            })
-            .collect();
-        fft.process(&mut buf);
+        for ((dst, &sample), &w) in buf.iter_mut().zip(&samples[start..]).zip(&window) {
+            *dst = Complex::new(sample * w, 0.0);
+        }
+        fft.process_with_scratch(&mut buf, &mut scratch);
 
         let mut onset = 0.0f32;
         let mut bass_flux = 0.0f32;
@@ -193,9 +193,9 @@ fn complex_onset_envelope(samples: &[f32], sample_rate: u32, config: &AnalyzerCo
                     bass_flux += amplitude - prev_mag[k] * prev_mag[k];
                 }
                 let scale = 1.0 / mag;
-                let phase_pred = prev_phase[k] + prev_phase_delta[k];
-                let pred_re = prev_mag[k] * phase_pred.cos();
-                let pred_im = prev_mag[k] * phase_pred.sin();
+                let (sin_p, cos_p) = (prev_phase[k] + prev_phase_delta[k]).sin_cos();
+                let pred_re = prev_mag[k] * cos_p;
+                let pred_im = prev_mag[k] * sin_p;
                 let dx = re * scale - pred_re;
                 let dy = im * scale - pred_im;
                 onset += (dx * dx + dy * dy).sqrt();
@@ -444,7 +444,7 @@ mod tests {
         let mut attacks = BassAttacks { times, flux };
         assert_eq!(attacks.beat_phase(&broadband, 120.0, 0.0, 6.0), 0.0);
 
-        for pair in attacks.flux.chunks_exact_mut(2) {
+        for pair in attacks.flux.as_chunks_mut::<2>().0 {
             pair[1] = 2.0;
         }
         assert_eq!(attacks.beat_phase(&broadband, 120.0, 0.0, 6.0), 0.25);

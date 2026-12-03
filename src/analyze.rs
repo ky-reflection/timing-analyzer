@@ -10,9 +10,11 @@ use crate::tracker::{
     align_segment_grids, collapse_related_pulses, collapse_similar_segments, is_constant_tempo,
     map_from_monitor, merge_opening_double, merge_short_segments, onsets_in_range,
     peel_by_local_drift, refine_acceleration, refine_change_points, refine_short_segments,
-    refit_segments, sliding_windows, split_halftime, viterbi_path,
+    refit_segments, sliding_windows, split_halftime, viterbi_path, DriftHints,
 };
-use crate::types::{Analysis, Onset, TempoMode, TempoSegment};
+use crate::types::{
+    Analysis, Onset, TempoCandidate, TempoMode, TempoSegment, TempoState, TempoWindow,
+};
 
 /// Onsets → global BPM → constant fast path, or window monitor + bar/beat split.
 pub fn analyze_onsets(
@@ -35,6 +37,16 @@ pub(crate) fn analyze_with_evidence(
     config: &AnalyzerConfig,
     evidence: Option<&OnsetEvidence>,
 ) -> Result<Analysis> {
+    if !config.bpm_min.is_finite()
+        || !config.bpm_max.is_finite()
+        || config.bpm_min <= 0.0
+        || config.bpm_max < config.bpm_min
+    {
+        return Err(TimingError::InvalidBpmRange {
+            min: config.bpm_min,
+            max: config.bpm_max,
+        });
+    }
     let bass = evidence.map(|evidence| &evidence.bass);
     if onsets.len() < 8 {
         return Err(TimingError::TooFewOnsets(onsets.len()));
@@ -80,9 +92,11 @@ pub(crate) fn analyze_with_evidence(
             onsets,
             duration,
             config,
-            candidates,
-            stability,
-            Vec::new(),
+            ConstantTrace {
+                candidates,
+                windows: stability,
+                path: Vec::new(),
+            },
             refined,
             bass,
         ));
@@ -135,14 +149,32 @@ pub(crate) fn analyze_with_evidence(
         disambiguate_offset(onsets, best.bpm, best.phase)
     };
     let mut segments = map_from_monitor(
-        onsets, duration, offset, best.bpm, &windows, &hoods, &run_bpm, config,
+        onsets,
+        duration,
+        offset,
+        best.bpm,
+        &windows,
+        DriftHints {
+            neighborhoods: &hoods,
+            runs: &run_bpm,
+        },
+        config,
     );
     // Absorb pulse aliases while the splitter's boundaries still locate them.
     segments = collapse_related_pulses(segments, duration, config);
 
     if segments.len() <= 1 {
         return Ok(constant_analysis(
-            onsets, duration, config, candidates, windows, path, best.bpm, bass,
+            onsets,
+            duration,
+            config,
+            ConstantTrace {
+                candidates,
+                windows,
+                path,
+            },
+            best.bpm,
+            bass,
         ));
     }
 
@@ -176,20 +208,12 @@ pub(crate) fn analyze_with_evidence(
     // boundaries slide onto it and leave a sub-beat sliver between them.
     // Absorb related-pulse islands *before* snap, so a 95 hole next to a 210
     // bump is not inside the window snap folds.
-    let mut segments = collapse_related_pulses(
-        collapse_similar_segments(merge_short_segments(segments, duration, config), config),
-        duration,
-        config,
-    );
+    let mut segments = cleanup_segments(segments, duration, config);
     refit_segments(onsets, &mut segments, duration, config);
     align_segment_grids(onsets, &mut segments, duration, config);
     refine_short_segments(onsets, &mut segments, duration, config);
     snap_segments(onsets, &mut segments, duration, config);
-    segments = collapse_related_pulses(
-        collapse_similar_segments(merge_short_segments(segments, duration, config), config),
-        duration,
-        config,
-    );
+    segments = cleanup_segments(segments, duration, config);
     // A single grid remains viable if the final tempo map offers no gain.
     let variable_score: f64 = segments
         .iter()
@@ -207,16 +231,21 @@ pub(crate) fn analyze_with_evidence(
         .sum();
     if variable_score <= grid_score(onsets, best.bpm, ref_offset) {
         return Ok(constant_analysis(
-            onsets, duration, config, candidates, windows, path, best.bpm, bass,
+            onsets,
+            duration,
+            config,
+            ConstantTrace {
+                candidates,
+                windows,
+                path,
+            },
+            best.bpm,
+            bass,
         ));
     }
     if config.detect_halftime {
         segments = split_halftime(onsets, &segments, duration, config);
-        segments = collapse_related_pulses(
-            collapse_similar_segments(merge_short_segments(segments, duration, config), config),
-            duration,
-            config,
-        );
+        segments = cleanup_segments(segments, duration, config);
     }
 
     merge_opening_double(onsets, &mut segments, duration, config);
@@ -249,16 +278,37 @@ pub(crate) fn analyze_with_evidence(
     })
 }
 
+fn cleanup_segments(
+    segments: Vec<TempoSegment>,
+    duration: f64,
+    config: &AnalyzerConfig,
+) -> Vec<TempoSegment> {
+    collapse_related_pulses(
+        collapse_similar_segments(merge_short_segments(segments, duration, config), config),
+        duration,
+        config,
+    )
+}
+
+struct ConstantTrace {
+    candidates: Vec<TempoCandidate>,
+    windows: Vec<TempoWindow>,
+    path: Vec<TempoState>,
+}
+
 fn constant_analysis(
     onsets: &[Onset],
     duration: f64,
     config: &AnalyzerConfig,
-    candidates: Vec<crate::types::TempoCandidate>,
-    windows: Vec<crate::types::TempoWindow>,
-    path: Vec<crate::types::TempoState>,
+    trace: ConstantTrace,
     bpm_hint: f64,
     bass: Option<&BassAttacks>,
 ) -> Analysis {
+    let ConstantTrace {
+        candidates,
+        windows,
+        path,
+    } = trace;
     let best = &candidates[0];
     let bar_sec = config.bar_seconds(best.bpm);
     let bpm = snap_bpm_value(onsets, bpm_hint, config);
@@ -502,6 +552,32 @@ mod tests {
         for (beat, onset) in analysis.beats.iter().zip(&onsets) {
             assert!((beat.time - onset.time).abs() < 1e-9);
             assert_eq!(beat.confidence, map.confidence);
+        }
+    }
+
+    #[test]
+    fn rejects_invalid_bpm_range() {
+        let onsets: Vec<Onset> = (0..16)
+            .map(|i| Onset {
+                time: 0.1 + i as f64 * 0.5,
+                strength: 1.0,
+            })
+            .collect();
+        for (min, max) in [
+            (0.0, 120.0),
+            (-10.0, 120.0),
+            (200.0, 100.0),
+            (f64::NAN, 200.0),
+        ] {
+            let config = AnalyzerConfig {
+                bpm_min: min,
+                bpm_max: max,
+                ..AnalyzerConfig::default()
+            };
+            assert!(matches!(
+                analyze_onsets(&onsets, 10.0, &config),
+                Err(crate::TimingError::InvalidBpmRange { .. })
+            ));
         }
     }
 

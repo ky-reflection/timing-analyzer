@@ -30,7 +30,7 @@ impl Rng {
 
 #[derive(Clone)]
 struct Case {
-    name: &'static str,
+    name: String,
     /// Ground truth `(start_time, bpm)`, first entry's start is the offset.
     truth: Vec<(f64, f64)>,
     duration: f64,
@@ -47,9 +47,9 @@ struct Case {
 }
 
 impl Case {
-    fn clean(name: &'static str, truth: Vec<(f64, f64)>, duration: f64) -> Self {
+    fn clean(name: impl Into<String>, truth: Vec<(f64, f64)>, duration: f64) -> Self {
         Case {
-            name,
+            name: name.into(),
             truth,
             duration,
             jitter: 0.0,
@@ -153,10 +153,12 @@ fn beat_recall(truth: &[f64], got: &[f64], tol: f64) -> f64 {
         while j + 1 < got.len() && got[j + 1] < t {
             j += 1;
         }
-        let mut best = f64::INFINITY;
-        for k in j.saturating_sub(1)..(j + 2).min(got.len()) {
-            best = best.min((got[k] - t).abs());
-        }
+        let start = j.saturating_sub(1);
+        let end = (j + 2).min(got.len());
+        let best = got[start..end]
+            .iter()
+            .map(|&g| (g - t).abs())
+            .fold(f64::INFINITY, f64::min);
         if best <= tol {
             hit += 1;
         }
@@ -344,9 +346,8 @@ fn cases() -> Vec<Case> {
 
     let clean: Vec<Case> = out.clone();
     for case in clean {
-        let name: &'static str = Box::leak(format!("{}+messy", case.name).into_boxed_str());
         let mut messy = case.messy();
-        messy.name = name;
+        messy.name.push_str("+messy");
         out.push(messy);
     }
     out
@@ -378,7 +379,7 @@ fn main() {
     let mut reports = Vec::new();
     for case in cases() {
         if let Some(f) = &only {
-            if case.name != f {
+            if case.name != *f {
                 continue;
             }
         }
@@ -388,8 +389,8 @@ fn main() {
     }
 
     println!(
-        "{:<34} {:>9} {:>5} {:>5} {:>7} {:>9} {:>8}  {}",
-        "case", "mode", "true", "got", "recall", "bpm_err", "cp_err", "ok"
+        "{:<34} {:>9} {:>5} {:>5} {:>7} {:>9} {:>8}  ok",
+        "case", "mode", "true", "got", "recall", "bpm_err", "cp_err"
     );
     for r in &reports {
         println!(

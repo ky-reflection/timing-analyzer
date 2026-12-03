@@ -19,7 +19,7 @@ const SUPPORT_GAP_BARS: f64 = 1.5;
 
 pub fn onsets_in_range(onsets: &[Onset], start: f64, end: f64) -> &[Onset] {
     let i = onsets.partition_point(|o| o.time < start);
-    let j = onsets.partition_point(|o| o.time < end);
+    let j = i + onsets[i..].partition_point(|o| o.time < end);
     &onsets[i..j]
 }
 
@@ -151,6 +151,14 @@ fn fold_octave_bpm(bpm: f64, global: f64) -> f64 {
     best
 }
 
+fn monitor_hop(windows: &[TempoWindow], ref_bpm: f64, config: &AnalyzerConfig) -> f64 {
+    if windows.len() >= 2 {
+        (windows[1].start - windows[0].start).max(1e-3)
+    } else {
+        config.bar_seconds(ref_bpm.max(1.0))
+    }
+}
+
 /// Sliding-window BPM as a change monitor: time ranges where local tempo
 /// diverges from `ref_bpm` or jumps between adjacent windows.
 pub fn monitor_neighborhoods(
@@ -160,32 +168,8 @@ pub fn monitor_neighborhoods(
     t1: f64,
     config: &AnalyzerConfig,
 ) -> Vec<(f64, f64)> {
-    let delta = config.monitor_bpm_delta;
-    let hop = if windows.len() >= 2 {
-        (windows[1].start - windows[0].start).max(1e-3)
-    } else {
-        config.bar_seconds(ref_bpm.max(1.0))
-    };
-
-    let mut alerts: Vec<(f64, f64)> = Vec::new();
-    let mut prev_top: Option<f64> = None;
-    for window in windows {
-        if window.center < t0 || window.center > t1 {
-            prev_top = window.candidates.first().map(|c| c.bpm);
-            continue;
-        }
-        let Some(top) = window.candidates.first().map(|c| c.bpm) else {
-            continue;
-        };
-        let folded = fold_octave_bpm(top, ref_bpm);
-        let vs_ref = (folded - ref_bpm).abs() > delta;
-        let vs_prev = prev_top.map(|p| (top - p).abs() > delta).unwrap_or(false);
-        if vs_ref || vs_prev {
-            alerts.push((window.start.max(t0), window.end.min(t1)));
-        }
-        prev_top = Some(top);
-    }
-    merge_intervals(alerts, hop)
+    let alerts = monitor_alert_windows(windows, ref_bpm, t0, t1, config);
+    merge_intervals(alerts, monitor_hop(windows, ref_bpm, config))
 }
 
 /// Unmerged 1-bar alerts. Folding a merged 40 s blob returns the parent BPM
@@ -261,6 +245,20 @@ struct IntervalIns {
     local_gain: f64,
 }
 
+/// Change neighborhoods and constant-tempo runs extracted from the phase-residual curve.
+#[derive(Clone, Copy, Debug)]
+pub struct DriftHints<'a> {
+    pub neighborhoods: &'a [(f64, f64)],
+    pub runs: &'a [(f64, f64)],
+}
+
+struct MonitorSearch<'a> {
+    onsets: &'a [Onset],
+    windows: &'a [TempoWindow],
+    drift: DriftHints<'a>,
+    coarse: CoarseFits<'a>,
+}
+
 /// Build a piecewise-constant map: windows only locate change neighborhoods;
 /// BPM and boundaries come from the current bar grid, then the left beat grid.
 pub fn map_from_monitor(
@@ -269,26 +267,20 @@ pub fn map_from_monitor(
     offset: f64,
     global_bpm: f64,
     windows: &[TempoWindow],
-    drift_hoods: &[(f64, f64)],
-    drift_runs: &[(f64, f64)],
+    drift: DriftHints<'_>,
     config: &AnalyzerConfig,
 ) -> Vec<TempoSegment> {
     let t0 = offset.max(0.0).min(duration);
-    let mut coarse = CoarseFits {
-        config,
-        intervals: HashMap::new(),
-    };
-    let segments = split_recursive(
+    let mut search = MonitorSearch {
         onsets,
-        t0,
-        duration,
-        global_bpm,
         windows,
-        drift_hoods,
-        drift_runs,
-        &mut coarse,
-        0,
-    );
+        drift,
+        coarse: CoarseFits {
+            config,
+            intervals: HashMap::new(),
+        },
+    };
+    let segments = search.split_recursive(t0, duration, global_bpm, 0);
     let segments = merge_short_segments(segments, duration, config);
     collapse_similar_segments(segments, config)
 }
@@ -554,177 +546,367 @@ fn blend_hint(fit: f64, hint: Option<f64>, config: &AnalyzerConfig) -> f64 {
     }
 }
 
-fn split_recursive(
-    onsets: &[Onset],
-    t0: f64,
-    t1: f64,
-    parent_bpm: f64,
-    windows: &[TempoWindow],
-    drift_hoods: &[(f64, f64)],
-    drift_runs: &[(f64, f64)],
-    coarse: &mut CoarseFits<'_>,
-    depth: usize,
-) -> Vec<TempoSegment> {
-    const MAX_DEPTH: usize = 16;
-    let config = coarse.config;
-    let bpm = parent_bpm.max(1.0);
-    let beats = (t1 - t0) * bpm / 60.0;
-    if depth >= MAX_DEPTH || beats + 1e-6 < 2.0 * config.min_segment_beats {
-        return vec![leaf_segment(onsets, t0, t1, parent_bpm, config)];
-    }
-
-    // Residual-curve breaks, clipped to this interval. Merged with zero gap so
-    // two nearby changes stay two candidates, not one blur.
-    let mut curve_nh: Vec<(f64, f64)> = Vec::new();
-    for &(a, b) in drift_hoods {
-        let (a, b) = (a.max(t0), b.min(t1));
-        if b > a {
-            curve_nh.push((a, b));
+impl MonitorSearch<'_> {
+    fn split_recursive(
+        &mut self,
+        t0: f64,
+        t1: f64,
+        parent_bpm: f64,
+        depth: usize,
+    ) -> Vec<TempoSegment> {
+        const MAX_DEPTH: usize = 16;
+        let onsets = self.onsets;
+        let config = self.coarse.config;
+        let bpm = parent_bpm.max(1.0);
+        let beats = (t1 - t0) * bpm / 60.0;
+        if depth >= MAX_DEPTH || beats + 1e-6 < 2.0 * config.min_segment_beats {
+            return vec![leaf_segment(onsets, t0, t1, parent_bpm, config)];
         }
-    }
-    curve_nh = merge_intervals(curve_nh, 0.0);
 
-    let mut monitor_nh = monitor_neighborhoods(windows, parent_bpm, t0, t1, config);
-    let alert_windows = monitor_alert_windows(windows, parent_bpm, t0, t1, config);
-    if curve_nh.is_empty() && monitor_nh.is_empty() && depth == 0 {
-        monitor_nh.push((t0, t1));
-    }
-    if curve_nh.is_empty() && monitor_nh.is_empty() {
-        return vec![leaf_segment(onsets, t0, t1, parent_bpm, config)];
-    }
-    // Union is the search space for the *second* boundary of an insertion.
-    let neighborhoods = merge_intervals([curve_nh.clone(), monitor_nh.clone()].concat(), 0.0);
+        // Residual-curve breaks, clipped to this interval. Merged with zero gap so
+        // two nearby changes stay two candidates, not one blur.
+        let mut curve_nh: Vec<(f64, f64)> = Vec::new();
+        for &(a, b) in self.drift.neighborhoods {
+            let (a, b) = (a.max(t0), b.min(t1));
+            if b > a {
+                curve_nh.push((a, b));
+            }
+        }
+        curve_nh = merge_intervals(curve_nh, 0.0);
 
-    // Merging is right for "where might a change be" and wrong for "what tempo
-    // plays in the middle": a merged span that covers *two* changes has no
-    // single mid tempo, and folding it returns the majority BPM — which then
-    // looks the same as the parent and the insertion is dropped. The curve's
-    // own hoods are narrow enough to sit inside one run, so keep them as
-    // separate hypotheses alongside the merged ones.
-    let mut seeds: Vec<(f64, f64)> = neighborhoods.clone();
-    for &nh in curve_nh
-        .iter()
-        .chain(monitor_nh.iter())
-        .chain(alert_windows.iter())
-    {
-        if !seeds
+        let alert_windows = monitor_alert_windows(self.windows, parent_bpm, t0, t1, config);
+        let mut monitor_nh = merge_intervals(
+            alert_windows.clone(),
+            monitor_hop(self.windows, parent_bpm, config),
+        );
+        if curve_nh.is_empty() && monitor_nh.is_empty() && depth == 0 {
+            monitor_nh.push((t0, t1));
+        }
+        if curve_nh.is_empty() && monitor_nh.is_empty() {
+            return vec![leaf_segment(onsets, t0, t1, parent_bpm, config)];
+        }
+        // Union is the search space for the *second* boundary of an insertion.
+        let neighborhoods = merge_intervals([curve_nh.clone(), monitor_nh.clone()].concat(), 0.0);
+
+        // Merging is right for "where might a change be" and wrong for "what tempo
+        // plays in the middle": a merged span that covers *two* changes has no
+        // single mid tempo, and folding it returns the majority BPM — which then
+        // looks the same as the parent and the insertion is dropped. The curve's
+        // own hoods are narrow enough to sit inside one run, so keep them as
+        // separate hypotheses alongside the merged ones.
+        let mut seeds: Vec<(f64, f64)> = neighborhoods.clone();
+        for &nh in curve_nh
             .iter()
-            .any(|s| (s.0 - nh.0).abs() < 1e-9 && (s.1 - nh.1).abs() < 1e-9)
+            .chain(monitor_nh.iter())
+            .chain(alert_windows.iter())
         {
-            seeds.push(nh);
+            if !seeds
+                .iter()
+                .any(|s| (s.0 - nh.0).abs() < 1e-9 && (s.1 - nh.1).abs() < 1e-9)
+            {
+                seeds.push(nh);
+            }
         }
-    }
-    let run_edge = config.min_segment_beats * 60.0 / parent_bpm.max(1.0);
-    for (i, &(start, bpm)) in drift_runs.iter().enumerate() {
-        if bpm_close(bpm, parent_bpm, config.merge_bpm_threshold) {
-            continue;
+        let run_edge = config.min_segment_beats * 60.0 / parent_bpm.max(1.0);
+        for (i, &(start, bpm)) in self.drift.runs.iter().enumerate() {
+            if bpm_close(bpm, parent_bpm, config.merge_bpm_threshold) {
+                continue;
+            }
+            let end = self
+                .drift
+                .runs
+                .get(i + 1)
+                .map(|(t, _)| *t)
+                .unwrap_or(t1)
+                .min(t1);
+            let a = start.max(t0);
+            let b = end.min(t1);
+            if b - a >= run_edge {
+                seeds.push((a, b));
+            }
         }
-        let end = drift_runs.get(i + 1).map(|(t, _)| *t).unwrap_or(t1).min(t1);
-        let a = start.max(t0);
-        let b = end.min(t1);
-        if b - a >= run_edge {
-            seeds.push((a, b));
+
+        let all = onsets_in_range(onsets, t0, t1);
+        // Null is "this interval is the parent tempo", not "whatever single BPM
+        // folds out of the whole span". A later change inside the span would make
+        // that fold a different tempo, and then a short insert is judged against
+        // a hypothesis nobody is proposing.
+        let s_one = grid_score(all, parent_bpm, t0).max(1e-9);
+
+        let mut best: Option<IntervalIns> = None;
+        for &nhood in &seeds {
+            if let Some(ins) =
+                self.insert_from_neighborhood(t0, t1, parent_bpm, nhood, &neighborhoods)
+            {
+                if accept_interval_gain(&ins, parent_bpm, s_one, config)
+                    && best.as_ref().map(|b| ins.score > b.score).unwrap_or(true)
+                {
+                    best = Some(ins);
+                }
+            }
+        }
+        if best.is_none() {
+            if let Some(split) =
+                best_split(onsets, t0, t1, parent_bpm, &neighborhoods, &mut self.coarse)
+            {
+                best = Some(IntervalIns {
+                    c1: split.c,
+                    c2: t1,
+                    b_left: split.b1,
+                    b_mid: split.b2,
+                    b_right: split.b2,
+                    score: split.score,
+                    local_gain: 1.0,
+                });
+            }
+        }
+
+        let Some(ins) = best else {
+            return vec![leaf_segment(onsets, t0, t1, parent_bpm, config)];
+        };
+
+        let edge = config.min_segment_beats * 60.0 / ins.b_mid.max(1.0);
+        // An insertion may span the whole interval — `c1` at the start, `c2` at the
+        // end. Recursing into its middle re-asks the same question about the same
+        // onsets with only the tempo label changed, and since every level fans out
+        // three ways, an interval that keeps re-proposing itself reaches the depth
+        // limit exponentially rather than linearly. It is also not a split: the
+        // answer is one tempo over the interval, which is what a leaf is.
+        if ins.c1 <= t0 + edge && ins.c2 >= t1 - edge {
+            return vec![leaf_segment(onsets, t0, t1, ins.b_mid, config)];
+        }
+        let mut parts = Vec::new();
+        if ins.c1 > t0 + edge {
+            parts.extend(self.split_recursive(t0, ins.c1, ins.b_left, depth + 1));
+        }
+        if ins.c2 - ins.c1 >= edge {
+            parts.extend(self.split_recursive(ins.c1, ins.c2, ins.b_mid, depth + 1));
+        }
+        if ins.c2 < t1 - edge {
+            parts.extend(self.split_recursive(ins.c2, t1, ins.b_right, depth + 1));
+        }
+        if parts.is_empty() {
+            vec![leaf_segment(onsets, t0, t1, parent_bpm, config)]
+        } else {
+            parts
         }
     }
 
-    let all = onsets_in_range(onsets, t0, t1);
-    // Null is "this interval is the parent tempo", not "whatever single BPM
-    // folds out of the whole span". A later change inside the span would make
-    // that fold a different tempo, and then a short insert is judged against
-    // a hypothesis nobody is proposing.
-    let s_one = grid_score(all, parent_bpm, t0).max(1e-9);
+    fn insert_from_neighborhood(
+        &mut self,
+        t0: f64,
+        t1: f64,
+        parent_bpm: f64,
+        neighborhood: (f64, f64),
+        neighborhoods: &[(f64, f64)],
+    ) -> Option<IntervalIns> {
+        let onsets = self.onsets;
+        let drift_runs = self.drift.runs;
+        let config = self.coarse.config;
+        let bar = config.bar_seconds(parent_bpm);
+        let a = (neighborhood.0 - 2.0 * bar).max(t0);
+        let b = (neighborhood.1 + 2.0 * bar).min(t1);
+        if b - a < 4.0 * 60.0 / parent_bpm.max(1.0) {
+            return None;
+        }
 
-    let mut best: Option<IntervalIns> = None;
-    for &nhood in &seeds {
-        if let Some(ins) = insert_from_neighborhood(
-            onsets,
+        let seed = onsets_in_range(onsets, neighborhood.0, neighborhood.1);
+        let mut b_mid = self.coarse.fit(seed)?;
+        // The seed is a couple of bars either side of a candidate change, and two
+        // bars of onsets cannot separate 150 from 152 — so the gate below would
+        // throw away every small change before it was ever a candidate. Ask the
+        // residual curve what it measured here instead; it fitted a slope over the
+        // whole run. `blend_hint` keeps folding in charge whenever the two answers
+        // are far apart, which is exactly when the curve has aliased.
+        let mid_hint = run_bpm_at(drift_runs, 0.5 * (neighborhood.0 + neighborhood.1));
+        let blended = blend_hint(b_mid.bpm, mid_hint, config);
+        if (blended - b_mid.bpm).abs() > 1e-9 {
+            b_mid = score_bpm_local(seed, blended, config.half_beat_weight);
+        }
+        if bpm_close(b_mid.bpm, parent_bpm, config.merge_bpm_threshold) {
+            return None;
+        }
+        let seed_bpm = b_mid.bpm;
+
+        let edge = config.min_segment_beats * 60.0 / parent_bpm.max(1.0);
+        let mut c1_cands: Vec<f64> = grid_times(
             t0,
             t1,
             parent_bpm,
-            nhood,
-            &neighborhoods,
-            drift_runs,
-            coarse,
-        ) {
-            if accept_interval_gain(&ins, parent_bpm, s_one, config)
-                && best.as_ref().map(|b| ins.score > b.score).unwrap_or(true)
-            {
-                best = Some(ins);
+            config.beats_per_bar,
+            config.min_segment_beats,
+        )
+        .into_iter()
+        .filter(|c| *c >= a && *c <= b)
+        .collect();
+        if a <= t0 + edge {
+            c1_cands.insert(0, t0);
+        }
+        if c1_cands.is_empty() {
+            c1_cands = grid_times(t0, t1, parent_bpm, 1.0, config.min_segment_beats)
+                .into_iter()
+                .filter(|c| *c >= a && *c <= b)
+                .collect();
+        }
+
+        let mut best_c1 = None;
+        let mut best_c1_score = f64::NEG_INFINITY;
+        for c1 in &c1_cands {
+            // The right-hand term is scored over `[c1, b]`, not `[c1, t1]`, so the
+            // guard has to be about `b` — otherwise a candidate sitting at the very
+            // edge of the window is judged on a handful of onsets, its term
+            // collapses to nothing, and the objective degenerates into "how well
+            // does the parent explain everything up to here", which is the null
+            // hypothesis wearing a boundary's clothes. It wins by default, and the
+            // real change point loses to a candidate that was never tested.
+            // `edge` is the code's own statement of how much music is enough.
+            if b.min(t1) - *c1 < edge {
+                continue;
+            }
+            let left = onsets_in_range(onsets, t0, *c1);
+            let rest = onsets_in_range(onsets, *c1, b.min(t1));
+            let s_left = if *c1 > t0 + 1e-9 {
+                grid_score(left, parent_bpm, t0)
+            } else {
+                0.0
+            };
+            let score = s_left + grid_score(rest, b_mid.bpm, *c1);
+            if score > best_c1_score {
+                best_c1_score = score;
+                best_c1 = Some(*c1);
             }
         }
-    }
-    if best.is_none() {
-        if let Some(split) = best_split(onsets, t0, t1, parent_bpm, &neighborhoods, coarse) {
-            best = Some(IntervalIns {
-                c1: split.c,
-                c2: t1,
-                b_left: split.b1,
-                b_mid: split.b2,
-                b_right: split.b2,
-                score: split.score,
-                local_gain: 1.0,
-            });
-        }
-    }
+        let mut c1 = best_c1?;
+        c1 = refine_time_on_grid(
+            onsets,
+            RefineSpec {
+                crude: c1,
+                left_bpm: parent_bpm,
+                right_bpm: b_mid.bpm,
+                grid_bpm: parent_bpm,
+                left_start: t0,
+                right_end: b.min(t1),
+                t0,
+                t1,
+            },
+            config,
+        );
 
-    let Some(ins) = best else {
-        return vec![leaf_segment(onsets, t0, t1, parent_bpm, config)];
-    };
-
-    let edge = config.min_segment_beats * 60.0 / ins.b_mid.max(1.0);
-    // An insertion may span the whole interval — `c1` at the start, `c2` at the
-    // end. Recursing into its middle re-asks the same question about the same
-    // onsets with only the tempo label changed, and since every level fans out
-    // three ways, an interval that keeps re-proposing itself reaches the depth
-    // limit exponentially rather than linearly. It is also not a split: the
-    // answer is one tempo over the interval, which is what a leaf is.
-    if ins.c1 <= t0 + edge && ins.c2 >= t1 - edge {
-        return vec![leaf_segment(onsets, t0, t1, ins.b_mid, config)];
-    }
-    let mut parts = Vec::new();
-    if ins.c1 > t0 + edge {
-        parts.extend(split_recursive(
-            onsets,
-            t0,
-            ins.c1,
-            ins.b_left,
-            windows,
-            drift_hoods,
-            drift_runs,
-            coarse,
-            depth + 1,
-        ));
-    }
-    if ins.c2 - ins.c1 >= edge {
-        parts.extend(split_recursive(
-            onsets,
-            ins.c1,
-            ins.c2,
-            ins.b_mid,
-            windows,
-            drift_hoods,
-            drift_runs,
-            coarse,
-            depth + 1,
-        ));
-    }
-    if ins.c2 < t1 - edge {
-        parts.extend(split_recursive(
-            onsets,
-            ins.c2,
+        let mid_bar = config.bar_seconds(b_mid.bpm);
+        let mut c2_cands: Vec<f64> = grid_times(
+            c1,
             t1,
-            ins.b_right,
-            windows,
-            drift_hoods,
-            drift_runs,
-            coarse,
-            depth + 1,
-        ));
-    }
-    if parts.is_empty() {
-        vec![leaf_segment(onsets, t0, t1, parent_bpm, config)]
-    } else {
-        parts
+            b_mid.bpm,
+            config.beats_per_bar,
+            config.min_segment_beats,
+        )
+        .into_iter()
+        .filter(|c| *c <= b + 2.0 * mid_bar)
+        .collect();
+        for &(na, _) in neighborhoods {
+            if na > c1 + edge && na < t1 - 1e-9 {
+                c2_cands.push(na);
+            }
+        }
+        c2_cands.push(t1);
+        c2_cands.sort_by(|x, y| x.partial_cmp(y).unwrap_or(std::cmp::Ordering::Equal));
+        c2_cands.dedup_by(|x, y| (*x - *y).abs() < 1e-6);
+
+        let mut best_c2 = None;
+        let mut best_c2_score = f64::NEG_INFINITY;
+        for c2 in &c2_cands {
+            if *c2 - c1 < edge {
+                continue;
+            }
+            let mid = onsets_in_range(onsets, c1, *c2);
+            let right = onsets_in_range(onsets, *c2, t1);
+            let score = grid_score(mid, b_mid.bpm, c1)
+                + if t1 - *c2 > 1e-9 {
+                    grid_score_free_phase(right, parent_bpm, *c2, config)
+                } else {
+                    0.0
+                };
+            if score > best_c2_score {
+                best_c2_score = score;
+                best_c2 = Some(*c2);
+            }
+        }
+        let mut c2 = best_c2?;
+        // A later neighborhood start is a valid *search* candidate, but if the
+        // stretch from the seed to that start is a bar of near-silence, the score
+        // does not fall — there is nothing to disagree with B_mid — and the
+        // excursion is stretched until the next audible downbeat. Clip to the last
+        // onset that is still contiguous at bar scale.
+        let support_gap = SUPPORT_GAP_BARS * config.bar_seconds(b_mid.bpm);
+        let supported = last_onset_supported(onsets, c1, c2, support_gap);
+        if supported > c1 + edge && c2 - supported > support_gap {
+            c2 = supported;
+        }
+        // Sparse parent-tempo onsets (a couple per bar) are not a time-gap, so the
+        // clip above leaves them inside the mid. They then outvote the real
+        // excursion when the interval is refit, and the insert is dropped as
+        // "same BPM". Walk back while a trailing bar prefers the parent grid.
+        c2 = trim_c2_to_mid_support(onsets, c1, c2, b_mid.bpm, parent_bpm, config);
+        c2 = refine_time_on_grid(
+            onsets,
+            RefineSpec {
+                crude: c2,
+                left_bpm: b_mid.bpm,
+                right_bpm: parent_bpm,
+                grid_bpm: b_mid.bpm,
+                left_start: c1,
+                right_end: t1,
+                t0,
+                t1,
+            },
+            config,
+        );
+        c2 = snap_to_beat(c2, c1, b_mid.bpm).clamp(c1 + edge, t1);
+
+        let left = onsets_in_range(onsets, t0, c1);
+        let mid = onsets_in_range(onsets, c1, c2);
+        let right = onsets_in_range(onsets, c2, t1);
+        let fitted = self.coarse.fit(mid).map(|c| c.bpm).unwrap_or(seed_bpm);
+        let b_mid = if bpm_close(fitted, parent_bpm, config.merge_bpm_threshold) {
+            seed_bpm
+        } else {
+            blend_hint(fitted, run_bpm_at(drift_runs, 0.5 * (c1 + c2)), config)
+        };
+        if related_pulse(b_mid, parent_bpm) {
+            return None;
+        }
+        if mid.len() < 8 {
+            return None;
+        }
+        // The hypothesis is an *excursion*: parent | B_mid | parent. Folding the
+        // leftover tail answers a different question — whatever later tempo
+        // dominates `[c2, t1)` — and then the three-way score is "is the rest of
+        // the song that tempo?", which recursion will ask. A 6 s bump in front of
+        // a long 210 had its right side labelled 210 and lost to doing nothing.
+        // A permanent change is the binary-split case `c2 ≈ t1`, where there is
+        // no right child.
+        let b_left = parent_bpm;
+        let b_right = parent_bpm;
+        let score = grid_score(left, b_left, t0)
+            + grid_score(mid, b_mid, c1)
+            + if t1 - c2 > 1e-9 {
+                grid_score_free_phase(right, b_right, c2, config)
+            } else {
+                0.0
+            };
+        let s_mid_parent = grid_score_free_phase(mid, parent_bpm, c1, config).max(1e-9);
+        let s_mid_new = grid_score_free_phase(mid, b_mid, c1, config);
+        let local_gain = (s_mid_new - s_mid_parent) / s_mid_parent;
+
+        Some(IntervalIns {
+            c1,
+            c2,
+            b_left,
+            b_mid,
+            b_right,
+            score,
+            local_gain,
+        })
     }
 }
 
@@ -751,223 +933,6 @@ fn accept_interval_gain(
     }
     !bpm_close(ins.b_mid, ins.b_left, config.merge_bpm_threshold)
         || !bpm_close(ins.b_mid, ins.b_right, config.merge_bpm_threshold)
-}
-
-fn insert_from_neighborhood(
-    onsets: &[Onset],
-    t0: f64,
-    t1: f64,
-    parent_bpm: f64,
-    neighborhood: (f64, f64),
-    neighborhoods: &[(f64, f64)],
-    drift_runs: &[(f64, f64)],
-    coarse: &mut CoarseFits<'_>,
-) -> Option<IntervalIns> {
-    let config = coarse.config;
-    let bar = config.bar_seconds(parent_bpm);
-    let a = (neighborhood.0 - 2.0 * bar).max(t0);
-    let b = (neighborhood.1 + 2.0 * bar).min(t1);
-    if b - a < 4.0 * 60.0 / parent_bpm.max(1.0) {
-        return None;
-    }
-
-    let seed = onsets_in_range(onsets, neighborhood.0, neighborhood.1);
-    let mut b_mid = coarse.fit(seed)?;
-    // The seed is a couple of bars either side of a candidate change, and two
-    // bars of onsets cannot separate 150 from 152 — so the gate below would
-    // throw away every small change before it was ever a candidate. Ask the
-    // residual curve what it measured here instead; it fitted a slope over the
-    // whole run. `blend_hint` keeps folding in charge whenever the two answers
-    // are far apart, which is exactly when the curve has aliased.
-    let mid_hint = run_bpm_at(drift_runs, 0.5 * (neighborhood.0 + neighborhood.1));
-    let blended = blend_hint(b_mid.bpm, mid_hint, config);
-    if (blended - b_mid.bpm).abs() > 1e-9 {
-        b_mid = score_bpm_local(seed, blended, config.half_beat_weight);
-    }
-    if bpm_close(b_mid.bpm, parent_bpm, config.merge_bpm_threshold) {
-        return None;
-    }
-    let seed_bpm = b_mid.bpm;
-
-    let edge = config.min_segment_beats * 60.0 / parent_bpm.max(1.0);
-    let mut c1_cands: Vec<f64> = grid_times(
-        t0,
-        t1,
-        parent_bpm,
-        config.beats_per_bar,
-        config.min_segment_beats,
-    )
-    .into_iter()
-    .filter(|c| *c >= a && *c <= b)
-    .collect();
-    if a <= t0 + edge {
-        c1_cands.insert(0, t0);
-    }
-    if c1_cands.is_empty() {
-        c1_cands = grid_times(t0, t1, parent_bpm, 1.0, config.min_segment_beats)
-            .into_iter()
-            .filter(|c| *c >= a && *c <= b)
-            .collect();
-    }
-
-    let mut best_c1 = None;
-    let mut best_c1_score = f64::NEG_INFINITY;
-    for c1 in &c1_cands {
-        // The right-hand term is scored over `[c1, b]`, not `[c1, t1]`, so the
-        // guard has to be about `b` — otherwise a candidate sitting at the very
-        // edge of the window is judged on a handful of onsets, its term
-        // collapses to nothing, and the objective degenerates into "how well
-        // does the parent explain everything up to here", which is the null
-        // hypothesis wearing a boundary's clothes. It wins by default, and the
-        // real change point loses to a candidate that was never tested.
-        // `edge` is the code's own statement of how much music is enough.
-        if b.min(t1) - *c1 < edge {
-            continue;
-        }
-        let left = onsets_in_range(onsets, t0, *c1);
-        let rest = onsets_in_range(onsets, *c1, b.min(t1));
-        let s_left = if *c1 > t0 + 1e-9 {
-            grid_score(left, parent_bpm, t0)
-        } else {
-            0.0
-        };
-        let score = s_left + grid_score(rest, b_mid.bpm, *c1);
-        if score > best_c1_score {
-            best_c1_score = score;
-            best_c1 = Some(*c1);
-        }
-    }
-    let mut c1 = best_c1?;
-    c1 = refine_time_on_grid(
-        onsets,
-        RefineSpec {
-            crude: c1,
-            left_bpm: parent_bpm,
-            right_bpm: b_mid.bpm,
-            grid_bpm: parent_bpm,
-            left_start: t0,
-            right_end: b.min(t1),
-            t0,
-            t1,
-        },
-        config,
-    );
-
-    let mid_bar = config.bar_seconds(b_mid.bpm);
-    let mut c2_cands: Vec<f64> = grid_times(
-        c1,
-        t1,
-        b_mid.bpm,
-        config.beats_per_bar,
-        config.min_segment_beats,
-    )
-    .into_iter()
-    .filter(|c| *c <= b + 2.0 * mid_bar)
-    .collect();
-    for &(na, _) in neighborhoods {
-        if na > c1 + edge && na < t1 - 1e-9 {
-            c2_cands.push(na);
-        }
-    }
-    c2_cands.push(t1);
-    c2_cands.sort_by(|x, y| x.partial_cmp(y).unwrap_or(std::cmp::Ordering::Equal));
-    c2_cands.dedup_by(|x, y| (*x - *y).abs() < 1e-6);
-
-    let mut best_c2 = None;
-    let mut best_c2_score = f64::NEG_INFINITY;
-    for c2 in &c2_cands {
-        if *c2 - c1 < edge {
-            continue;
-        }
-        let mid = onsets_in_range(onsets, c1, *c2);
-        let right = onsets_in_range(onsets, *c2, t1);
-        let score = grid_score(mid, b_mid.bpm, c1)
-            + if t1 - *c2 > 1e-9 {
-                grid_score_free_phase(right, parent_bpm, *c2, config)
-            } else {
-                0.0
-            };
-        if score > best_c2_score {
-            best_c2_score = score;
-            best_c2 = Some(*c2);
-        }
-    }
-    let mut c2 = best_c2?;
-    // A later neighborhood start is a valid *search* candidate, but if the
-    // stretch from the seed to that start is a bar of near-silence, the score
-    // does not fall — there is nothing to disagree with B_mid — and the
-    // excursion is stretched until the next audible downbeat. Clip to the last
-    // onset that is still contiguous at bar scale.
-    let support_gap = SUPPORT_GAP_BARS * config.bar_seconds(b_mid.bpm);
-    let supported = last_onset_supported(onsets, c1, c2, support_gap);
-    if supported > c1 + edge && c2 - supported > support_gap {
-        c2 = supported;
-    }
-    // Sparse parent-tempo onsets (a couple per bar) are not a time-gap, so the
-    // clip above leaves them inside the mid. They then outvote the real
-    // excursion when the interval is refit, and the insert is dropped as
-    // "same BPM". Walk back while a trailing bar prefers the parent grid.
-    c2 = trim_c2_to_mid_support(onsets, c1, c2, b_mid.bpm, parent_bpm, config);
-    c2 = refine_time_on_grid(
-        onsets,
-        RefineSpec {
-            crude: c2,
-            left_bpm: b_mid.bpm,
-            right_bpm: parent_bpm,
-            grid_bpm: b_mid.bpm,
-            left_start: c1,
-            right_end: t1,
-            t0,
-            t1,
-        },
-        config,
-    );
-    c2 = snap_to_beat(c2, c1, b_mid.bpm).clamp(c1 + edge, t1);
-
-    let left = onsets_in_range(onsets, t0, c1);
-    let mid = onsets_in_range(onsets, c1, c2);
-    let right = onsets_in_range(onsets, c2, t1);
-    let fitted = coarse.fit(mid).map(|c| c.bpm).unwrap_or(seed_bpm);
-    let b_mid = if bpm_close(fitted, parent_bpm, config.merge_bpm_threshold) {
-        seed_bpm
-    } else {
-        blend_hint(fitted, run_bpm_at(drift_runs, 0.5 * (c1 + c2)), config)
-    };
-    if related_pulse(b_mid, parent_bpm) {
-        return None;
-    }
-    if mid.len() < 8 {
-        return None;
-    }
-    // The hypothesis is an *excursion*: parent | B_mid | parent. Folding the
-    // leftover tail answers a different question — whatever later tempo
-    // dominates `[c2, t1)` — and then the three-way score is "is the rest of
-    // the song that tempo?", which recursion will ask. A 6 s bump in front of
-    // a long 210 had its right side labelled 210 and lost to doing nothing.
-    // A permanent change is the binary-split case `c2 ≈ t1`, where there is
-    // no right child.
-    let b_left = parent_bpm;
-    let b_right = parent_bpm;
-    let score = grid_score(left, b_left, t0)
-        + grid_score(mid, b_mid, c1)
-        + if t1 - c2 > 1e-9 {
-            grid_score_free_phase(right, b_right, c2, config)
-        } else {
-            0.0
-        };
-    let s_mid_parent = grid_score_free_phase(mid, parent_bpm, c1, config).max(1e-9);
-    let s_mid_new = grid_score_free_phase(mid, b_mid, c1, config);
-    let local_gain = (s_mid_new - s_mid_parent) / s_mid_parent;
-
-    Some(IntervalIns {
-        c1,
-        c2,
-        b_left,
-        b_mid,
-        b_right,
-        score,
-        local_gain,
-    })
 }
 
 struct RefineSpec {
@@ -2318,7 +2283,16 @@ mod tests {
         let run_bpm: Vec<(f64, f64)> = runs.iter().map(|r| (r.start, r.bpm)).collect();
         let crossings: Vec<f64> = runs.iter().skip(1).map(|r| r.start).collect();
         let mut segs = map_from_monitor(
-            onsets, duration, offset, global_bpm, &windows, &hoods, &run_bpm, config,
+            onsets,
+            duration,
+            offset,
+            global_bpm,
+            &windows,
+            super::DriftHints {
+                neighborhoods: &hoods,
+                runs: &run_bpm,
+            },
+            config,
         );
         refine_change_points(onsets, &mut segs, duration, &crossings, config);
         refit_segments(onsets, &mut segs, duration, config);

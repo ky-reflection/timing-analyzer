@@ -29,22 +29,14 @@ pub fn score_global_tempo(onsets: &[Onset], config: &AnalyzerConfig) -> Vec<Temp
         bpm += coarse_step(bpm);
     }
 
-    scored.sort_by(|a, b| {
-        b.score
-            .partial_cmp(&a.score)
-            .unwrap_or(std::cmp::Ordering::Equal)
-    });
+    scored.sort_by(|a, b| b.score.total_cmp(&a.score));
     scored.truncate(24);
 
     let mut refined = Vec::new();
     for cand in &scored {
         refined.extend(refine_around(onsets, cand.bpm, config));
     }
-    refined.sort_by(|a, b| {
-        b.score
-            .partial_cmp(&a.score)
-            .unwrap_or(std::cmp::Ordering::Equal)
-    });
+    refined.sort_by(|a, b| b.score.total_cmp(&a.score));
     dedup_bpm(&mut refined, 0.02);
 
     if config.integer_snap {
@@ -75,11 +67,7 @@ fn refine_around(onsets: &[Onset], center: f64, config: &AnalyzerConfig) -> Vec<
         out.push(score_bpm(onsets, bpm, config.half_beat_weight));
         bpm += 0.01;
     }
-    out.sort_by(|a, b| {
-        b.score
-            .partial_cmp(&a.score)
-            .unwrap_or(std::cmp::Ordering::Equal)
-    });
+    out.sort_by(|a, b| b.score.total_cmp(&a.score));
     out.truncate(3);
 
     let mut fine = Vec::new();
@@ -92,11 +80,7 @@ fn refine_around(onsets: &[Onset], center: f64, config: &AnalyzerConfig) -> Vec<
             bpm += 0.001;
         }
     }
-    fine.sort_by(|a, b| {
-        b.score
-            .partial_cmp(&a.score)
-            .unwrap_or(std::cmp::Ordering::Equal)
-    });
+    fine.sort_by(|a, b| b.score.total_cmp(&a.score));
     fine.truncate(5);
     fine
 }
@@ -117,12 +101,14 @@ fn score_bpm_impl(
     use_prior: bool,
 ) -> TempoCandidate {
     let period = 60.0 / bpm;
+    let beats_per_sec = bpm / 60.0;
     let mut hist = [0.0f64; PHASE_BINS];
     for onset in onsets {
-        let phi = onset.time.rem_euclid(period);
-        let pos = (phi / period) * PHASE_BINS as f64;
-        let i0 = pos.floor() as usize % PHASE_BINS;
-        let frac = pos - pos.floor();
+        let turns = onset.time * beats_per_sec;
+        let pos = (turns - turns.floor()) * PHASE_BINS as f64;
+        let floor_pos = pos.floor();
+        let i0 = floor_pos as usize % PHASE_BINS;
+        let frac = pos - floor_pos;
         let i1 = (i0 + 1) % PHASE_BINS;
         let w = f64::from(onset.strength);
         hist[i0] += w * (1.0 - frac);
@@ -186,7 +172,7 @@ fn circular_smooth(hist: &[f64; PHASE_BINS]) -> [f64; PHASE_BINS] {
 }
 
 fn dedup_bpm(cands: &mut Vec<TempoCandidate>, tol: f64) {
-    let mut kept: Vec<TempoCandidate> = Vec::new();
+    let mut kept: Vec<TempoCandidate> = Vec::with_capacity(cands.len());
     for cand in cands.drain(..) {
         if kept.iter().any(|k| (k.bpm - cand.bpm).abs() < tol) {
             continue;
@@ -194,16 +180,6 @@ fn dedup_bpm(cands: &mut Vec<TempoCandidate>, tol: f64) {
         kept.push(cand);
     }
     *cands = kept;
-}
-
-fn rational_neighbors(bpm: f64) -> Vec<f64> {
-    let mut out = Vec::new();
-    out.push(bpm.round());
-    out.push((bpm * 2.0).round() / 2.0);
-    out.push((bpm * 4.0).round() / 4.0);
-    out.sort_by(|a, b| a.partial_cmp(b).unwrap_or(std::cmp::Ordering::Equal));
-    out.dedup_by(|a, b| (*a - *b).abs() < 1e-9);
-    out
 }
 
 /// Choose φ vs φ + T/2 using beat-only (no half-beat) onset energy.
@@ -252,11 +228,7 @@ pub fn score_window_tempo(
         scored.push(score_bpm_local(onsets, bpm, config.half_beat_weight));
         bpm += 1.0;
     }
-    scored.sort_by(|a, b| {
-        b.score
-            .partial_cmp(&a.score)
-            .unwrap_or(std::cmp::Ordering::Equal)
-    });
+    scored.sort_by(|a, b| b.score.total_cmp(&a.score));
     scored.truncate(12);
 
     let mut refined = Vec::new();
@@ -269,11 +241,7 @@ pub fn score_window_tempo(
             bpm += 0.05;
         }
     }
-    refined.sort_by(|a, b| {
-        b.score
-            .partial_cmp(&a.score)
-            .unwrap_or(std::cmp::Ordering::Equal)
-    });
+    refined.sort_by(|a, b| b.score.total_cmp(&a.score));
     dedup_bpm(&mut refined, 0.04);
     refined.truncate(8);
 
@@ -287,11 +255,7 @@ pub fn score_window_tempo(
             bpm += 0.002;
         }
     }
-    fine.sort_by(|a, b| {
-        b.score
-            .partial_cmp(&a.score)
-            .unwrap_or(std::cmp::Ordering::Equal)
-    });
+    fine.sort_by(|a, b| b.score.total_cmp(&a.score));
     dedup_bpm(&mut fine, 0.003);
 
     if config.integer_snap {
@@ -366,7 +330,11 @@ fn snap_candidates(cands: &mut [TempoCandidate], config: &AnalyzerConfig) {
 fn snap_if_close(bpm: f64, tol: f64) -> f64 {
     let mut best = bpm;
     let mut best_d = f64::INFINITY;
-    for snapped in rational_neighbors(bpm) {
+    for snapped in [
+        bpm.round(),
+        (bpm * 2.0).round() / 2.0,
+        (bpm * 4.0).round() / 4.0,
+    ] {
         let d = (snapped - bpm).abs();
         if d <= tol && d < best_d {
             best_d = d;

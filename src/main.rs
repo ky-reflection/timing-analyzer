@@ -7,25 +7,27 @@ use timing_analyzer::{analyze_file, AnalyzerConfig};
 #[derive(Parser, Debug)]
 #[command(
     name = "timing-analyzer",
-    about = "Beat-grid / BPM-map / offset analyzer for rhythm-game charting"
+    about = "Beat-grid, BPM-map, and offset analyzer for rhythm-game charting"
 )]
 struct Cli {
-    /// Audio file (wav / mp3 / ogg / flac / m4a / …)
+    /// Input audio file (WAV, MP3, Ogg Vorbis, FLAC, AAC/M4A, ...)
     input: PathBuf,
-    /// Pretty-print JSON
+    /// Pretty-print JSON output
     #[arg(long)]
     pretty: bool,
-    /// Dump mode, windows, path and segments to stderr
+    /// Print analysis summary, candidates, segments, and range trials to stderr
     #[arg(long)]
     verbose: bool,
+    /// Lower bound of the BPM search range
     #[arg(long, default_value_t = 60.0)]
     bpm_min: f64,
+    /// Upper bound of the BPM search range
     #[arg(long, default_value_t = 300.0)]
     bpm_max: f64,
-    /// Compare BPM ranges using detected onsets and select one automatically.
+    /// Try 60–300, 60–400, and 35–400 BPM ranges and pick the best onset alignment
     #[arg(long, conflicts_with_all = ["bpm_min", "bpm_max"])]
     auto_range: bool,
-    /// Trim exact leading digital silence before fitting the beat grid.
+    /// Start fitting at the first non-zero decoded sample (timestamps remain file-relative)
     #[arg(long)]
     trim_leading_silence: bool,
 }

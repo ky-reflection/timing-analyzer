@@ -3,8 +3,10 @@ name = "timing-analyzer"
 version = "0.1.0"
 edition = "2021"
 default-run = "timing-analyzer"
-description = "Beat-grid / BPM-map / offset analyzer for rhythm-game charting"
+description = "Beat-grid, BPM-map, and offset analyzer for rhythm-game charting"
 license = "MIT"
+readme = "README.md"
+repository = "https://github.com/ky-reflection/timing-analyzer"
 publish = false
 
 [dependencies]

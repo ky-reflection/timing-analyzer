@@ -103,9 +103,14 @@ pub fn load_mono(path: &Path, target_sample_rate: u32) -> Result<MonoAudio> {
             Err(err) => return Err(TimingError::Decode(err.to_string())),
         };
 
-        if sample_buf.is_none() {
-            let decoded_spec = *decoded.spec();
+        let decoded_spec = *decoded.spec();
+        if spec.is_none() {
             spec = Some(decoded_spec);
+        }
+        if sample_buf
+            .as_ref()
+            .is_none_or(|buf| buf.capacity() < decoded.capacity())
+        {
             sample_buf = Some(SampleBuffer::<f32>::new(
                 decoded.capacity() as u64,
                 decoded_spec,
