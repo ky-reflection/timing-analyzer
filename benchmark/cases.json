@@ -105,16 +105,16 @@
   },
   {
     "id": "qyoh",
-    "group": "variable",
-    "type": "very-short-fractional-changes",
-    "reference": "benchmark/qyoh/expected.json"
+    "group": "constant",
+    "reference": "benchmark/qyoh/expected.json",
+    "band": "220–<300"
   },
   {
     "id": "alive",
-    "group": "variable",
-    "type": "sub-beat-ritardando",
+    "group": "constant",
     "reference": "tests/fixtures/alive/expected.json",
-    "comparison_end": 132.1
+    "comparison_end": 132.1,
+    "band": "100–<140"
   },
   {
     "id": "l2m",
@@ -221,7 +221,7 @@
   {
     "id": "aragami",
     "group": "variable",
-    "type": "slow-intro-uptempo-and-final-ritardando",
+    "type": "slow-intro-and-uptempo",
     "reference": "benchmark/aragami/expected.json"
   },
   {
@@ -500,10 +500,10 @@
   },
   {
     "id": "if-chon",
-    "group": "variable",
+    "group": "constant",
     "reference": "benchmark/if-chon/expected.json",
     "cohort": "expansion",
-    "type": "live-drum-outro-with-rapid-tempo-changes"
+    "band": "100–<140"
   },
   {
     "id": "101-kittens",

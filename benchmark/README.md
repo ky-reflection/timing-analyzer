@@ -4,16 +4,16 @@
 
 ## 当前成绩总览
 
-以下为开启 `--auto-range`（自动选档）后的最新全量评测结果（2026-11-30）：
+以下为开启 `--auto-range`（自动选档）后的最新全量评测结果（2026-12-03，经谱面表演性变速筛查与清洗后）：
 
 | 曲集 | 曲目构成 | 平均分 / 100 | 恒速整首通过 | 变速整首通过 | 切点命中 | 多报切点 | 报告与索引 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| 主库 | 100 首（60 恒速 / 40 变速） | 83.2 | 56/60 | 1/40 | 405/1212 | 177 | [报告](100-song-sparse-auto.txt) · [索引](cases.json) |
+| 主库 | 100 首（63 恒速 / 37 变速） | 84.3 | 59/63 | 1/37 | 405/1153 | 177 | [报告](100-song-cleaned-auto.txt) · [索引](cases.json) |
 | 恒速集 | 30 首（全恒速） | 96.1 | 27/30 | — | — | 25 | [报告](30-song-sparse-auto.txt) |
-| 混合留出集 A | 40 首（20 恒速 / 20 变速） | 78.5 | 17/20 | 2/20 | 17/389 | 72 | [报告](holdout-40/sparse-auto.txt) · [索引](holdout-40/cases.json) |
-| 混合留出集 B | 26 首（15 恒速 / 11 变速） | 77.7 | 11/15 | 0/11 | 14/297 | 67 | [报告](holdout-26/sparse-auto.txt) · [索引](holdout-26/cases.json) |
+| 混合留出集 A | 40 首（22 恒速 / 18 变速） | 80.3 | 19/22 | 2/18 | 17/373 | 72 | [报告](holdout-40/cleaned-auto.txt) · [索引](holdout-40/cases.json) |
+| 混合留出集 B | 26 首（16 恒速 / 10 变速） | 79.3 | 12/16 | 0/10 | 14/289 | 67 | [报告](holdout-26/cleaned-auto.txt) · [索引](holdout-26/cases.json) |
 
-作为对照，100 首主库在固定 `60–400 BPM` 范围下平均分为 **81.1**（整首通过 54/100，切点命中 388/1212，多报 240，见[固定范围报告](100-song-sparse-fixed.txt)）。
+作为对照，100 首主库在固定 `60–400 BPM` 范围下平均分为 **82.2**（整首通过 57/100，切点命中 388/1153，多报 240，见[固定范围报告](100-song-cleaned-fixed.txt)）。
 
 > 注：混合留出集 A 中的 `PRISTINE` / `ultimer` 以及留出集 B 中的 `ATHAZA` 曾用于诊断稀疏前奏与阶梯减速问题，因此这两组数据当前主要作为回归基准。
 
@@ -56,7 +56,7 @@ cargo run --release --locked --offline --bin bench_audio -- --catalog benchmark/
 
 ## 曲集构成与参考来源
 
-四个曲集之间按曲名与音频 SHA-256 严格去重。100 首主库由最早的 **43 首核心曲目**（27 恒速 / 16 变速）与后续扩充的 **57 首曲目**（33 恒速 / 24 变速）组成；30 首恒速集、40 首与 26 首混合留出集均取材于同包音频与官方/预定时谱面。
+四个曲集之间按曲名与音频 SHA-256 严格去重。100 首主库由最早的 **43 首核心曲目**（29 恒速 / 14 变速）与后续扩充的 **57 首曲目**（34 恒速 / 23 变速）组成；30 首恒速集、40 首与 26 首混合留出集均取材于同包音频与官方/预定时谱面。
 
 ### 100 首主库：恒速 BPM 分布
 
@@ -64,10 +64,10 @@ cargo run --release --locked --offline --bin bench_audio -- --catalog benchmark/
 | --- | ---: | --- |
 | `< 60` | 1 | Lemonade |
 | `60–<100` | 12 | All Time、Bathtub Mermaid、Que ela vem |
-| `100–<140` | 14 | Le Cirque de Minuit、elegante、G ELV 2 |
+| `100–<140` | 16 | alive、If、Le Cirque de Minuit、elegante |
 | `140–<180` | 14 | Elation、MEPHISTO、depth meter |
 | `180–<220` | 7 | Mopemope、Re: End of a Dream |
-| `220–<300` | 10 | Pixel Planet、Chronomia、Last Noble Flame |
+| `220–<300` | 11 | Qyoh (Nine Stars)、Pixel Planet、Chronomia |
 | `≥ 300` | 2 | Count down 321、Kokushi Musou |
 
 扩容新增的 57 首中，4 首为作者发布的 [Hyparpax BMS 原谱](https://hpx.getonpictochat.com/bms/) 渲染，53 首来自 [osu! Featured Artists](https://osu.ppy.sh/beatmaps/artists) 的同包音频与预定时谱面，风格覆盖 BMS、数学摇滚、器乐、爵士融合与人声等。新增变速曲涵盖单次跳变（Hole Dwelling）、约 2 BPM 连续微调（L-Uxor）、器乐减速（Bermuda Triangle、Waterslide）、密集升速与回跳（Hello (BPM) 2021）以及大跨度往返切换（Resonant Musical Automaton of Twin Agates）。
@@ -87,6 +87,7 @@ cargo run --release --locked --offline --bin bench_audio -- --catalog benchmark/
 | | Blanclands 104 | 极简氛围电子，[Hyparpax 原谱](blanclands/expected.json) |
 | | sandgrains 118 | Dub techno，[MITCH DOWNVELL 原谱](sandgrains/expected.json) |
 | | Poison AND÷OR Affection 120 | Artcore，[G2R2014 原谱](poison-affection/expected.json) |
+| | alive 130 | 电子舞曲，[Cytoid 参考](../tests/fixtures/alive/expected.json)（已清洗演出扫线） |
 | | Step to Sky 135 | Future bass，[EmoCosine 短版模板](step-to-sky/expected.json) |
 | 140 ≤ BPM < 180 | MARENOL 140 | 实验电子，[G2R2018 作品](https://manbow.nothing.sh/event/event.cgi?action=More_def&event=123&num=370)，[osu! 同版音频和参考谱](https://osu.ppy.sh/beatmaps/artists/73) |
 | | リビドマテリアリズム 152 | Internet J-pop，[BOF:22 原谱](https://manbow.nothing.sh/event/event.cgi?action=More_def&event=152&num=90) |
@@ -103,6 +104,7 @@ cargo run --release --locked --offline --bin bench_audio -- --catalog benchmark/
 | | Finixe 222 | Hardcore，[BOFU2017 原谱](finixe/expected.json) |
 | | FREEDOM DiVE↓ 222.222… | Happy hardcore，[xi 同版模板](freedom-dive/expected.json) |
 | | Heterochromia Iridis 223 | Breakcore，[ノンジャンル2 原谱](heterochromia-iridis/expected.json) |
+| | Qyoh (Nine Stars) 242 | Speedcore，[Camellia 同版模板](qyoh/expected.json)（已清洗保相短切点） |
 
 ### 原 43 首变速参考明细
 
@@ -114,16 +116,40 @@ cargo run --release --locked --offline --bin bench_audio -- --catalog benchmark/
 | BPM = BPM + 1 | 100 起每两拍加 1 至 300（使用 Lv.9 原谱，高难度另含演出变速） | [Trina Lydia BOF:ET 原谱](https://manbow.nothing.sh/event/event.cgi?action=More_def&event=140&num=323) |
 | M1LLI0N PP | 234 阶梯减至 125，停留约 23 s 后逐级回到 234 | [Camellia 同版模板](https://osu.ppy.sh/beatmaps/artists/31) · [作者曲目页](https://www.youtube.com/watch?v=pSDZveD8ZGQ) |
 | HALL | 多段升降速、密集变速与回跳，66–320 BPM | [Frums 同版模板](https://osu.ppy.sh/beatmaps/artists/68) |
-| Qyoh (Nine Stars) | 242 在 2.85 s 内切 209.2 / 174.2 / 220 / 173 再回到 242（注：该区间音频起音实际贴合固定 242 八分网格，这 5 个谱面切点待独立确认） | [Camellia 同版模板](https://osu.ppy.sh/beatmaps/artists/31) · [作者曲目页](https://www.youtube.com/watch?v=yr00RAkG2H0) |
-| alive | 主速 130，75.231–76.154 s 存在一串短于一拍的变速事件 | [Cytoid 参考](../tests/fixtures/alive/expected.json) |
 | 24eeev0-$ | 100 起阶梯加速至 383，末段模板记为 100 | [Frums 同版模板](24eeev0/expected.json) |
-| Aragami | 开头 98 逐步减至 48，切入 196，结尾短阶梯减速 | [xi 同版模板](aragami/expected.json) |
+| Aragami | 开头 98 逐步减至 48，切入 196（已裁去曲末无起音残响尾段） | [xi 同版模板](aragami/expected.json) |
 | Bubble Dream | 乐队演奏，196 长平台后逐级放慢至 129 再进入 155 | [CHON 同版模板](bubble-dream/expected.json) |
 | Fluffy | 乐队演奏，138 长平台后逐步减至 80 | [CHON 同版模板](fluffy/expected.json) |
 | Jam with Pancake | 256 长平台后降至 168，升至 325，以 234.5 收尾 | [Frums 同版模板](jam-with-pancake/expected.json) |
 | Mere Fancy | 131.933… 与 131.5 微幅切换，尾段短阶梯减至 109 | [LeaF 同版模板](mere-fancy/expected.json) |
 | Sedap Malam | 低速弱鼓点，52–77 BPM，含多次微调与尾段减速 | [xi 同版模板](sedap-malam/expected.json) |
 | XNOR XNOR XNOR | 9 分钟长曲，78–243 BPM 多段大幅切换，含同速相位锚点 | [Frums 同版模板](xnor/expected.json) |
+
+---
+
+## 数据筛查与清洗
+
+音游谱面（BMS / Cytoid / osu!）中的 BPM 事件并不总是反映音频真实节拍，常见非声学干扰包括：纯视觉缓动/变速演出（SV/HBSCROLL/扫线）、不改变主网格相位的短时保相偏离、小于 60 ms 的微红线相位微调，以及结尾极低音量残响段里的无起音减速级联。
+
+2026-12-03 对全库 166 首含详表曲目（全部 71 首原变速曲及多事件恒速曲）做了多信号交叉复核，结合 **Wiki/官方 BPM 查证、谱面可击打音符与实际音频起音数、变速窗口时长/拍数、回跳后相位守恒误差、相对 RMS 能量** 五项证据，共清洗 **10 首** 曲目（剔除 83 个非音乐参考切点；每首修改的 `expected.json` 均在 `source.cleaning` 中保留溯源记录）：
+
+| 曲目 | 所属曲集 | 清洗措施 | 核心依据 |
+| --- | --- | --- | --- |
+| Qyoh (Nine Stars) | 主库 | 变速 → 恒速 242 BPM | 官方 BPM 242；59.65–62.50 s 的 5 个短切点总相位误差仅 -0.80 ms，23/23 起音贴合恒速 242 八分网格（谱面切点仅 11/23） |
+| alive | 主库 | 变速 → 恒速 130 BPM | Cytoid 原谱 `75.23–76.15 s` 的 16 条 58 ms 扫线事件内含 0 个音符头，总时长精确等于 2.000 拍（0.00 ms 相移） |
+| If (CHON) | 主库 | 变速 → 恒速 125 BPM，裁去 140.50 s 后尾段 | 140.50–166.90 s 为 -19.6..-33.6 dB 吉他残响淡出，31 个亚拍事件均无检测起音；主段 0.15–140.50 s 相位误差 0.00 ms |
+| Aragami | 主库 | 保留 8 段真实变速，裁去 113.84 s 后尾段 | 保留 98→48→196 真实前奏与主段；仅裁去结尾 113.84–117.00 s 残响尾段（5/6 分段 0 起音） |
+| World Fragments I / III | 主库 | 保留全部钢琴弹性速度，剔除 1 + 4 个微红线 | 剔除 `< 60 ms` 且 `≤ 0.04 拍` 的极短相位微调事件（4–53 ms），不改动真实 rubato |
+| Chronostasis (`fa-4954`) | 留出集 A | 变速 → 恒速 200 BPM | 官方 BPM 200；20.19–22.59 s 的 3 条单拍微调合计 8.01 拍（+3.0 ms 相移），全曲恒速网格实测 1263/1263 拍全中 |
+| Biquette (`fa-8782`) | 留出集 A | 变速 → 恒速 188 BPM（起点 12.821 s） | 官方 BPM 188；移除前奏 66 条同速非节拍红线、191.55 s 的 9 条同速音效红线及 130.91 s 的 5 拍 186 BPM 孤立微降（实测十六分起音仍为 188 BPM） |
+| String Theocracy (`fa-8191`) | 留出集 A | 保留真实变速，裁去 162.06 s 后尾段 | 保留 84–89 s 与 158.7–162.1 s 真实变速；裁去 162.06–172.50 s 的 -13..-24 dB 淡出（9/10 分段 0 起音） |
+| GAMEBOY (`fa-8054`) | 留出集 B | 变速 → 恒速 105 BPM，裁去 165.54 s 后尾段 | BOFU2017 BMS 官方恒速 105 BPM；165.54–192.30 s 为 -19..-27 dB 淡出，6/8 分段 0 起音 |
+
+清洗原则严格区分演出伪切点与真实音乐变速：**所有真实变速曲目均完整保留**（例如 `LeaF - I` 的真实加速与 +33 ms 相移卡顿、`Hello (BPM) 2021` 的 200→2021 speedcore 加速、`HALL` 的连续减速、`Gaviscon` 的 185.8 s 真实 breakcore 提速、`L-Uxor` 的 198→200 渐进微调、`Gertrauda` / `Urn Part I` 的 3:2 节拍调制以及乐队实录曲目的自然弹性速度）。
+
+仓库附带两套可复现筛查工具：
+- `python3 benchmark/audit_timing.py`：结合 `experiment_pcm` 对所有曲集扫描保相短偏离、无起音衰减尾段与 `< 60 ms` 微红线；
+- `python3 benchmark/import_bms.py --check-only <chart.bms>`：在导入新 BMS 谱面前自动检查 `#09 STOP`、超短变速窗（`< 0.25 拍` 或 `< 60 ms`）、无音符变速段与极端演出 BPM（`≤ 30` 或 `≥ 500`）。
 
 ---
 
@@ -137,7 +163,8 @@ cargo run --release --locked --offline --bin bench_audio -- --catalog benchmark/
 | 初始基线（自动范围） | 80.6 | 94.3 | 60.1 | 52/100 | 394/1212 | 200 | [查看](100-song-weak-tail-auto.txt) |
 | + 全曲主候选与半拍拍相复核（自动） | 82.9 | 97.7 | 60.8 | 57/100 | 394/1212 | 193 | [查看](100-song-grid-recheck-auto.txt) |
 | + 等拍数阶梯与重复乐句复核（自动） | 83.2 | 97.7 | 61.4 | 57/100 | 405/1212 | 182 | [查看](100-song-patterns-auto.txt) |
-| + 首尾变速与稀疏阶梯复核（自动，当前） | **83.2** | **97.7** | **61.5** | **57/100** | **405/1212** | **177** | [查看](100-song-sparse-auto.txt) |
+| + 首尾变速与稀疏阶梯复核（自动） | 83.2 | 97.7 | 61.5 | 57/100 | 405/1212 | 177 | [查看](100-song-sparse-auto.txt) |
+| + 基准数据清洗（自动，当前） | **84.3** | **97.8** | **61.4** | **60/100** | **405/1153** | **177** | [查看](100-song-cleaned-auto.txt) |
 
 其他阶段性对照报告：[43 首搜索范围对照](auto-range-report.txt) · [规律加速拟合对照](acceleration-auto-range-report.txt) · [规律加速三首逐段明细](acceleration-details.txt) · [衰减尾段对照](weak-tail-details.txt) · [100 首初始自动范围](100-song-auto.txt) · [恒速候选复核实验](100-song-stationary-recheck.txt) · [首尾复核前 40 首报告](holdout-40/edge-recovery-auto.txt) · [26 首初测报告](holdout-26/auto-range.txt)
 
@@ -160,7 +187,7 @@ cargo run --release --locked --offline --bin bench_audio -- --catalog benchmark/
 
 ## 音频复现说明
 
-- **BMS 曲目**：`import_bms.py` 依据所选难度的 `#BPM`、`#02`、`#03`、`#08`、`#09` 构建时间轴，混合原包 BGM 与键音导出 44.1 kHz 单声道 WAV，并记录原谱文件名与 SHA-256（需 Python、NumPy 与 FFmpeg）。
+- **BMS 曲目**：`import_bms.py` 依据所选难度的 `#BPM`、`#02`、`#03`、`#08`、`#09` 构建时间轴，混合原包 BGM 与键音导出 44.1 kHz 单声道 WAV，并记录原谱文件名与 SHA-256（需 Python、NumPy 与 FFmpeg）；导入前可用 `--check-only` 筛查演出性变速事件。
 - **osu! 曲目**：`import_osu.py` 直接读取 `.osz` 内的音频与 uninherited timing points，并记录两者 SHA-256。MP3 解码带来的固定时间平移通过多频带正谱通量校准，记为 `template_time_shift_ms`，BPM 与段间时长沿用原谱包。
-- **Cytoid 曲目**：沿用 [tests/fixtures/README.md](../tests/fixtures/README.md) 的本地实曲夹具。`alive` 的显式拍点按 `tempo_list` 与每拍 480 ticks 积分以跨过拍内变速。
+- **Cytoid 曲目**：沿用 [tests/fixtures/README.md](../tests/fixtures/README.md) 的本地实曲夹具。
 - **文件放置**：下载或恢复音频后放到对应曲目目录即可（音频文件默认被 `.gitignore` 忽略）。每个 `expected.json` 的 `source.archive` 和 `source.chart` 字段记录了源包与谱面名称，两个导入脚本的参数详见各自的 `--help`。

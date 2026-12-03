@@ -11,12 +11,13 @@
     "audio_sha256": "ecbd5086759173222102ea1f43c12bc03f5f55952d6b328c8efc09d279bcb425",
     "method": "uninherited timing points in the matching osu! template",
     "template_time_shift_ms": 42.0,
-    "original_bms": "https://manbow.nothing.sh/event/event.cgi?action=More_def&event=96&num=211"
+    "original_bms": "https://manbow.nothing.sh/event/event.cgi?action=More_def&event=96&num=211",
+    "cleaning": "Trimmed comparison_end from 117.000 s to 113.836 s to exclude the fading reverb tail (6 outro BPM events, 5/6 segments with 0 detected audio onsets); preserves the full musical BMS intro deceleration (98 -> 48 -> 196 BPM)."
   },
   "files": {
     "audio": "audio.mp3"
   },
-  "comparison_end": 117.0,
+  "comparison_end": 113.836,
   "tempo": [
     {
       "time": 0.028,
@@ -49,30 +50,6 @@
     {
       "time": 15.571,
       "bpm": 196.0
-    },
-    {
-      "time": 113.836,
-      "bpm": 190.0
-    },
-    {
-      "time": 114.783,
-      "bpm": 184.0
-    },
-    {
-      "time": 115.272,
-      "bpm": 178.0
-    },
-    {
-      "time": 115.44,
-      "bpm": 172.0
-    },
-    {
-      "time": 115.614,
-      "bpm": 166.0
-    },
-    {
-      "time": 115.794,
-      "bpm": 178.0
     }
   ]
 }

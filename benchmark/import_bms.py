@@ -6,13 +6,13 @@ from collections import defaultdict
 from fractions import Fraction
 import hashlib
 import json
+import math
 from pathlib import Path
 import re
 import subprocess
+import sys
 import tempfile
 import wave
-
-import numpy as np
 
 RATE = 44100
 
@@ -82,8 +82,8 @@ def read_chart(path, *, include_bgm=True):
 def timing(headers, notes, tempos, stops, last_beat):
     bpm = Fraction(headers["BPM"])
     time = previous = Fraction(0)
-    first_reference_beat = int(np.ceil(min(notes)))
-    grid = set(range(first_reference_beat, int(np.ceil(last_beat)) + 1))
+    first_reference_beat = math.ceil(min(notes))
+    grid = set(range(first_reference_beat, math.ceil(last_beat) + 1))
     scheduled, events, beats = [], [], []
     for beat in sorted(notes.keys() | tempos.keys() | stops.keys() | grid):
         time += (beat - previous) * 60 / bpm
@@ -101,7 +101,39 @@ def timing(headers, notes, tempos, stops, last_beat):
     return scheduled, events, beats
 
 
+def screen_gimmicks(headers, notes, tempos, stops, last_beat):
+    """Flag potential performance/scroll-gimmick BPM or STOP events in a BMS chart."""
+    warnings = []
+    if stops:
+        warnings.append(f"{len(stops)} #09 STOP event(s) present (check if visual freeze)")
+    if not tempos:
+        return warnings
+    note_beats = sorted(notes.keys())
+    bpm = Fraction(headers["BPM"])
+    points = sorted(tempos.items())
+    for idx, (beat, val) in enumerate(points):
+        next_beat = points[idx + 1][0] if idx + 1 < len(points) else last_beat
+        span_beats = float(next_beat - beat)
+        span_sec = float((next_beat - beat) * 60 / val) if val > 0 else 0.0
+        n_notes = sum(1 for b in note_beats if beat < b < next_beat)
+        reasons = []
+        if span_beats < 0.25 or span_sec < 0.06:
+            reasons.append(f"micro-window ({span_sec * 1000:.1f} ms, {span_beats:.2f} beats)")
+        if n_notes == 0 and span_beats > 0:
+            reasons.append("no audio/playable events inside window")
+        if val <= 30 or val >= 500:
+            reasons.append(f"extreme BPM ({float(val):.2f})")
+        if reasons:
+            warnings.append(
+                f"beat {float(beat):.3f} -> {float(val):.2f} BPM: " + ", ".join(reasons)
+            )
+        bpm = val
+    return warnings
+
+
 def decode(path, decoder):
+    import numpy as np
+
     if decoder is None:
         raw = subprocess.check_output([
             "ffmpeg", "-v", "error", "-i", str(path), "-f", "f32le",
@@ -121,14 +153,31 @@ def decode(path, decoder):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("chart", type=Path)
-    parser.add_argument("output", type=Path)
-    parser.add_argument("--release", required=True)
-    parser.add_argument("--archive", required=True)
-    parser.add_argument("--style", required=True)
+    parser.add_argument("output", type=Path, nargs="?")
+    parser.add_argument("--release")
+    parser.add_argument("--archive")
+    parser.add_argument("--style")
     parser.add_argument("--decoder", help="alternative mono f32le decoder, receiving INPUT OUTPUT and reporting Hz on stderr")
     parser.add_argument("--silent-token", action="append", default=[], help="explicitly allow an unassigned sample ID")
+    parser.add_argument("--check-only", action="store_true", help="screen BPM/STOP events for performance gimmicks without rendering audio")
     args = parser.parse_args()
     headers, notes, tempos, stops, last, sha256 = read_chart(args.chart)
+    warnings = screen_gimmicks(headers, notes, tempos, stops, last)
+    if warnings:
+        print(f"gimmick screening warnings ({len(warnings)}):", file=sys.stderr)
+        for item in warnings:
+            print(f"  - {item}", file=sys.stderr)
+    if args.check_only:
+        print(
+            f"{args.chart.name}: base BPM={headers.get('BPM')} | "
+            f"{len(tempos)} tempo changes | {len(stops)} stops | {len(warnings)} warnings"
+        )
+        return
+    if not (args.output and args.release and args.archive and args.style):
+        parser.error("output, --release, --archive, and --style are required unless --check-only is set")
+
+    import numpy as np
+
     scheduled, events, beats = timing(headers, notes, tempos, stops, last)
     paths = {p.name.lower(): p for p in args.chart.parent.iterdir() if p.is_file()}
     samples = {}

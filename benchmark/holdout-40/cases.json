@@ -106,7 +106,7 @@
   },
   {
     "id": "fa-4954",
-    "group": "variable",
+    "group": "constant",
     "reference": "benchmark/holdout-40/fa-4954/expected.json"
   },
   {
@@ -161,7 +161,7 @@
   },
   {
     "id": "fa-8782",
-    "group": "variable",
+    "group": "constant",
     "reference": "benchmark/holdout-40/fa-8782/expected.json"
   },
   {

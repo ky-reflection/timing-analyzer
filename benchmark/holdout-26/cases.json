@@ -111,7 +111,7 @@
   },
   {
     "id": "fa-8054",
-    "group": "variable",
+    "group": "constant",
     "reference": "benchmark/holdout-26/fa-8054/expected.json"
   },
   {

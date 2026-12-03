@@ -10,7 +10,8 @@
     "chart_sha256": "c4f22a5375ae43531756649038294640cb1fdf7fdbdd8b4f1587ed962913d4b9",
     "audio_sha256": "7c3cd81c055370396213c049404bbfe8b14d18e459ff6347b290a8a4278fe4aa",
     "method": "uninherited timing points in the matching osu! template",
-    "template_time_shift_ms": 43.0
+    "template_time_shift_ms": 43.0,
+    "cleaning": "Removed 5 non-musical BPM cuts in 59.651–62.502 s (209.2/174.2/220/173 BPM): official track tempo is constant 242 BPM, the span preserves 242 BPM phase (-0.8 ms), and 23/23 audio onsets in that interval align to the 242 BPM eighth-note grid vs 11/23 on the chart cuts."
   },
   "files": {
     "audio": "audio.mp3"
@@ -19,26 +20,6 @@
   "tempo": [
     {
       "time": 1.759,
-      "bpm": 242.0
-    },
-    {
-      "time": 59.651,
-      "bpm": 209.2
-    },
-    {
-      "time": 60.798,
-      "bpm": 174.2
-    },
-    {
-      "time": 61.372,
-      "bpm": 220.0
-    },
-    {
-      "time": 61.917,
-      "bpm": 173.0
-    },
-    {
-      "time": 62.502,
       "bpm": 242.0
     }
   ]

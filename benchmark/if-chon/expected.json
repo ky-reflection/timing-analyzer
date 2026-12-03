@@ -21,152 +21,17 @@
         45,
         36
       ]
-    }
+    },
+    "cleaning": "Trimmed comparison_end from 166.900 s to 140.503 s to exclude the -20..-34 dB ambient guitar fadeout containing 31 sub-beat rubato BPM events with 0 detected audio onsets; 0.145–140.503 s is strictly constant 125.0 BPM (0.00 ms phase error across all anchors)."
   },
   "files": {
     "audio": "audio.mp3"
   },
-  "comparison_end": 166.9,
+  "comparison_end": 140.503,
   "tempo": [
     {
       "time": 0.145,
       "bpm": 125.0
-    },
-    {
-      "time": 56.785,
-      "bpm": 125.0
-    },
-    {
-      "time": 72.145,
-      "bpm": 125.0
-    },
-    {
-      "time": 99.025,
-      "bpm": 125.0
-    },
-    {
-      "time": 140.503,
-      "bpm": 90.0
-    },
-    {
-      "time": 140.836,
-      "bpm": 106.0
-    },
-    {
-      "time": 141.169,
-      "bpm": 90.0
-    },
-    {
-      "time": 141.502,
-      "bpm": 88.0
-    },
-    {
-      "time": 141.898,
-      "bpm": 86.0
-    },
-    {
-      "time": 142.595,
-      "bpm": 80.0
-    },
-    {
-      "time": 142.944,
-      "bpm": 82.0
-    },
-    {
-      "time": 143.292,
-      "bpm": 84.0
-    },
-    {
-      "time": 143.64,
-      "bpm": 86.0
-    },
-    {
-      "time": 144.163,
-      "bpm": 84.0
-    },
-    {
-      "time": 144.688,
-      "bpm": 94.0
-    },
-    {
-      "time": 145.166,
-      "bpm": 78.0
-    },
-    {
-      "time": 145.358,
-      "bpm": 86.0
-    },
-    {
-      "time": 147.102,
-      "bpm": 88.0
-    },
-    {
-      "time": 147.477,
-      "bpm": 86.0
-    },
-    {
-      "time": 148.873,
-      "bpm": 92.0
-    },
-    {
-      "time": 149.339,
-      "bpm": 86.0
-    },
-    {
-      "time": 149.921,
-      "bpm": 86.0
-    },
-    {
-      "time": 150.269,
-      "bpm": 86.0
-    },
-    {
-      "time": 151.664,
-      "bpm": 82.0
-    },
-    {
-      "time": 152.536,
-      "bpm": 86.0
-    },
-    {
-      "time": 153.758,
-      "bpm": 80.0
-    },
-    {
-      "time": 154.455,
-      "bpm": 86.0
-    },
-    {
-      "time": 157.594,
-      "bpm": 106.0
-    },
-    {
-      "time": 157.943,
-      "bpm": 86.0
-    },
-    {
-      "time": 161.431,
-      "bpm": 94.0
-    },
-    {
-      "time": 162.129,
-      "bpm": 86.0
-    },
-    {
-      "time": 162.826,
-      "bpm": 92.0
-    },
-    {
-      "time": 163.175,
-      "bpm": 86.0
-    },
-    {
-      "time": 165.965,
-      "bpm": 92.0
-    },
-    {
-      "time": 166.663,
-      "bpm": 86.0
     }
   ]
 }

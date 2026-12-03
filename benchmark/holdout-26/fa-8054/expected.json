@@ -10,48 +10,17 @@
     "chart_sha256": "86ee0423d77ee165b6b2b908ac0dce2985e69e21c9e25b8d71928cca76a59185",
     "audio_sha256": "59ac8b887ef4cbcc0c9e25d96b12e8d80ab31d5fc0317d7f2fd9b62f4b63bef3",
     "method": "uninherited timing points in the matching osu! template",
-    "template_time_shift_ms": 50.0
+    "template_time_shift_ms": 50.0,
+    "cleaning": "Trimmed comparison_end from 192.300 s to 165.541 s to exclude the -19..-27 dB fadeout (8 outro BPM events, 6/8 segments with 0 audio onsets); official BOFU2017 BMS tempo is constant 105 BPM and 0.971–165.541 s is strictly 105.0 BPM (851 onsets)."
   },
   "files": {
     "audio": "audio.mp3"
   },
-  "comparison_end": 192.3,
+  "comparison_end": 165.541,
   "tempo": [
     {
       "time": 0.971,
       "bpm": 105.0
-    },
-    {
-      "time": 165.541,
-      "bpm": 103.0
-    },
-    {
-      "time": 174.861,
-      "bpm": 99.0
-    },
-    {
-      "time": 175.77,
-      "bpm": 93.0
-    },
-    {
-      "time": 176.737,
-      "bpm": 99.0
-    },
-    {
-      "time": 177.343,
-      "bpm": 93.0
-    },
-    {
-      "time": 177.988,
-      "bpm": 86.25
-    },
-    {
-      "time": 180.074,
-      "bpm": 75.0
-    },
-    {
-      "time": 182.474,
-      "bpm": 64.0
     }
   ]
 }

@@ -21,7 +21,8 @@
         48,
         48
       ]
-    }
+    },
+    "cleaning": "Removed 1 micro-redline artifact (4 ms, 0.00 beats) at 19.931 s right before the 180 BPM entry."
   },
   "files": {
     "audio": "audio.mp3"
@@ -110,10 +111,6 @@
     },
     {
       "time": 16.154,
-      "bpm": 31.764
-    },
-    {
-      "time": 19.931,
       "bpm": 31.764
     },
     {

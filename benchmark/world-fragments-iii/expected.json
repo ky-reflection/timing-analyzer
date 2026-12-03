@@ -21,7 +21,8 @@
         48,
         50
       ]
-    }
+    },
+    "cleaning": "Removed 4 micro-redline phase-reset artifacts (< 60 ms, 0.02–0.04 beats) at 169.290, 200.448, 289.177, and 290.715 s while preserving all musical rubato sections."
   },
   "files": {
     "audio": "audio.mp3"
@@ -62,10 +63,6 @@
     },
     {
       "time": 104.491,
-      "bpm": 200.0
-    },
-    {
-      "time": 169.29,
       "bpm": 200.0
     },
     {
@@ -329,10 +326,6 @@
       "bpm": 43.58437936
     },
     {
-      "time": 200.448,
-      "bpm": 25.20584776
-    },
-    {
       "time": 200.495,
       "bpm": 28.49178724
     },
@@ -361,16 +354,8 @@
       "bpm": 51.41520348
     },
     {
-      "time": 289.177,
-      "bpm": 49.24086992
-    },
-    {
       "time": 289.226,
       "bpm": 38.68721388
-    },
-    {
-      "time": 290.715,
-      "bpm": 43.06632214
     },
     {
       "time": 290.77,

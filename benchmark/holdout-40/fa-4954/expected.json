@@ -10,7 +10,8 @@
     "chart_sha256": "0252bd6b3a86c65e74326b87e3fdea9dced24902eb453bcce137a7dfafb01ef6",
     "audio_sha256": "f5deacba83a85f442bd45258d37c5c1c7a231cdb812d22e068e9bd6fc46586ee",
     "method": "uninherited timing points in the matching osu! template",
-    "template_time_shift_ms": 46.0
+    "template_time_shift_ms": 46.0,
+    "cleaning": "Removed 3 one-beat micro-nudges (220/170/215 BPM, 0.27–0.35 s) in 20.186–22.589 s: official/wiki tempo is constant 200 BPM, the 2.403 s span equals 8.01 beats at 200 BPM (+3.0 ms phase shift), and 22.589–380.800 s stays locked on 200.0 BPM."
   },
   "files": {
     "audio": "audio.mp3"
@@ -18,39 +19,7 @@
   "comparison_end": 380.8,
   "tempo": [
     {
-      "time": 2.186,
-      "bpm": 200.0
-    },
-    {
-      "time": 20.186,
-      "bpm": 220.0
-    },
-    {
-      "time": 20.458,
-      "bpm": 200.0
-    },
-    {
-      "time": 21.958,
-      "bpm": 170.0
-    },
-    {
-      "time": 22.31,
-      "bpm": 215.0
-    },
-    {
-      "time": 22.589,
-      "bpm": 200.0
-    },
-    {
-      "time": 279.989,
-      "bpm": 200.0
-    },
-    {
-      "time": 282.089,
-      "bpm": 200.0
-    },
-    {
-      "time": 293.489,
+      "time": 2.189,
       "bpm": 200.0
     }
   ]

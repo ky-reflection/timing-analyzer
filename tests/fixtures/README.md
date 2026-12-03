@@ -23,7 +23,7 @@ cargo run --locked --release -- tests/fixtures/aleph0/audio.mp3 --bpm-min 35 --b
 | --- | --- | --- | ---: | ---: | --- |
 | `skia/` | σκιά | 多段变速 + 尾段渐慢 | `0` | `190` | Cytoid 谱面与对应 WAV 音轨 |
 | `shirohitorisama/` | シロヒトリサマ | 恒速 | `0` | `220` | Cytoid 谱包（`cht.shirohitorisama.cytoidlevel`） |
-| `alive/` | alive | 恒速（中段 0.9 s 短暂变速） | `0` | `130` | Cytoid 谱包（`cht.alive.cytoidlevel`） |
+| `alive/` | alive | 恒速 | `0` | `130` | Cytoid 谱包（`cht.alive.cytoidlevel`，已清洗演出扫线事件） |
 | `aleph0/` | Aleph-0 | 逐拍阶梯加速 | `6.745` | `250` | [osu! Featured Artist 谱包](https://assets.ppy.sh/artists/73/osz/LeaF%20-%20Aleph-0.osz) |
 
 ## 用例说明
@@ -44,7 +44,7 @@ cargo run --locked --release -- tests/fixtures/aleph0/audio.mp3 --bpm-min 35 --b
 
 ### `alive/`（alive）
 
-主速 130 BPM，仅在 `75.23–76.15 s` 存在不足 1 小节的短暂减速/停顿。按默认 4 拍最短段长配置，分析器应将其稳定判为恒速 130 BPM，不输出碎裂切点。
+恒速 130 BPM。原 Cytoid 谱面在 `75.231–76.154 s` 包含 16 条每条约 58 ms 的扫线缓动事件，经核查该窗口内无任何可击打音符且总时长精确等于 2.000 拍（`0.00 ms` 相位偏移），属于纯视觉演出效果；`expected.json` 已清洗为单段 130 BPM。
 
 ### `aleph0/`（Aleph-0）
 
