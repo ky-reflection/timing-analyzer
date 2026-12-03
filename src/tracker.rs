@@ -10,8 +10,10 @@ use std::collections::HashMap;
 mod acceleration;
 mod patterns;
 pub(crate) use patterns::refine_patterns;
+mod microsteps;
 mod short_segments;
 pub(crate) use acceleration::refine_acceleration;
+pub(crate) use microsteps::recover_microsteps;
 pub(crate) use short_segments::refine_short_segments;
 
 const CHANGE_SEARCH_BARS: f64 = 3.0;

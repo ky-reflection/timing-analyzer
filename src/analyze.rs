@@ -164,8 +164,29 @@ pub(crate) fn analyze_with_evidence(
     // Absorb pulse aliases while the splitter's boundaries still locate them.
     segments = collapse_related_pulses(segments, duration, config);
 
+    // Only reconsider microsteps after the ordinary path returns one grid.
+    // Verified slopes bypass the ordinary close-BPM merge on this return.
+    let recover = |mut analysis: Analysis| {
+        let [steady] = analysis.segments.as_slice() else {
+            return analysis;
+        };
+        if flat.is_some() || curve.coverage() < config.drift_min_coverage {
+            return analysis;
+        }
+        let Some(map) =
+            crate::tracker::recover_microsteps(onsets, steady, &drift_segments, duration, config)
+        else {
+            return analysis;
+        };
+        analysis.offset = map[0].start_time;
+        analysis.confidence = blend_confidence(&analysis.candidates, &map, duration);
+        analysis.beats = build_beats(&map, duration, onsets);
+        analysis.segments = map;
+        analysis.mode = TempoMode::Variable;
+        analysis
+    };
     if segments.len() <= 1 {
-        return Ok(constant_analysis(
+        return Ok(recover(constant_analysis(
             onsets,
             duration,
             config,
@@ -176,7 +197,7 @@ pub(crate) fn analyze_with_evidence(
             },
             best.bpm,
             bass,
-        ));
+        )));
     }
 
     let first_end = segments[1].start_time;
@@ -235,7 +256,7 @@ pub(crate) fn analyze_with_evidence(
         })
         .sum();
     if variable_score <= grid_score(onsets, best.bpm, ref_offset) {
-        return Ok(constant_analysis(
+        let analysis = constant_analysis(
             onsets,
             duration,
             config,
@@ -246,7 +267,12 @@ pub(crate) fn analyze_with_evidence(
             },
             best.bpm,
             bass,
-        ));
+        );
+        return Ok(if segments.len() == 1 {
+            recover(analysis)
+        } else {
+            analysis
+        });
     }
     if config.detect_halftime {
         segments = split_halftime(onsets, &segments, duration, config);
@@ -272,7 +298,7 @@ pub(crate) fn analyze_with_evidence(
         TempoMode::Constant
     };
 
-    Ok(Analysis {
+    Ok(recover(Analysis {
         onsets: onsets.to_vec(),
         windows,
         path,
@@ -284,7 +310,7 @@ pub(crate) fn analyze_with_evidence(
         duration,
         mode,
         bar_seconds: bar_sec,
-    })
+    }))
 }
 
 fn cleanup_segments(
