@@ -1,0 +1,40 @@
+Automatic BPM range per song | integer multiples equivalent
+Passing a song requires BPM within ±1 for at least 99% of scored time, all cuts hit with 0 extras, and at least 95% of both beat grids matched.
+Cuts and beats must be within ±25 ms. Both BPMs of a cut must also be within ±1.
+Score /100 is the mean of BPM time coverage, cut F1 and beat F1, as percentages.
+
+Group       Mean /100 Songs passed   BPM passed  Cuts passed Beats passed
+All              79.6        12/26        13/26        12/26        17/26
+Constant         89.9        12/16        12/16        12/16        14/16
+Variable         63.0         0/10         1/10         0/10         3/10
+
+Tempo cuts across scored songs   14/289 hit, 275 missed, 65 extra
+
+Result lists the checks that failed. A dash under Cuts hit means the chart has no scored tempo changes.
+Song                Score /100 Result           BPM correct  Cuts hit Extra cuts          Beats hit Unmatched output beats   BPM search
+fa-2450                  100.0 PASS                  100.0%         -          0   669/669 (100.0%)                      0   60–300
+fa-4967                  100.0 PASS                  100.0%         -          0 1013/1013 (100.0%)                      0   60–400
+fa-1673                   61.2 BPM, CUTS, BEATS       90.8%         -          7  1119/1215 (92.1%)                     77   60–300
+fa-8179                  100.0 PASS                  100.0%         -          0    462/463 (99.8%)                      0   60–300
+fa-11146                  64.1 BPM, CUTS              95.2%         -          2    682/714 (95.5%)                      9   60–300
+fa-1993                   63.8 BPM, CUTS              95.4%         -          2    572/592 (96.6%)                     28   60–400
+fa-11984                 100.0 PASS                  100.0%         -          0   104/104 (100.0%)                      0   60–300
+fa-6556                  100.0 PASS                  100.0%         -          0   439/439 (100.0%)                      0   60–300
+fa-10043                 100.0 PASS                  100.0%         -          0   968/968 (100.0%)                      0   60–300
+fa-1668                   49.7 BPM, CUTS, BEATS       70.0%         -          1    409/481 (85.0%)                    144   60–300
+fa-6538                  100.0 PASS                  100.0%         -          0   519/519 (100.0%)                      0   60–300
+fa-5662                  100.0 PASS                  100.0%         -          0   821/821 (100.0%)                      0   60–300
+fa-2460                  100.0 PASS                  100.0%         -          0   576/576 (100.0%)                      0   60–300
+fa-680                   100.0 PASS                  100.0%         -          0   768/768 (100.0%)                      0   60–300
+fa-11746                 100.0 PASS                  100.0%         -          0   523/523 (100.0%)                      0   60–300
+fa-2184                   56.0 BPM, CUTS, BEATS       84.2%      0/43         10    800/923 (86.7%)                    189   60–300
+fa-2191                   50.5 BPM, CUTS, BEATS       73.6%     0/112          0    358/421 (85.0%)                    138   60–300
+fa-916                    88.0 BPM, CUTS              98.7%       1/1          1    480/485 (99.0%)                      7   60–300
+fa-11516                  73.6 CUTS, BEATS            99.0%       1/2          3   952/1071 (88.9%)                    129   60–300
+fa-2194                   45.5 BPM, CUTS, BEATS       86.6%      1/65          5   595/1266 (47.0%)                    666   60–300
+fa-2224                   56.5 BPM, CUTS, BEATS       84.8%      1/18          6  1598/1986 (80.5%)                    581   60–400
+fa-2233                   47.9 BPM, CUTS, BEATS       64.5%       0/5          3  1223/1495 (81.8%)                    370   60–300
+fa-8054                  100.0 PASS                  100.0%         -          0   288/288 (100.0%)                      0   60–300
+fa-1978                   82.9 BPM, CUTS              97.4%      8/18          5    719/720 (99.9%)                      1   60–400
+fa-1997                   64.4 BPM, CUTS              96.6%       0/3          0    363/375 (96.8%)                     14   60–300
+fa-2458                   64.4 BPM, CUTS, BEATS       89.4%      2/22         20    763/784 (97.3%)                     66   60–400

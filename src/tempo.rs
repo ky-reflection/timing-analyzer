@@ -119,15 +119,23 @@ fn score_bpm_impl(
 
     let half = PHASE_BINS / 2;
     let mut best_bin = 0usize;
-    let mut best_score = f64::NEG_INFINITY;
-    let prior = if use_prior { bpm_prior(bpm) } else { 1.0 };
-    for (i, &bin) in smoothed.iter().enumerate() {
-        let score = (bin + half_beat_weight * smoothed[(i + half) % PHASE_BINS]) * prior;
-        if score > best_score {
-            best_score = score;
+    let mut best_raw = f64::NEG_INFINITY;
+    for i in 0..half {
+        let score = smoothed[i] + half_beat_weight * smoothed[i + half];
+        if score > best_raw {
+            best_raw = score;
             best_bin = i;
         }
     }
+    for i in half..PHASE_BINS {
+        let score = smoothed[i] + half_beat_weight * smoothed[i - half];
+        if score > best_raw {
+            best_raw = score;
+            best_bin = i;
+        }
+    }
+    let prior = if use_prior { bpm_prior(bpm) } else { 1.0 };
+    let best_score = best_raw * prior;
 
     let phase = (best_bin as f64 / PHASE_BINS as f64) * period;
     TempoCandidate {
@@ -154,14 +162,17 @@ fn circular_smooth(hist: &[f64; PHASE_BINS]) -> [f64; PHASE_BINS] {
     let mut out = [0.0; PHASE_BINS];
     // Visit occupied source bins in increasing order, accumulating into
     // contiguous output bins. Each output sees the original summation order.
+    let last = kernel.len() - 1;
     for (index, &value) in circular.iter().enumerate() {
         if value == 0.0 {
             continue;
         }
-        let start = index.saturating_sub(kernel.len() - 1);
+        let start = index.saturating_sub(last);
         let end = (index + 1).min(PHASE_BINS);
-        let weights = &kernel[index + 1 - end..=index - start];
-        for (slot, &weight) in out[start..end].iter_mut().zip(weights.iter().rev()) {
+        // The Gaussian kernel is symmetric, so reading forward matches the
+        // reversed weights without reversing the iterator.
+        let weights = &kernel[last - (index - start)..=last - (index + 1 - end)];
+        for (slot, &weight) in out[start..end].iter_mut().zip(weights) {
             *slot += value * weight;
         }
     }

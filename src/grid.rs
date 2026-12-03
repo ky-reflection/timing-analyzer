@@ -159,6 +159,10 @@ pub fn peak_ratio_confidence(candidates: &[crate::types::TempoCandidate]) -> f32
 }
 
 pub(crate) fn clearly_better(candidate: &[f64], current: &[f64]) -> bool {
+    clearly_better_with_z(candidate, current, 1.0)
+}
+
+pub(crate) fn clearly_better_with_z(candidate: &[f64], current: &[f64], z: f64) -> bool {
     if candidate.len() < 2 {
         return false;
     }
@@ -166,8 +170,8 @@ pub(crate) fn clearly_better(candidate: &[f64], current: &[f64]) -> bool {
     let deltas = candidate.iter().zip(current).map(|(new, old)| new - old);
     let gain = deltas.clone().sum::<f64>() / n;
     let variance = deltas.map(|delta| (delta - gain).powi(2)).sum::<f64>() / (n - 1.0);
-    // Prefer the existing grid unless the paired gain exceeds its standard error.
-    gain > (variance / n).sqrt().max(1e-9)
+    // Prefer the existing grid unless the paired gain exceeds z standard errors.
+    gain > (z * (variance / n).sqrt()).max(1e-9)
 }
 
 pub(crate) fn window_scores(

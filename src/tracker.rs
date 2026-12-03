@@ -1412,6 +1412,33 @@ fn mean_f32(scores: &[f64]) -> f32 {
     (scores.iter().sum::<f64>() / scores.len() as f64) as f32
 }
 
+/// Absorb non-initial segments with fewer than 4 onsets (no rhythmic support,
+/// e.g. a trailing reverb sliver after the last attack) into the preceding segment.
+pub(crate) fn prune_unsupported_segments(
+    onsets: &[Onset],
+    mut segments: Vec<TempoSegment>,
+    duration: f64,
+    config: &AnalyzerConfig,
+) -> Vec<TempoSegment> {
+    if segments.len() < 2 {
+        return segments;
+    }
+    let mut i = 1;
+    while i < segments.len() {
+        let start = segments[i].start_time;
+        let end = segments
+            .get(i + 1)
+            .map(|s| s.start_time)
+            .unwrap_or(duration);
+        if onsets_in_range(onsets, start, end).len() < 4 {
+            segments.remove(i);
+            continue;
+        }
+        i += 1;
+    }
+    collapse_similar_segments(segments, config)
+}
+
 pub fn merge_short_segments(
     mut segments: Vec<TempoSegment>,
     last_t: f64,
@@ -2631,6 +2658,29 @@ mod tests {
         }];
         let segs = split_halftime(&onsets, &one, end, &config);
         assert_eq!(segs.len(), 1, "sparse hole became {segs:?}");
+    }
+
+    #[test]
+    fn prunes_unsupported_trailing_segment() {
+        let config = AnalyzerConfig::default();
+        let onsets = grid_onsets(150.0, 0.2, 20.0);
+        let segs = vec![
+            TempoSegment {
+                start_time: 0.2,
+                bpm: 150.0,
+                confidence: 1.0,
+            },
+            TempoSegment {
+                start_time: 21.0,
+                bpm: 256.0,
+                confidence: 0.0,
+            },
+        ];
+        // Even though the trailing silent sliver is > 4 beats at 256 BPM, it
+        // has zero onsets and should be absorbed into the preceding segment.
+        let out = super::prune_unsupported_segments(&onsets, segs, 23.0, &config);
+        assert_eq!(out.len(), 1, "{out:?}");
+        assert_eq!(out[0].bpm, 150.0);
     }
 
     #[test]

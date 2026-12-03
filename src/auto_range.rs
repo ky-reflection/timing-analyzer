@@ -1,7 +1,7 @@
 use crate::analyze::analyze_with_evidence;
 use crate::config::AnalyzerConfig;
 use crate::error::{Result, TimingError};
-use crate::grid::{clearly_better, window_scores};
+use crate::grid::{clearly_better, clearly_better_with_z, window_scores};
 use crate::onset::{detect_onset_evidence, OnsetEvidence};
 use crate::types::{Analysis, Onset};
 use std::path::Path;
@@ -79,13 +79,15 @@ fn select_range(
         let scores = window_scores(onsets, &candidate.segments, reference_period, sigma, 4.0);
         let alignment = mean(&scores);
         // Subdivisions can reward extra cuts in a quiet tail. Before adding
-        // changes to a steady map, ask for improvement on the beat grid too.
+        // non-octave changes to a steady-pulse map, ask for a clear (2-sigma)
+        // improvement on the beat grid too.
         if clearly_better(&scores, &best_scores)
-            && (best.segments.len() != 1
-                || candidate.segments.len() == 1
-                || clearly_better(
+            && (!is_steady_pulse(&best.segments)
+                || is_steady_pulse(&candidate.segments)
+                || clearly_better_with_z(
                     &window_scores(onsets, &candidate.segments, reference_period, sigma, 1.0),
                     &window_scores(onsets, &best.segments, reference_period, sigma, 1.0),
+                    2.0,
                 ))
         {
             selected = trials.len();
@@ -102,6 +104,16 @@ fn select_range(
         analysis: best,
         trials,
         selected,
+    })
+}
+
+fn is_steady_pulse(segments: &[crate::types::TempoSegment]) -> bool {
+    let Some(first) = segments.first() else {
+        return true;
+    };
+    segments.iter().all(|s| {
+        let octaves = (s.bpm / first.bpm).log2();
+        (s.bpm - first.bpm * 2.0_f64.powf(octaves.round())).abs() <= 1.0
     })
 }
 
@@ -141,6 +153,38 @@ mod tests {
         assert!(!clearly_better(&[1.0, 0.0, 0.0, 0.0], &[0.0; 4]));
         assert!(!clearly_better(&[1.0], &[0.0]));
         assert!(clearly_better(&[0.3, 0.2, 0.4, 0.5], &[0.0; 4]));
+    }
+
+    #[test]
+    fn steady_pulse_recognizes_halftime_and_rejects_two_noisy_tail_windows() {
+        let steady = [
+            TempoSegment {
+                start_time: 0.2,
+                bpm: 65.0,
+                confidence: 1.0,
+            },
+            TempoSegment {
+                start_time: 76.0,
+                bpm: 130.0,
+                confidence: 1.0,
+            },
+        ];
+        assert!(is_steady_pulse(&steady));
+        let mut variable = steady.to_vec();
+        variable.push(TempoSegment {
+            start_time: 205.0,
+            bpm: 170.0,
+            confidence: 1.0,
+        });
+        assert!(!is_steady_pulse(&variable));
+
+        // Two noisy tail windows out of 40 pass 1-sigma but fail 2-sigma.
+        let base = vec![0.5; 40];
+        let mut noisy = base.clone();
+        noisy[38] = 0.8;
+        noisy[39] = 0.8;
+        assert!(clearly_better(&noisy, &base));
+        assert!(!clearly_better_with_z(&noisy, &base, 2.0));
     }
 
     #[test]

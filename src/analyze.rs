@@ -9,8 +9,9 @@ use crate::tempo::{disambiguate_offset, score_bpm_local, score_global_tempo, sna
 use crate::tracker::{
     align_segment_grids, collapse_related_pulses, collapse_similar_segments, is_constant_tempo,
     map_from_monitor, merge_opening_double, merge_short_segments, onsets_in_range,
-    peel_by_local_drift, refine_acceleration, refine_change_points, refine_short_segments,
-    refit_segments, sliding_windows, split_halftime, viterbi_path, DriftHints,
+    peel_by_local_drift, prune_unsupported_segments, refine_acceleration, refine_change_points,
+    refine_short_segments, refit_segments, sliding_windows, split_halftime, viterbi_path,
+    DriftHints,
 };
 use crate::types::{
     Analysis, Onset, TempoCandidate, TempoMode, TempoSegment, TempoState, TempoWindow,
@@ -65,20 +66,20 @@ pub(crate) fn analyze_with_evidence(
     let curve = drift_curve(onsets, best.bpm, ref_offset, duration, config);
     let flat = constant_by_drift(&curve, config);
 
-    let stability = sliding_windows(
-        onsets,
-        duration,
-        config.stability_window_bars * bar_sec,
-        config.stability_hop_bars * bar_sec,
-        config,
-        Some(&best),
-    );
-
     // The curve needs onsets to exist; on sparse input it yields too few
     // points to judge, and the old window vote is the only signal left.
+    let mut stability = Vec::new();
     let constant = match flat {
         Some(_) => true,
         None if curve.points.len() < 6 => {
+            stability = sliding_windows(
+                onsets,
+                duration,
+                config.stability_window_bars * bar_sec,
+                config.stability_hop_bars * bar_sec,
+                config,
+                Some(&best),
+            );
             is_constant_tempo(&stability, best.bpm, config.bpm_stability_threshold)
         }
         None => false,
@@ -213,7 +214,11 @@ pub(crate) fn analyze_with_evidence(
     align_segment_grids(onsets, &mut segments, duration, config);
     refine_short_segments(onsets, &mut segments, duration, config);
     snap_segments(onsets, &mut segments, duration, config);
-    segments = cleanup_segments(segments, duration, config);
+    segments = cleanup_segments(
+        prune_unsupported_segments(onsets, segments, duration, config),
+        duration,
+        config,
+    );
     // A single grid remains viable if the final tempo map offers no gain.
     let variable_score: f64 = segments
         .iter()
@@ -245,7 +250,11 @@ pub(crate) fn analyze_with_evidence(
     }
     if config.detect_halftime {
         segments = split_halftime(onsets, &segments, duration, config);
-        segments = cleanup_segments(segments, duration, config);
+        segments = cleanup_segments(
+            prune_unsupported_segments(onsets, segments, duration, config),
+            duration,
+            config,
+        );
     }
 
     merge_opening_double(onsets, &mut segments, duration, config);
