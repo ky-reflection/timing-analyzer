@@ -1,10 +1,24 @@
-# BPM 与拍点实验
+# 实验与诊断脚本
 
-下列实验使用[本地基准曲库](../benchmark/README.md#参考和音频复现)，各报告可直接阅读。
+本目录存放开发过程中用于探索替代算法和排查疑难曲目的 Python 原型与评测报告。**日常使用 `timing-analyzer` 不需要运行这些脚本。** 所有实验基于[本地实曲基准曲库](../benchmark/README.md#音频复现说明)，各项结果报告保存在 `results/` 中可直接查阅。
 
-以当前 Rust analyzer 的 60–400 BPM 报告为基线。三种替代方法独立读取音频，自适应窗口实验只改现有变速监控的取样范围。整曲结果共用 `bench_audio`，BPM 容差 ±1、切点和拍点容差 ±25 ms，整数倍等价。卷积使用曲库内的 40 首训练，剩下 3 首按整曲留出。它的局部候选和整曲输出分别评测。
+## 脚本速览
 
-## 43 首实测
+| 方向 | 脚本 | 结论 / 状态 |
+| --- | --- | --- |
+| 局部周期与跟拍 | `period_tracker.py`、`local_pulse.py`、`artbeat.py` | 连续加减速跟拍明显优于默认流程，但在完整音游曲和离散切点定位上不足，保留作诊断工具 |
+| 音色自相似与恒速复核 | `spectral_recurrence.py`、`recheck_stationary.py` | 启发了 Rust 主流程中的全曲主候选复核 |
+| 半拍拍相复核 | `recheck_phase.py` | 已集成进 Rust 默认音频分析流程（`src/phase.rs`） |
+| 时域卷积拍点原型 | `temporal_conv.py` | 可为稀疏尾段补充候选，但直接解码会引入大量误报，未合入主流程 |
+| 连续 / 阶梯变速分析 | `geometric_steps.py`、`ramp_scan.py`、`ramp_resolution.py`、`beat_slope.py` | 用于分析持续变速区间定位、步长分辨率与等比例阶梯假设 |
+| 稳健性与谱面错位评测 | `input_variants.py`、`beat_cut_coverage.py`、`note_displacement.py`、`cytoid_note_displacement.py` | 量化音量/静音/重采样敏感度，以及变速段内音符相对位移 |
+| 自适应监控窗补丁 | `adaptive_monitor.patch`、`run_adaptive_monitor.sh` | 扩窗有得有失且破坏实曲回归，未合入 |
+
+---
+
+## 早期 43 首实曲方法对比
+
+以当时 Rust 分析器固定 `60–400 BPM` 的结果为基线，对比自适应监控窗与三种独立原型方法。整曲评测共用 `bench_audio`（BPM 容差 ±1 且整数倍等价，切点与拍点容差 ±25 ms）。时域卷积仅使用 40 首训练、3 首留出测试。
 
 | 方法 | 整首通过 | BPM 通过 | 拍点通过 | 切点命中 | 多报切点 |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -27,13 +41,13 @@
 
 输入为 100 Hz、16 路频带通量和能量特征。卷积覆盖中心前后各 640 ms，训练目标为近拍帧。整曲解码只输入模型激活。下表在三个预先选定的失败区间内，一对一匹配谱面四分音符，不做倍频折算。括号内为多报数。现行自动范围的原始网格按同一规则计算。[Davies 与 Böck 的时域卷积论文](https://www.eurasip.org/Proceedings/Eusipco/eusipco2019/Proceedings/papers/1570533824.pdf)
 
-| 留出区间 | Rust 原始起音 | 固定多频带通量 | 现行自动范围 | 卷积峰 | 卷积 + 全曲 DP |
+| 留出区间 | Rust 原始起音 | 固定多频带通量 | Rust 自动范围基线 | 卷积峰 | 卷积 + 全曲 DP |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | σκιά 157.439–170.800 s | 2/10（+2） | 5/10（+3） | 4/10（+39） | 8/10（+8） | 3/10（+9） |
 | Aleph-0 41.476–47.116 s | 8/24（+36） | 4/24（+18） | 4/24（+21） | 2/24（+9） | 2/24（+11） |
 | BPM = BPM + 1 134.196–137.834 s | 0/18（+0） | 0/18（+0） | 11/18（+7） | 0/18（+0） | 2/18（+3） |
 
-在 σκιά 尾段，卷积对谱面拍点和两拍中点的平均 logit 分别为 0.371 和 −0.740。BPM = BPM + 1 尾段两者是 −1.492 和 −1.427。当前模型能为前者补充起音候选，后者的拍相区分度仍弱。将全曲 DP 的相邻拍间隔直接转成 BPM 会把时间量化和拍点抖动带进切点，官方评分命中 **5/371** 并多报 **493** 个。现行自动范围在相同三首上命中 **355/371** 并多报 **5** 个。[片段原始结果](results/temporal-conv-excerpts.json) · [时域卷积整曲报告](results/temporal-conv.txt)
+在 `σκιά` 尾段，卷积对谱面拍点和两拍中点的平均 logit 分别为 0.371 和 −0.740；`BPM = BPM + 1` 尾段两者分别为 −1.492 和 −1.427。模型能为前者补充起音候选，但对后者的拍相区分仍弱。将全曲 DP 的相邻拍间隔直接转成 BPM 会把时间量化与拍点抖动放大为大量碎切点，最终仅命中 **5/371** 并多报 **493** 个；作为对照，Rust 自动范围基线在相同三首上命中 **355/371**、多报 **5** 个。[片段原始结果](results/temporal-conv-excerpts.json) · [时域卷积整曲报告](results/temporal-conv.txt)
 
 单线程 NumPy 在热特征缓存下训练约 0.45 秒，每首留出曲的激活计算与全曲解码约 0.30–0.45 秒。冷缓存运行约 35 秒，包含 43 首特征提取、训练、三首解码及 Rust 自动范围对照。
 
@@ -178,7 +192,7 @@ ATHAZA 的尾奏中，一条从 280 BPM 开始、每 8 拍下降 10 BPM 的网�
 | 加前导静音 | 2 | 4 |
 | 重采样 | 1 | 5 |
 
-两首曲子都是本轮原音频上出现改善的用例。它们展示了输入变换可能造成的偏差，这个样本量不能估计整库发生率。把所有版本统一到 44.1 kHz、归一化峰值并对齐首个有效采样后，ATHAZA 原音频的拍点命中率降至 58.1%，Alain 原音频重新出现 3 个多报切点。
+两首曲子是该阶段在原音频上取得改善的典型用例，用于直观展示输入变换可能引入的偏差（样本量不足以估计全库发生率）。若将所有版本强制统一到 44.1 kHz、归一化峰值并对齐首个有效采样，ATHAZA 原音频的拍点命中率反而降至 58.1%，Alain 原音频重新出现 3 个多报切点。
 
 ```sh
 cargo build --release --offline --locked --bins --example experiment_pcm
@@ -270,7 +284,7 @@ python3 experiments/compare_chart_beats.py benchmark/holdout-26/cases.json \
 
 [`beat_cut_coverage.py`](beat_cut_coverage.py) 单独核对时间。297 个切点中，201 个距默认拍点不超过 25 ms，把相邻拍点的中点也列为候选后覆盖 234 个。默认分析器最终给出 81 个切点，23 个时间正确，其中 14 个也通过两侧 BPM 检查。候选覆盖只表示位置可达。
 
-后续可用 Redline 的变速概率给候选位置打分，再用原始起音拟合两侧 BPM。该实现还区分了声学变化与谱师写定时点的位置。应用作者模型时应核对歌曲与训练集的重合，并以本项目 ±25 ms 和两侧 BPM 约束重新评分。另一项独立对照是 Mapperatorinator 的 Super Timing，聚合全曲多次推理，能只导出 timing。两者本轮仅核对实现资料。[Redline](https://github.com/Tiger14n/Redline) · [Mapperatorinator](https://github.com/OliBomby/Mapperatorinator#super-timing-generator)
+后续可尝试用 Redline 的变速概率给候选位置打分，再用原始起音拟合两侧 BPM（该实现区分了声学变化与谱师实际写定时点的位置；若引入预训练模型需核对曲目与训练集是否重合，并按本项目 ±25 ms 与两侧 BPM 约束重评）。另一项独立对照是 Mapperatorinator 的 Super Timing，可聚合多次推理并单独导出 timing。两者目前仅完成了实现调研，尚未集成评测。[Redline](https://github.com/Tiger14n/Redline) · [Mapperatorinator](https://github.com/OliBomby/Mapperatorinator#super-timing-generator)
 
 以下命令复用上节导出的 `/tmp/pulse-base26` 和 `/tmp/pulse-26`。将 `--scale-ms` 改为 25 可复现另一列。
 

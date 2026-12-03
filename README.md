@@ -1,30 +1,47 @@
 # timing-analyzer
 
-面向音游制谱的节拍分析器。输入一份音频，输出 BPM 图、切点与拍网格的起始偏移。Rust 命令行和库可在本地独立分析，无需曲库、谱面、模型权重或 FFmpeg。
+面向音游制谱的节拍与速度分析工具。输入一份音频，自动输出 **BPM（含变速分段）、变速切点、起始偏移（offset）以及逐拍时间戳**。
+
+工具与库均使用纯 Rust 实现，可在本地直接运行，不依赖 FFmpeg、外部曲库、谱面或神经网络权重。
+
+> **当前能力边界**：恒速曲表现稳定，输出通常可直接作为制谱对轴初稿；复杂变速曲（尤其是密集变拍、稀疏前奏或连续渐快/渐慢）仍需在制谱器中人工核对切点。
 
 ## 快速开始
 
-安装 Rust stable 和 Cargo，在仓库根目录运行。Cargo 首次构建时会下载依赖。
+需要安装 Rust stable 与 Cargo（首次构建会自动下载依赖）。在仓库根目录运行：
 
 ```bash
+# 运行仓库自带的 140 BPM 合成节拍示例（首拍位于 0.137 s）
 cargo run --locked --release -- examples/metronome.wav --pretty
+
+# 分析自己的音频，开启自动 BPM 范围选择
 cargo run --locked --release -- "path/to/song.mp3" --auto-range --pretty
 ```
 
-示例是仓库自带的 140 BPM 合成节拍，第一拍位于 0.137 秒。可以换成自己的 WAV、MP3、Ogg Vorbis、FLAC 或 AAC/M4A 文件。
+支持常见音频格式：**WAV、MP3、Ogg Vorbis、FLAC、AAC / M4A**。
+
+如果需要全局命令行调用，可以直接安装到本地：
 
 ```bash
 cargo install --locked --path . --bin timing-analyzer
 timing-analyzer "path/to/song.flac" --bpm-min 60 --bpm-max 400 > timing.json
 ```
 
-- 固定搜索范围默认是 60–300 BPM。用 `--bpm-min` 和 `--bpm-max` 调整，或单独使用 `--auto-range` 比较 60–300、60–400 和 35–400 BPM 三档。自动选档会对同一批起音执行三次 tempo 跟踪。
-- `--trim-leading-silence` 从第一个非零解码采样开始拟合。输出时间仍对应原音频，适合核对添加数字静音前后的结果。
-- JSON 输出到 stdout。`--verbose` 将各档对齐分数、候选和分段写到 stderr。`--help` 列出完整参数。
+### 常用参数
 
-## 输出
+| 参数 | 说明 |
+| --- | --- |
+| `--auto-range` | 自动在 `60–300`、`60–400`、`35–400` BPM 三档搜索范围中择优（会对同一批起音做三次跟踪，适合未知曲速或极快/极慢曲目） |
+| `--bpm-min <BPM>` / `--bpm-max <BPM>` | 手动指定 BPM 搜索范围（默认 `60`–`300`，与 `--auto-range` 互斥） |
+| `--trim-leading-silence` | 从首个非零解码采样开始拟合，但输出时间仍按原音频计算；适合核对音频开头补零静音前后的结果一致性 |
+| `--pretty` | 以易读的多行格式输出 JSON |
+| `--verbose` | 将分析摘要（时长、候选 BPM、分段与自动选档得分）打印到 `stderr`，不影响 `stdout` 的 JSON 输出 |
 
-示例音频的精简输出如下，时间单位为秒。
+运行 `timing-analyzer --help` 查看完整参数列表。
+
+## 输出格式
+
+对 `examples/metronome.wav` 运行后的精简输出如下（时间单位均为秒）：
 
 ```json
 {
@@ -41,92 +58,105 @@ timing-analyzer "path/to/song.flac" --bpm-min 60 --bpm-max 400 > timing.json
 }
 ```
 
-`tempo` 中每段的 `time` 是该段拍网格的锚点，段内拍间隔为 `60 / bpm` 秒。`mode` 可以是 `constant` 或 `variable`。当前版本的 `meter` 为空。Rust 库的 `analyze_file`、`analyze_samples` 和 `analyze_onsets` 返回完整的 `Analysis`，其中 `beats` 提供逐拍时间，`timing_map()` 返回 CLI 使用的结构。
+| 字段 | 含义 |
+| --- | --- |
+| `offset` | 拍网格起始偏移（秒），与第一段 `tempo[0].time` 一致 |
+| `tempo` | 分段速度表；每段的 `time` 是该段拍网格的相位锚点，段内相邻拍间隔为 `60 / bpm` 秒 |
+| `meter` | 拍号事件列表；当前版本不做拍号识别，始终为空 |
+| `confidence` | 综合置信度（`0.0`–`1.0`），结合主候选显著度与起音对齐比例 |
+| `mode` | 速度模式：`constant`（恒速）或 `variable`（变速） |
+| `candidates` | 全局前若干个候选 BPM 及其相位与得分 |
+
+## 作为 Rust 库使用
+
+库入口提供 `analyze_file`、`analyze_samples`、`analyze_onsets` 以及自动选档接口 `auto_range::analyze_file_auto_range`。它们返回完整的 `Analysis`（包含逐拍时间 `beats`、检测到的起音 `onsets` 和分析窗口），调用 `analysis.timing_map()` 即可导出与 CLI 相同的结构：
+
+```rust
+use std::path::Path;
+use timing_analyzer::{analyze_file, AnalyzerConfig};
+
+let config = AnalyzerConfig::default();
+let analysis = analyze_file(Path::new("examples/metronome.wav"), &config)?;
+let timing = analysis.timing_map();
+
+println!("mode={:?}, offset={:.6}s, segments={}", timing.mode, timing.offset, timing.tempo.len());
+println!("beats detected: {}", analysis.beats.len());
+```
 
 ## 实测表现
 
-2026-11-30，196 首实曲的自动选档评估中，恒速曲整首通过 111/125，变速曲通过 3/71。整首通过要求 BPM、切点和拍点同时达标，BPM 评分允许整数倍等价。全库共命中 436/1898 个变速切点，另有 341 个多报。恒速结果适合做制谱初稿，变速切点仍需人工核对。[100 首主库](benchmark/100-song-sparse-auto.txt) · [30 首恒速组](benchmark/30-song-sparse-auto.txt) · [40 首混合组](benchmark/holdout-40/sparse-auto.txt) · [26 首混合组](benchmark/holdout-26/sparse-auto.txt)
+在 2026-11-30 的 196 首去重实曲评估（开启 `--auto-range`）中，各曲集表现如下：
 
-## 测试与评估
+| 曲集 | 曲目数 | 平均分 / 100 | 恒速整首通过 | 变速整首通过 | 变速切点命中 | 多报切点 | 详细报告 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| 主库 | 100 | 83.2 | 56/60 | 1/40 | 405/1212 | 177 | [查看](benchmark/100-song-sparse-auto.txt) |
+| 恒速集 | 30 | 96.1 | 27/30 | — | — | 25 | [查看](benchmark/30-song-sparse-auto.txt) |
+| 混合留出集 A | 40 | 78.5 | 17/20 | 2/20 | 17/389 | 72 | [查看](benchmark/holdout-40/sparse-auto.txt) |
+| 混合留出集 B | 26 | 77.7 | 11/15 | 0/11 | 14/297 | 67 | [查看](benchmark/holdout-26/sparse-auto.txt) |
+| **合计** | **196** | — | **111/125** | **3/71** | **436/1898** | **341** | — |
+
+**评分口径说明**：
+- **整首通过**：要求 BPM、切点和拍点三项同时达标（BPM 正确时长 ≥ 99%，所有有效切点全部命中且零多报，参考拍与输出拍双向匹配率均 ≥ 95%）。
+- **容差与倍速**：BPM 容差为 ±1（允许整数倍等价，例如 90 与 180 视为等价）；切点和拍点时间容差为 ±25 ms，且切点两侧 BPM 均须匹配。
+
+更多指标细节与历史演进见 [实曲基准说明](benchmark/README.md)。
+
+## 工作原理
+
+普通音乐信息检索（MIR）往往只追求「猜出一个大概的 BPM」，但音游制谱真正需要的是**长期不漂移的数学拍网格**：
+
+$$t_n = \text{offset} + \sum \frac{60}{\text{BPM}}$$
+
+本分析器围绕这一约束设计，核心流程分为五个阶段：
+
+1. **音频解码与防抵消混音**  
+   解码为单声道（保留 44.1 / 48 kHz 原采样率，其他采样率线性重采样）。若多声道直接相加导致能量比各声道之和低超过 10 dB（或立体声存在局部反相），自动退回能量最高的单个声道，避免反相抵消吃掉鼓点起音。
+2. **起音检测（Onset）**  
+   基于 STFT 的复数域起音包络提取起音时刻与强度，并在末尾衰减段单独提取弱起音，供后续渐快/渐慢段延伸校验。
+3. **全局估速与恒速快路径**  
+   使用类似 ArrowVortex 的模周期折叠（modulo folding）找出 Top-K 候选 BPM，并沿参考网格计算**相位残差曲线**——直接测量实际起音相对匀速网格是否发生持续漂移。如果全曲残差贴近一条直线且覆盖充分，说明整首可用单一网格解释，直接由斜率精修精确 BPM 并结束流程。
+4. **变速切分与精修**  
+   若判定为非恒速，同时结合两种互补信号寻找变速区间：
+   - **残差曲线斜率断点**：擅长发现滑窗折叠分辨不出的小幅变速（如 150 → 152 BPM），并给出约 0.1 BPM 级精度；
+   - **1 小节滑窗监控**：擅长捕捉相位残差会混叠的大幅跳变。  
+   随后按小节线与拍网格二分切分、独立重估各段速度并精修切点；最后还会对比全曲恒速候选，若拆分并没有带来可观的主拍/细分对齐收益，则退回单段以减少误报。
+5. **制谱常见场景专项处理**  
+   - **半速段识别**：`B` 与 `B/2` 的拍网格拟合得分完全相同，因此单独按奇偶拍能量分布与统计分离度判断真正的半速切换；
+   - **规律变速与重复乐句**：对等幅阶梯升/减速、稀疏起音阶梯以及同曲重复出现的变速乐句做专门的网格重建；
+   - **正反拍与首尾复核**：对单段曲目结合频谱音色变化与多频带起音复核是否偏移半拍，并检查曲首和曲尾是否存在独立于主速的段落。
+
+更深入的算法细节、参数推导与演进规划见 [设计文档](PLAN.md)。
+
+### 核心默认配置
+
+可在 `AnalyzerConfig` 中调整（完整字段与说明见 [src/config.rs](src/config.rs)）：
+
+| 配置项 | 默认值 | 说明 |
+| --- | ---: | --- |
+| 搜索范围（`bpm_min`–`bpm_max`） | `60–300` | 固定模式默认搜索区间 |
+| 窗长参考拍号（`beats_per_bar`） | `4` 拍 / 小节 | 仅用于换算小节窗长，不代表识别出的拍号 |
+| 最短分段长度（`min_segment_beats`） | `4` 拍 | 常规变速分段下限（规律升/减速拟合可恢复更短步进） |
+| 恒速判定阈值 | 偏离 ≤ `0.10` 拍，覆盖率 ≥ `0.75` | 相位残差曲线满足该条件时直接走恒速快路径 |
+| 有理数吸附（`integer_snap_threshold`） | `±0.005` BPM | 仅在极接近整数 / 半整数 / 四分之一整数时才吸附，不强行取整 |
+| 半速段检测（`detect_halftime`） | 开启 | 可关闭以保持单一主速网格与小节编号连续 |
+
+## 测试、基准与实验
 
 ```bash
+# 单元测试与 CLI 回归测试
 cargo test --locked --release
+
+# 合成起音基准（直接测速与变速逻辑，数字表示随机种子数量）
 cargo run --locked --release --bin bench -- 4
 ```
 
-默认测试包含可直接运行的 CLI 示例回归。合成基准 `bench` 将起音序列直接传给 `analyze_onsets`，按段数、BPM、切点和拍点召回评分。命令中的 `4` 是随机种子数量。可用 `BENCH_SEED=k` 重跑单个种子，`BENCH_ONLY=<name>` 过滤用例，`BENCH_DUMP=<substr>` 打印对应分段。
+合成基准 `bench` 支持环境变量 `BENCH_SEED=k`（重跑指定种子）、`BENCH_ONLY=<用例名>`（过滤用例）和 `BENCH_DUMP=<子串>`（打印分段详情）。
 
-实曲评估需要自行准备音频。仓库提供[实曲测试说明](tests/fixtures/README.md)、[基准索引、参考时间点与历史报告](benchmark/README.md)以及[实验代码与报告](experiments/README.md)。卷积实验从本地训练曲目计算权重，日常分析无需运行实验。
-
-## 设计原则
-
-- 不做「猜一个 BPM」的一般 MIR 流程。
-- BPM map 和 meter 分开；V1 不做拍号（窗长按 4/4 换算小节）。
-- 底层 scorer 用 onset 的 modulo folding（ArrowVortex）。滑窗 BPM 只监控「哪里在变」；详细 BPM / 切点来自当前段的小节线和左段拍网格。
-- 正确答案应形成长期不漂的数学 beat grid：
-
-  `t_n = offset + Σ 60 / BPM`
-
-  这条式子不只是不变量，它本身就是被测量的对象：onset 对参考网格的相位残差 `r(t)` 满足 `B = B_ref − 60 · dr/dt`。折叠几小节只能到 ±2 BPM，残差斜率能到 ~0.1。
-
-## 架构
-
-```text
-① Onset Detector
-      ↓
-② ArrowVortex-style Tempo Scorer     ← V0
-      ↓
-③ Phase-residual (grid drift) curve  ← 恒定判定 / 精确 BPM / 切点邻域
-      ↓
-④ Sliding-window BPM monitor         ← hop = 1 小节，只管大跳变
-      ↓
-⑤ Bar / beat binary split
-      ↓
-⑥ Isolated-interval folding + grid refine  ← V1
-      ↓
-⑦ Halftime pass                      ← 拟合分不出的 B vs B/2
-      ↓
-⑧ Regular BPM step fit               ← 整段起音支持的短步进
-      ↓
-⑨ Plateau / repeated passage refit   ← 等拍数阶梯和重复乐句的切点
-```
-
-恒定曲：残差曲线离最佳直线足够近就跳过 ④–⑥。变速时曲线给出三样东西——每段精确 BPM（当 oracle，修正折叠出来的粗值）、切点交叉时刻、搜索邻域；滑窗负责曲线相位 unwrap 跟不住的大跳变。切点先落在 parent 小节线，再收到左段拍上；两侧 tempo 太近（每拍分离 < 12 ms）时局部搜索没有信号，直接用曲线交叉点。
-
-对已检测出的变速区间，若各平台持续相同拍数，可用平台 BPM 积分恢复中间切点。重建的时间须接回已有切点，并提高区间内的起音对齐分。另一种证据来自同曲重复乐句：两段的起音须能确定唯一时移，且在两次演奏上都更贴合的分段才会用于校正。如果长平台之间可以逐拍跟上起音，还会在同一条拍网格上尝试等幅升降速，允许中途缩短或延长一次每段的拍数。每个中间平台都需要观测支持，末段须在 12 ms 内接回原网格。
-
-起音较稀时，分析器也会复核长恒速段后面的一串短平台。在相邻平台持续相同拍数、BPM 以固定增量变化的假设下，逐段比较实测起音与新旧网格。至少四个连续平台有足够起音，且多数平台能区分相邻两种速度，才重建切点。到曲末时，以最后一个可听起音为证据边界。
-
-输出前会再比较全曲 BPM 候选。对单段结果，另一候选须在主拍、八分和十六分网格上都获得跨窗口的对齐收益。对分段结果，全曲恒速候选须改善主拍对齐，且细分对齐没有显著下降；原分段内若有独立支持该平台的证据，则保留分段。
-
-单段图还会复查前奏和尾奏的拍速。先在曲首或曲尾估计局部 BPM，再比较连续窗口里的起音，看它何时转回主网格。两侧都有起音、两套网格能在同一拍接上时才输出切点。自动范围会将复核后的分段纳入选档。
-
-音频分析得到单段 BPM 图时，会用音色变化复核正拍和反拍。每 32 拍比较一次两个候选拍相，至少两个完整窗口提供证据，且音色变化和 110 Hz 以上至少两个起音频带都支持移动时，才把 offset 和整条拍点网格平移半拍。固定范围和自动范围均默认启用，自动范围在选定结果后复核一次。只输入起音序列的 `analyze_onsets` 沿用起音估计。
-
-多声道解码时，如果全曲声道相加后的能量比各声道能量之和低超过 10 dB，分析器会选用能量最高的原始声道，以保留被反相抵消的起音。对于波形幅度高度一致的立体声，即使只有部分乐段反相，也能从原声道保留这些乐段。生成拍点时，每段起点都是拍相锚点。切点前与新锚点相差不足约 1 ms 的拍点归入新段，只输出一次。
-
-Meter / downbeat 是独立层，放到 V3。
-
-## 默认参数
-
-| 参数 | 默认值 |
-| --- | ---: |
-| BPM range | 60–300 |
-| 假定拍号（仅用于窗长） | 4/4（4 beats / bar） |
-| 监控窗 / hop | **1 小节 / 1 小节** |
-| 恒定检测窗 / hop | 8 小节 / 2 小节（仅曲线点数不足时回退） |
-| Local candidates | 5 |
-| onset half-beat weight | 0.5 |
-| BPM stability threshold | 0.05 BPM |
-| Integer snap | 仅 \|ΔBPM\| ≤ 0.005 才贴 n / n/2 / n/4 |
-| Minimum tempo segment | 常规分段为 4 beats（1 小节），规律加速拟合可恢复更短的步进 |
-| 残差 bin / 每拍细分 | 0.5 小节 / 4 |
-| 恒定判据 | 离最佳直线 ≤ 0.10 拍，且 coverage ≥ 0.75 |
-| 曲线 BPM 采信 | 与折叠值相差 ≤ 3 BPM |
-| 切点局部搜索失效阈值 | 每拍分离 < 12 ms |
-| Halftime 占用率阈值（效应量） | 弱/强奇偶能量比 < 0.55 |
-| Halftime 证据阈值（分离度） | 两奇偶每拍能量差 ≥ 4.0 个标准误 |
+实曲评估需要自行准备本地音频文件，相关索引、导入脚本与实验报告见：
+- [tests/fixtures/README.md](tests/fixtures/README.md) — 4 首实曲回归夹具说明
+- [benchmark/README.md](benchmark/README.md) — 196 首实曲基准索引、评分标准与历史报告
+- [experiments/README.md](experiments/README.md) — 替代算法与诊断脚本（如局部周期跟踪、音色复现、时域卷积等；日常使用无需运行）
 
 ## 许可证
 
-[MIT](LICENSE)
+本项目基于 [MIT 许可证](LICENSE) 开源。
